@@ -1,0 +1,373 @@
+{
+ "n_patients": 25,
+ "hours": 1113.9333333333334,
+ "n_seizure_bins": 379,
+ "seizures_per_patient": {
+  "sub-039": 75,
+  "sub-047": 63,
+  "sub-035": 55,
+  "sub-087": 42,
+  "sub-060": 25,
+  "sub-079": 15,
+  "sub-002": 15,
+  "sub-056": 13,
+  "sub-042": 11,
+  "sub-077": 9,
+  "sub-055": 8,
+  "sub-059": 8,
+  "sub-091": 5,
+  "sub-051": 5,
+  "sub-004": 4,
+  "sub-090": 4,
+  "sub-067": 4,
+  "sub-064": 3,
+  "sub-036": 3,
+  "sub-041": 2,
+  "sub-014": 2,
+  "sub-013": 2,
+  "sub-016": 2,
+  "sub-037": 2,
+  "sub-053": 2
+ },
+ "top5": [
+  "sub-039",
+  "sub-047",
+  "sub-035",
+  "sub-087",
+  "sub-060"
+ ],
+ "folds": {
+  "sub-002": 0,
+  "sub-004": 0,
+  "sub-013": 4,
+  "sub-014": 4,
+  "sub-016": 1,
+  "sub-035": 2,
+  "sub-036": 3,
+  "sub-037": 4,
+  "sub-039": 4,
+  "sub-041": 1,
+  "sub-042": 4,
+  "sub-047": 4,
+  "sub-051": 3,
+  "sub-053": 2,
+  "sub-055": 1,
+  "sub-056": 0,
+  "sub-059": 1,
+  "sub-060": 0,
+  "sub-064": 3,
+  "sub-067": 2,
+  "sub-077": 1,
+  "sub-079": 1,
+  "sub-087": 3,
+  "sub-090": 0,
+  "sub-091": 2
+ },
+ "physiology_missing_fraction": 0.08136911192938358,
+ "lead_bins": {
+  "n_bins": 38204,
+  "n_seizures": 77
+ },
+ "main": {
+  "lin": {
+   "M2_vs_M0": {
+    "gain": 0.350252613679251,
+    "ci95": [
+     -0.05406949571769678,
+     0.7512656271412357
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 12,
+    "patients_with_events": 25
+   },
+   "M3_vs_M2": {
+    "gain": -0.31416209051855054,
+    "ci95": [
+     -0.7110839173752886,
+     -0.015470956645353478
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 8,
+    "patients_with_events": 25
+   },
+   "M3_vs_M2_top5_removed": {
+    "gain": -0.15243117177291635,
+    "ci95": [
+     -0.40254691977591694,
+     0.06990016208995706
+    ],
+    "n_seizure_bins": 119,
+    "patients_better": 7,
+    "patients_with_events": 20
+   },
+   "M3_vs_M2_lead_only": {
+    "gain": -0.298477381042942,
+    "ci95": [
+     -0.645153105691838,
+     -0.045799135318510376
+    ],
+    "n_seizure_bins": 77,
+    "patients_better": 11,
+    "patients_with_events": 25
+   },
+   "M4_vs_M0": {
+    "gain": -0.9026121694028173,
+    "ci95": [
+     -1.2142444820994145,
+     -0.6019931381662582
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 9,
+    "patients_with_events": 25
+   },
+   "M4_vs_M2": {
+    "gain": -1.252864783082069,
+    "ci95": [
+     -1.7544693067297947,
+     -0.7355984927526941
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 7,
+    "patients_with_events": 25
+   },
+   "capture_top10pct": {
+    "M2": {
+     "pooled": 0.5118733509234829,
+     "within_patient": 0.29023746701846964
+    },
+    "M3": {
+     "pooled": 0.36675461741424803,
+     "within_patient": 0.23746701846965698
+    },
+    "M4": {
+     "pooled": 0.10554089709762533,
+     "within_patient": 0.1345646437994723
+    }
+   }
+  },
+  "gbm": {
+   "M2_vs_M0": {
+    "gain": 0.0867179367908534,
+    "ci95": [
+     -0.40390664077816907,
+     0.4925331462429902
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 13,
+    "patients_with_events": 25
+   },
+   "M3_vs_M2": {
+    "gain": -0.11157988160162215,
+    "ci95": [
+     -0.43799063234824953,
+     0.31113135269099224
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 12,
+    "patients_with_events": 25
+   },
+   "M3_vs_M2_top5_removed": {
+    "gain": 0.02700576452646137,
+    "ci95": [
+     -0.13745899965217379,
+     0.1917100642312984
+    ],
+    "n_seizure_bins": 119,
+    "patients_better": 11,
+    "patients_with_events": 20
+   },
+   "M3_vs_M2_lead_only": {
+    "gain": -0.1277972064256141,
+    "ci95": [
+     -0.27229520655674533,
+     -0.009527399947784045
+    ],
+    "n_seizure_bins": 77,
+    "patients_better": 10,
+    "patients_with_events": 25
+   },
+   "M4_vs_M0": {
+    "gain": -0.6356259507339005,
+    "ci95": [
+     -0.8813213459166862,
+     -0.26438812024816427
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 8,
+    "patients_with_events": 25
+   },
+   "M4_vs_M2": {
+    "gain": -0.7223438875247555,
+    "ci95": [
+     -1.1774288420134795,
+     -0.10107337580582619
+    ],
+    "n_seizure_bins": 379,
+    "patients_better": 8,
+    "patients_with_events": 25
+   },
+   "capture_top10pct": {
+    "M2": {
+     "pooled": 0.41688654353562005,
+     "within_patient": 0.22427440633245382
+    },
+    "M3": {
+     "pooled": 0.38522427440633245,
+     "within_patient": 0.25857519788918204
+    },
+    "M4": {
+     "pooled": 0.19525065963060687,
+     "within_patient": 0.17941952506596306
+    }
+   }
+  },
+  "M0_capture_top10pct": {
+   "pooled": 0.3113456464379947,
+   "within_patient": 0.04221635883905013
+  }
+ },
+ "shift_null": {
+  "lin": {
+   "real": -0.31416209051855054,
+   "shifted_mean": -0.3133707171998811,
+   "shifted_min": -0.5628420041798788,
+   "shifted_max": -0.13912485018990653,
+   "n_shifted_at_least_real": 11,
+   "n_shifts": 20,
+   "timing_specific_gain": -0.0007913733186694638,
+   "lead_real": -0.298477381042942,
+   "lead_shifted_mean": -0.26729891473294104,
+   "lead_shifted_max": -0.109947468891763,
+   "lead_n_shifted_at_least_real": 14
+  },
+  "gbm": {
+   "real": -0.11157988160162215,
+   "shifted_mean": -0.10928497558462191,
+   "shifted_min": -0.3115890714861662,
+   "shifted_max": 0.03927352046548413,
+   "n_shifted_at_least_real": 11,
+   "n_shifts": 20,
+   "timing_specific_gain": -0.002294906017000234,
+   "lead_real": -0.1277972064256141,
+   "lead_shifted_mean": -0.0842512282793759,
+   "lead_shifted_max": 0.0015366968649042929,
+   "lead_n_shifted_at_least_real": 16
+  }
+ },
+ "gap5": {
+  "lin": {
+   "gain": -0.2907899605935322,
+   "ci95": [
+    -0.6424093439951317,
+    -0.009982361992725402
+   ],
+   "n_seizure_bins": 379,
+   "patients_better": 10,
+   "patients_with_events": 25
+  },
+  "gbm": {
+   "gain": -0.1907662078197123,
+   "ci95": [
+    -0.5500101040429387,
+    0.26135308562531945
+   ],
+   "n_seizure_bins": 379,
+   "patients_better": 10,
+   "patients_with_events": 25
+  }
+ },
+ "early": {
+  "n_bins": 37894,
+  "n_seizures": 235,
+  "by_shift_minutes": {
+   "0": {
+    "lin": {
+     "gain": -0.43994156940538365,
+     "ci95": [
+      -1.0175843244767255,
+      0.03256746943470836
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 9,
+     "patients_with_events": 20
+    },
+    "gbm": {
+     "gain": -0.3915372062237485,
+     "ci95": [
+      -0.6632556967304136,
+      -0.0022320328715267706
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 9,
+     "patients_with_events": 20
+    }
+   },
+   "60": {
+    "lin": {
+     "gain": -0.23705542125249768,
+     "ci95": [
+      -0.4532888613983788,
+      -0.004779301655041378
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 7,
+     "patients_with_events": 20
+    },
+    "gbm": {
+     "gain": -0.29218599518227073,
+     "ci95": [
+      -0.40768469578778327,
+      -0.11577316932556836
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 7,
+     "patients_with_events": 20
+    }
+   },
+   "120": {
+    "lin": {
+     "gain": -0.25193644775483987,
+     "ci95": [
+      -0.4451298567013947,
+      -0.04218161817991357
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 7,
+     "patients_with_events": 20
+    },
+    "gbm": {
+     "gain": -0.17199375289188337,
+     "ci95": [
+      -0.33572601392928475,
+      0.03630959803090045
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 10,
+     "patients_with_events": 20
+    }
+   },
+   "240": {
+    "lin": {
+     "gain": -0.37334195713739987,
+     "ci95": [
+      -0.5276341410480899,
+      -0.14124050318740716
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 7,
+     "patients_with_events": 20
+    },
+    "gbm": {
+     "gain": -0.4060001472722616,
+     "ci95": [
+      -0.6363781608614986,
+      -0.06362007340319385
+     ],
+     "n_seizure_bins": 235,
+     "patients_better": 7,
+     "patients_with_events": 20
+    }
+   }
+  }
+ }
+}

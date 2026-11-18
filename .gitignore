@@ -1,0 +1,10 @@
+# Raw signals and annotations: recreate with scripts/download.py (about 11 GB for the pilot subset)
+data/raw/
+# Feature tables: recreate with scripts/build_feats.py
+data/feat/
+# Reviewer throwaway scripts
+scratch/
+__pycache__/
+*.pyc
+*.part
+.venv/

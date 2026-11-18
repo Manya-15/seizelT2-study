@@ -1,0 +1,136 @@
+# SeizeIT2 study: pilot
+
+A small, cheap test of the two model proposals (P1 seizure-lifecycle detector, P2 decomposed seizure
+hazard) on a subset of SeizeIT2 (OpenNeuro ds005873), run 18-19 Nov 2026 to decide whether they are
+worth building. Pass/fail thresholds were written down in [PILOT_SPEC.md](PILOT_SPEC.md) before any
+model was run.
+
+## Verdict
+
+On this pilot, neither proposal clears its own kill test.
+
+| Question | Pre-fixed bar | Result | Verdict |
+| --- | --- | --- | --- |
+| P1: do postictal windows separate true seizures from false alarms? | AUROC >= 0.70 | 0.52 (0.55 within patient) | Fail |
+| P1: does postictal evidence cut false alarms at matched sensitivity? | >= 30% fewer | -9% to +5%, intervals span zero | Fail |
+| P2: do drift and clustering add forecast skill over a patient rate? | gain > 0 | drift -0.17 bits; kernel as specified -0.37 bits | Fail as specified |
+| P2: does physiology add skill over patient rate + recent seizures? | gain > 0, survives controls | -0.31 / -0.11 bits; identical when physiology is time-shifted | Fail |
+
+What did hold up:
+
+- **A running patient rate is a very strong baseline**: +1.20 bits per seizure over a constant rate; the
+  10% of minutes it rates riskiest hold 55% of seizures. Any SeizeIT2 "prediction" result that does not
+  beat it is measuring who the patient is.
+- **Seizures cluster in the short term**: 3.6 times the expected rate in the 10 minutes after a seizure,
+  back to baseline within about 2 hours. A bounded kernel is worth about +0.2 bits (post-hoc, and only if
+  runs are assumed back to back).
+- **A postictal footprint exists but is weak**: more movement, more delta power and a slightly higher heart
+  rate after real seizures (single-feature AUROC 0.59-0.62). It is clearer for focal impaired awareness
+  (0.66) and focal-to-bilateral tonic-clonic seizures (0.71, 5 events) and absent for focal aware seizures (0.48).
+
+This is a 25-patient pilot with simple models, so it is evidence against the proposals, not proof. See
+"Limits" below.
+
+## Day-1 data checks (all 125 patients, annotations only)
+
+| Check from the proposal | Answer | Consequence |
+| --- | --- | --- |
+| Does `channels` name wearable or scalp electrodes? | `n/a` for every seizure, as is `confidence` | P1's EEG-silent state has no labels |
+| Do EDF headers carry run start times? | No, all are `2000-01-01 00:00:00` | Gaps between runs are unknown |
+| 883 or 886 seizures? | 883 | Report 883 |
+| Sampling rate | 256 Hz (motion 25 Hz, 12 channels) | Not 250 Hz |
+
+Also: 9 patients hold about half of the 883 seizures and the median patient has 3. Half of all runs are
+65 minutes or shorter.
+
+## P2, annotations only (96 training patients, 702 seizures, 8,715 h)
+
+Held-out log-likelihood gain in bits per seizure, 95% patient-bootstrap interval. Full report:
+[results/p2ev.md](results/p2ev.md).
+
+| Model | Gain | Interval |
+| --- | --- | --- |
+| Patient rate vs constant rate | +1.20 | +0.71 to +1.57 |
+| + drift | -0.17 | -0.41 to -0.02 |
+| + clustering kernel as specified, history restarts each run | -0.38 | -1.00 to +0.10 |
+| + clustering kernel as specified, runs back to back | -0.37 | -0.89 to +0.11 |
+| Post-hoc bounded kernel (last seizure only), runs back to back | +0.23 | +0.05 to +0.39 |
+| Post-hoc bounded kernel, history restarts each run | +0.12 | -0.14 to +0.32 |
+
+Two design faults surfaced. The proposal's additive kernel can make the intensity negative when it dips.
+Moving it inside the exponent fixes that but makes the hazard ratios of recent seizures multiply, which
+runs away inside a cluster.
+
+## P2, physiology (25 patients, 1,114 h, 379 seizure minutes)
+
+M2 = patient rate + bounded kernel + recorded hours. M3 = M2 + trailing 5/30/120-minute medians of 19
+minute-level EEG, heart, EMG and motion features. Numbers: [results/p2phys.json](results/p2phys.json).
+
+| Test | Logistic | Gradient boosting |
+| --- | --- | --- |
+| M3 vs M2 | -0.31 (-0.71 to -0.02) | -0.11 (-0.44 to +0.31) |
+| Same, physiology circularly shifted within each run (mean of 20) | -0.31 | -0.11 |
+| Timing-specific gain (real minus shifted) | -0.001 | -0.002 |
+| M3 vs M2, only seizures with none in the previous 4 h (77) | -0.30 (-0.65 to -0.05) | -0.13 (-0.27 to -0.01) |
+| M3 vs M2 with a 5-minute gap | -0.29 | -0.19 |
+| Physiology alone vs patient rate | -0.90 | -0.64 |
+
+Physiology aligned to the seizures does no better than the same physiology misaligned, so these features
+carry no detectable pre-seizure timing information here.
+
+## P1 (25 patients, 1,117 h, 380 seizures)
+
+A simple detector (per-second AUROC 0.82) produced 2,518 candidates at 50 false candidates per 24 h:
+193 true, 2,325 false, reaching 49% of seizures. A second classifier then tried to tell true from false
+using only the change in each signal after the candidate. Numbers: [results/p1.json](results/p1.json).
+
+| Window after the candidate | AUROC within fold | Within patient | Top-5 patients removed |
+| --- | --- | --- | --- |
+| First 5 min (the proposal's wording; contains the seizure) | 0.63 | 0.63 | 0.64 |
+| 30 s to 5.5 min after it ends, seizure seconds removed (pre-fixed primary) | 0.52 | 0.55 | 0.61 |
+| 2 to 7 min after it ends, seizure seconds removed | 0.55 | 0.58 | 0.62 |
+| Shuffled labels (10 runs) | 0.41 to 0.59 | | |
+
+Adding the postictal score to the detector's own evidence changed false alarms per 24 h by +5%, -9% and
+-2% at 20%, 30% and 40% sensitivity (positive = fewer); every interval spans zero.
+
+## Limits
+
+- **Subset bias.** The 25 patients were picked for seizures per GB. Their seizure rate is about four times
+  the cohort's, and 5 of them hold 69% of the subset's seizures. False-alarm rates are not representative.
+- **Simple models.** Hand-made features with gradient boosting, not the per-signal networks or the
+  semi-Markov decoder the proposal describes. A learned encoder could find more.
+- **Weak detector.** The candidate detector misses half the seizures; a stronger one yields different false alarms.
+- **Review status.** The feature code was checked by two independent reviewers (no blockers; open notes in
+  `src/feats.py`'s docstring). The annotation-only P2 analysis was only spot-checked: the patient-rate result
+  was re-derived independently and matched (1.20 vs 1.197). `scripts/run_p1.py` and `scripts/run_p2phys.py`
+  were smoke-tested but not independently reviewed.
+- **One analysis change after seeing results (P1).** Pooling held-out scores across folds biased AUROC
+  low (shuffled labels gave 0.41). Class-balanced training and within-fold AUROC were added; the first
+  run's numbers (pooled 0.49, within patient 0.56) lead to the same verdict.
+- The test split (sub-097 to 125) was never downloaded or read.
+
+## Reproduce
+
+Python 3.12 with numpy, scipy, pandas, scikit-learn, pyedflib, pyarrow, lightgbm, matplotlib, joblib.
+
+```
+python scripts/list_bucket.py manifest/manifest.csv
+python scripts/download.py manifest/manifest.csv data/raw "(_events\.tsv|participants\.tsv)$"
+python scripts/index_events.py data/raw data/index/events_all.csv
+python scripts/download.py manifest/manifest.csv data/raw "\.edf$" --subjects sub-087,sub-035,sub-047,sub-060,sub-039,sub-056,sub-055,sub-059,sub-042,sub-077,sub-002,sub-079,sub-051,sub-004,sub-067,sub-064,sub-036,sub-090,sub-091,sub-013,sub-037,sub-041,sub-053,sub-014,sub-016
+python scripts/build_feats.py --all --jobs 3
+python scripts/run_p2ev.py
+python scripts/run_p2phys.py
+python scripts/run_p1.py
+```
+
+Raw signals (11.3 GB) and feature tables are not in the repository; the commands above recreate them.
+
+## Layout
+
+- `PILOT_SPEC.md`: protocol, verified dataset facts, pre-fixed decision rules
+- `src/feats.py`: per-second and per-minute feature tables; `src/folds.py`: fixed patient folds; `src/p2ev.py`: annotation-only hazard models
+- `scripts/`: download, indexing, feature build and the three experiments
+- `results/`: outputs of every experiment
+- `data/index/`: seizure and run index for all 125 patients; `manifest/`: remote file list with sizes
