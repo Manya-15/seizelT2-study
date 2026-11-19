@@ -108,7 +108,8 @@ Adding the postictal score to the detector's own evidence changed false alarms p
 - **One analysis change after seeing results (P1).** Pooling held-out scores across folds biased AUROC
   low (shuffled labels gave 0.41). Class-balanced training and within-fold AUROC were added; the first
   run's numbers (pooled 0.49, within patient 0.56) lead to the same verdict.
-- The test split (sub-097 to 125) was never downloaded or read.
+- Test split (sub-097 to 125): its annotation files were downloaded and counted in the day-1 totals only.
+  No signals were downloaded and no model was fit or scored on it.
 
 ## Reproduce
 
