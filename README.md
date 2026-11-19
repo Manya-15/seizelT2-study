@@ -5,7 +5,22 @@ hazard) on a subset of SeizeIT2 (OpenNeuro ds005873), run 18-19 Nov 2026 to deci
 worth building. Pass/fail thresholds were written down in [PILOT_SPEC.md](PILOT_SPEC.md) before any
 model was run.
 
-## Verdict
+## Stage 2 (started 19 Nov 2026, in progress)
+
+One cheap test per open question, on the same 25 patients, to decide proposal by proposal whether a
+full-dataset run is worth it. Protocol and pass bars, fixed before running: [STAGE2_SPEC.md](STAGE2_SPEC.md).
+Literature points behind each test: [LITERATURE_NOTES.md](LITERATURE_NOTES.md).
+
+| Step | Status |
+| --- | --- |
+| Protocol pre-registered | done |
+| Annotation-only checks (event budget, power of a full run): [results/s2_annot.md](results/s2_annot.md) | done |
+| Test code (`scripts/s2_p1.py`, `s2_p2.py`, `s2_shortcuts.py`), smoke-tested on synthetic tables | done |
+| Re-download and rebuild the 25-patient features | waiting for the download |
+| R0 reproduction, then T1-T4, T6, T7 | not started |
+| Go / no-go per proposal | not started |
+
+## Pilot verdict
 
 On this pilot, neither proposal clears its own kill test.
 
