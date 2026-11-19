@@ -165,7 +165,7 @@ def report(y, s, folds, subs, rng, n_boot, top5):
         a = wf_auc(y[pick], s[pick], folds[pick])
         if a == a:
             bs.append(a)
-    res["ci95"] = [float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))]
+    res["ci95"] = [float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))] if bs else None
     return res
 
 
@@ -276,7 +276,7 @@ def main():
     res["t1_primary"]["shuffle_null"] = shuffle_null(X[m], y[m], folds[m], subs[m], rng, n_null)
     r = res["t1_primary"]
     r["n_shuffles_at_least_real"] = int(np.sum(np.array(r["shuffle_null"]) >= r["within_fold"]))
-    r["pass"] = bool(r["within_fold"] >= 0.70 and r["ci95"][0] > 0.60 and r["n_shuffles_at_least_real"] == 0)
+    r["pass"] = bool(r["within_fold"] >= 0.70 and r["ci95"] is not None and r["ci95"][0] > 0.60 and r["n_shuffles_at_least_real"] == 0)
     log("T1 primary", round(r["within_fold"], 3), r["ci95"], "pass" if r["pass"] else "fail")
 
     # secondary views (reported, not decisive)
@@ -298,7 +298,7 @@ def main():
             sec[g] = report(y[mm], s1[mm], folds[mm], subs[mm], rng, n_boot // 4, top5)
     fias = sec.get("focal impaired awareness")
     if fias:
-        fias["passes_primary_bar"] = bool(fias["within_fold"] >= 0.70 and fias["ci95"][0] > 0.60)
+        fias["passes_primary_bar"] = bool(fias["within_fold"] >= 0.70 and fias["ci95"] is not None and fias["ci95"][0] > 0.60)
     res["t1_secondary"] = sec
     res["t1_single_feature_auroc"] = {k: float(roc_auc_score(y[m][~np.isnan(X[m][:, i])], X[m][~np.isnan(X[m][:, i]), i]))
                                       for i, k in enumerate(FEATS) if (~np.isnan(X[m][:, i])).sum() > 10}
