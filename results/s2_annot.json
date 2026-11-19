@@ -1,0 +1,98 @@
+{
+ "training": {
+  "patients": 96,
+  "seizures": 702,
+  "rules": {
+   "lead >= 4 h": {
+    "lead_seizures": 250,
+    "patients_ge3": 39,
+    "patients_ge5": 16,
+    "patients_ge1": 96
+   },
+   "lead >= 4 h, 35 min before onset in the same run": {
+    "lead_seizures": 215,
+    "patients_ge3": 32,
+    "patients_ge5": 12,
+    "patients_ge1": 88
+   },
+   "lead >= 4 h, 65 min before onset in the same run": {
+    "lead_seizures": 187,
+    "patients_ge3": 27,
+    "patients_ge5": 9,
+    "patients_ge1": 78
+   },
+   "lead >= 1 h": {
+    "lead_seizures": 400,
+    "patients_ge3": 49,
+    "patients_ge5": 23,
+    "patients_ge1": 96
+   },
+   "lead >= 30 min": {
+    "lead_seizures": 482,
+    "patients_ge3": 51,
+    "patients_ge5": 24,
+    "patients_ge1": 96
+   }
+  }
+ },
+ "pilot": {
+  "patients": 25,
+  "seizures": 380,
+  "rules": {
+   "lead >= 4 h": {
+    "lead_seizures": 77,
+    "patients_ge3": 12,
+    "patients_ge5": 8,
+    "patients_ge1": 25
+   },
+   "lead >= 4 h, 35 min before onset in the same run": {
+    "lead_seizures": 70,
+    "patients_ge3": 12,
+    "patients_ge5": 7,
+    "patients_ge1": 21
+   },
+   "lead >= 4 h, 65 min before onset in the same run": {
+    "lead_seizures": 69,
+    "patients_ge3": 11,
+    "patients_ge5": 7,
+    "patients_ge1": 21
+   },
+   "lead >= 1 h": {
+    "lead_seizures": 148,
+    "patients_ge3": 15,
+    "patients_ge5": 10,
+    "patients_ge1": 25
+   },
+   "lead >= 30 min": {
+    "lead_seizures": 192,
+    "patients_ge3": 17,
+    "patients_ge5": 11,
+    "patients_ge1": 25
+   }
+  }
+ },
+ "t5_power": {
+  "pilot_lead_seizures": 77,
+  "full_lead_seizures": 250,
+  "by_model": {
+   "lin": {
+    "pilot_shift_sd_bits": 0.113,
+    "projected_full_sd_bits": 0.063,
+    "min_detectable_timing_gain_bits": 0.126
+   },
+   "gbm": {
+    "pilot_shift_sd_bits": 0.094,
+    "projected_full_sd_bits": 0.052,
+    "min_detectable_timing_gain_bits": 0.104
+   }
+  },
+  "note": "SD estimated from the range of 20 shifts; scaling by sqrt(lead seizures) is a rough guide"
+ },
+ "p1_power": {
+  "pilot_clean_true": 111,
+  "projected_full_clean_true": 205,
+  "auroc_halfwidth_pilot_at_0p70": 0.055,
+  "auroc_halfwidth_full_at_0p70": 0.041,
+  "note": "Hanley-McNeil, independent candidates assumed; patient clustering widens both"
+ }
+}
