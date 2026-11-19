@@ -1,0 +1,62 @@
+{
+ "pass_": true,
+ "tolerance": 0.02,
+ "checks": [
+  {
+   "check": "P1 candidates",
+   "pilot": 2518,
+   "rebuild": 2518,
+   "rule": "equal",
+   "ok": true
+  },
+  {
+   "check": "P1 true candidates",
+   "pilot": 193,
+   "rebuild": 193,
+   "rule": "equal",
+   "ok": true
+  },
+  {
+   "check": "P1 detector per-second AUROC",
+   "pilot": 0.8221884596395181,
+   "rebuild": 0.8221884596395181,
+   "rule": "tol",
+   "ok": true
+  },
+  {
+   "check": "P1 kill test within-fold AUROC (post)",
+   "pilot": 0.5188673639172807,
+   "rebuild": 0.5188673639172807,
+   "rule": "tol",
+   "ok": true
+  },
+  {
+   "check": "P2 M3 vs M2, logistic (bits)",
+   "pilot": -0.31416209051855054,
+   "rebuild": -0.31416227215845005,
+   "rule": "tol",
+   "ok": true
+  },
+  {
+   "check": "P2 M3 vs M2, LightGBM (bits)",
+   "pilot": -0.11157988160162215,
+   "rebuild": -0.11157988160162215,
+   "rule": "tol",
+   "ok": true
+  },
+  {
+   "check": "P2 timing-specific gain, logistic",
+   "pilot": -0.0007913733186694638,
+   "rebuild": -0.0007925843084130579,
+   "rule": "tol",
+   "ok": true
+  },
+  {
+   "check": "P2 timing-specific gain, LightGBM",
+   "pilot": -0.002294906017000234,
+   "rebuild": -0.002294906017000234,
+   "rule": "tol",
+   "ok": true
+  }
+ ]
+}
