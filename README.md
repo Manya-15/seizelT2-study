@@ -16,8 +16,8 @@ Literature points behind each test: [LITERATURE_NOTES.md](LITERATURE_NOTES.md).
 | Protocol pre-registered | done |
 | Annotation-only checks (event budget, power of a full run): [results/s2_annot.md](results/s2_annot.md) | done |
 | Test code (`scripts/s2_p1.py`, `s2_p2.py`, `s2_shortcuts.py`), smoke-tested on synthetic tables | done |
-| Re-download and rebuild the 25-patient features | waiting for the download |
-| R0 reproduction, then T1-T4, T6, T7 | not started |
+| Re-download and rebuild the 25-patient features | handed over to a local Claude Code session: [HANDOVER.md](HANDOVER.md) |
+| R0 reproduction (`scripts/s2_r0_check.py`), then T1-T4, T6, T7 | not started |
 | Go / no-go per proposal | not started |
 
 ## Pilot verdict
