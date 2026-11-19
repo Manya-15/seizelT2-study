@@ -22,7 +22,11 @@ everything that needs the data happens locally.
   - annotation-only checks in [results/s2_annot.md](results/s2_annot.md);
   - test code `scripts/s2_p1.py`, `s2_p2.py`, `s2_shortcuts.py`, `s2_r0_check.py`, smoke-tested
     on synthetic tables only.
-- **Not done:** download, feature rebuild, R0 reproduction, T1-T4, T6, T7, decisions.
+- **Done locally (19-20 Nov):** download, feature rebuild, R0 (reproduced exactly), T1-T4, T6, T7,
+  [results/s2_summary.md](results/s2_summary.md), [DECISIONS.md](DECISIONS.md). Sections 3-8 below are
+  kept as the record of how that was run.
+- **Not done:** T8 and the P4 reproduction (need Manya's CHB-MIT paths); the P5 full run (needs Manya's
+  go for 82.7 GB more download and a stage-3 protocol first). See DECISIONS.md, "What to do next".
 
 ## 2. Rules (from PILOT_SPEC.md and STAGE2_SPEC.md)
 

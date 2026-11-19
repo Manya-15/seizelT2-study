@@ -5,7 +5,7 @@ hazard) on a subset of SeizeIT2 (OpenNeuro ds005873), run 18-19 Nov 2026 to deci
 worth building. Pass/fail thresholds were written down in [PILOT_SPEC.md](PILOT_SPEC.md) before any
 model was run.
 
-## Stage 2 (started 19 Nov 2026, in progress)
+## Stage 2 (19-20 Nov 2026, done except T8)
 
 One cheap test per open question, on the same 25 patients, to decide proposal by proposal whether a
 full-dataset run is worth it. Protocol and pass bars, fixed before running: [STAGE2_SPEC.md](STAGE2_SPEC.md).
@@ -15,10 +15,20 @@ Literature points behind each test: [LITERATURE_NOTES.md](LITERATURE_NOTES.md).
 | --- | --- |
 | Protocol pre-registered | done |
 | Annotation-only checks (event budget, power of a full run): [results/s2_annot.md](results/s2_annot.md) | done |
-| Test code (`scripts/s2_p1.py`, `s2_p2.py`, `s2_shortcuts.py`), smoke-tested on synthetic tables | done |
-| Re-download and rebuild the 25-patient features | handed over to a local Claude Code session: [HANDOVER.md](HANDOVER.md) |
-| R0 reproduction (`scripts/s2_r0_check.py`), then T1-T4, T6, T7 | not started |
-| Go / no-go per proposal | not started |
+| Test code (`scripts/s2_p1.py`, `s2_p2.py`, `s2_shortcuts.py`), smoke-tested on synthetic tables, then on 3 real patients | done |
+| Re-download and rebuild the 25-patient features (608 EDF + 163 events files, 1,117 h, no build errors) | done locally, 19 Nov |
+| R0 reproduction: [results/s2_r0.md](results/s2_r0.md) | done: reproduced exactly (8 of 8 checks; candidate file byte-identical) |
+| T1-T4, T6, T7: [results/s2_summary.md](results/s2_summary.md) | done |
+| Go / no-go per proposal: [DECISIONS.md](DECISIONS.md) | done |
+| T8 (CHB-MIT event budget) | waiting for the local CHB-MIT paths |
+
+| Proposal | Deciding test(s) | Result | Full 96-patient run |
+| --- | --- | --- | --- |
+| P1 lifecycle detector | T1 clean-baseline postictal test (bar 0.70) | 0.58 (0.47-0.73); FIAS-only 0.75 (0.54-0.88); T2 and T3 fail | no-go: shelve |
+| P2 decomposed hazard | T4 new physiology sets vs their time-shifted copies | no timing gain beyond the shift null, either set | no-go: close; events-only findings move to P5 |
+| P3 stretch | T6 shortcut and identity probes, plus P2 trigger | premise holds (0.93, 0.995), P2 not triggered | no-go |
+| P4 CHB-MIT / Siena audit | T7 detection leakage (gap >= 0.10) | random split 0.95 vs patient 0.76 | go |
+| P5 falsification benchmark | T6 standard protocol and controls | random 0.96, patient 0.42, label-shifted 0.97, fake seizures 0.93 | go (82.7 GB more download) |
 
 ## Pilot verdict
 
@@ -146,6 +156,7 @@ Raw signals (11.3 GB) and feature tables are not in the repository; the commands
 ## Layout
 
 - `PILOT_SPEC.md`: protocol, verified dataset facts, pre-fixed decision rules
+- `STAGE2_SPEC.md`: stage-2 protocol; `DECISIONS.md`: stage-2 go / no-go per proposal and next steps
 - `src/feats.py`: per-second and per-minute feature tables; `src/folds.py`: fixed patient folds; `src/p2ev.py`: annotation-only hazard models
 - `scripts/`: download, indexing, feature build and the three experiments
 - `results/`: outputs of every experiment
