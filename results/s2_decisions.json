@@ -1,0 +1,22 @@
+{
+ "P1": {
+  "decision": "no-go",
+  "reason": "T1 fails; FIAS-only fails its bar; T2 fails; T3 fails: shelve P1"
+ },
+ "P2": {
+  "decision": "no-go",
+  "reason": "T4 fails for both feature sets: close P2 as a modelling paper, move its events-only findings into P5"
+ },
+ "P5": {
+  "decision": "go",
+  "reason": "P5 premise passes (a, b and c)"
+ },
+ "P3": {
+  "decision": "no-go",
+  "reason": "P2 full run not triggered; P3 premise passes"
+ },
+ "P4": {
+  "decision": "go",
+  "reason": "T7 passes"
+ }
+}

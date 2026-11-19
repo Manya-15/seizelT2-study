@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 R = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "results"
+NOTES_MARK = "## Notes added after seeing the results (post hoc)"
 
 
 def rd(name):
@@ -38,9 +39,11 @@ def main():
     # ---- R0
     if r0:
         bad = [c["check"] for c in r0["checks"] if not c["ok"]]
+        cnt = {c["check"]: c["rebuild"] for c in r0["checks"] if c["rule"] == "equal"}
         rows.append(("R0 rebuild reproduces pilot", "counts equal; AUROC and gains within 0.02",
-                     "; ".join(f"{c['check']}: {c['pilot']:.3f} -> {c['rebuild']:.3f}" if isinstance(c["pilot"], float)
-                               else f"{c['check']}: {c['pilot']} -> {c['rebuild']}" for c in r0["checks"]),
+                     f"{len(r0['checks']) - len(bad)} of {len(r0['checks'])} checks within bar "
+                     f"({cnt.get('P1 candidates')} candidates, {cnt.get('P1 true candidates')} true); detail in [s2_r0.md](s2_r0.md)"
+                     + (f"; off: {', '.join(bad)}" if bad else ""),
                      "", "**reproduced**" if r0["pass_"] else f"not reproduced ({len(bad)} of {len(r0['checks'])} checks off)"))
 
     dec = {}
@@ -68,7 +71,8 @@ def main():
         elif p1["t3"]["pass"]:
             dec["P1"] = ("reframe", "only T3 passes: reframe P1 around an ECG-led seizure state")
         else:
-            dec["P1"] = ("no-go", "T1 fails" + (", FIAS-only passes but T2 fails" if fias_ok else " (FIAS-only too)") + ", T3 fails: shelve P1")
+            dec["P1"] = ("no-go", "T1 fails; FIAS-only " + ("passes" if fias_ok else "fails") + " its bar; T2 "
+                         + ("passes" if t2["pass"] else "fails") + "; T3 fails: shelve P1")
 
     # ---- P2
     if p2:
@@ -123,7 +127,10 @@ def main():
     md += [f"| {a} | {b} | {c} | {d or '-'} | {e} |" for a, b, c, d, e in rows]
     md += ["", "## Decisions (rules of STAGE2_SPEC.md applied mechanically)", "", "| Proposal | Full 96-patient run | Reason |", "| --- | --- | --- |"]
     md += [f"| {k} | {v[0]} | {v[1]} |" for k, v in sorted(dec.items())]
-    (R / "s2_summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    # a hand-written section starting with NOTES_MARK (post hoc observations) survives regeneration
+    old = (R / "s2_summary.md").read_text(encoding="utf-8") if (R / "s2_summary.md").exists() else ""
+    tail = old[old.index(NOTES_MARK):] if NOTES_MARK in old else ""
+    (R / "s2_summary.md").write_text("\n".join(md) + "\n" + ("\n" + tail if tail else ""), encoding="utf-8", newline="\n")
     (R / "s2_decisions.json").write_text(json.dumps({k: dict(decision=v[0], reason=v[1]) for k, v in dec.items()}, indent=1))
     print("\n".join(md))
 

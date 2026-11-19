@@ -1,0 +1,84 @@
+{
+ "t6": {
+  "primary": {
+   "n_lead_seizures": 70,
+   "n_preictal_minutes": 2100,
+   "n_interictal_minutes": 25118,
+   "random_split_auroc": 0.9588078998119792,
+   "patient_split_auroc": 0.42355653484182704
+  },
+  "label_shift_120min": {
+   "n_lead_seizures": 59,
+   "random_split_auroc": 0.9746642698839436,
+   "patient_split_auroc": 0.48453330033261255
+  },
+  "fake_seizures": {
+   "replicates": [
+    {
+     "n_fake": 65,
+     "random_split_auroc": 0.9336277865589085,
+     "patient_split_auroc": 0.4542745227024683
+    },
+    {
+     "n_fake": 65,
+     "random_split_auroc": 0.9309150389307334,
+     "patient_split_auroc": 0.4960761184285935
+    },
+    {
+     "n_fake": 65,
+     "random_split_auroc": 0.9332389245254571,
+     "patient_split_auroc": 0.5329834397316868
+    },
+    {
+     "n_fake": 65,
+     "random_split_auroc": 0.9205599366871909,
+     "patient_split_auroc": 0.6231950403915061
+    },
+    {
+     "n_fake": 65,
+     "random_split_auroc": 0.9260944563039819,
+     "patient_split_auroc": 0.4879369683197034
+    }
+   ],
+   "random_split_auroc_mean": 0.9288872286012543
+  },
+  "shortcut_only": {
+   "random_split_auroc": 0.9265518351104545,
+   "patient_split_auroc": 0.5523285266932674
+  },
+  "identity_probe": {
+   "n_patients": 21,
+   "balanced_accuracy": 0.9948039567412638,
+   "chance": 0.047619047619047616
+  },
+  "alarm_view_patient_split": {
+   "threshold": 0.569535173036062,
+   "false_alarms_per_hour": 0.14810096345250418,
+   "sensitivity": 0.014285714285714285,
+   "chance_sensitivity": 0.07225651367144714,
+   "n_seizures": 70,
+   "patients": 21,
+   "patients_above_chance": 0,
+   "pooled_p": 0.9947524816008186
+  },
+  "p5_premise": {
+   "a_random_ge_0p75": true,
+   "b_patient_drop_ge_0p10": true,
+   "c_shift_or_fake_ge_0p70": true,
+   "pass": true
+  },
+  "p3_premise": {
+   "shortcut_random_ge_0p65": true,
+   "identity_bal_acc_ge_0p20": true,
+   "pass": true
+  }
+ },
+ "t7": {
+  "n_rows": 95464,
+  "n_ictal_seconds": 16216,
+  "random_split_auroc": 0.9524947746109722,
+  "patient_split_auroc": 0.7617749354561204,
+  "gap": 0.1907198391548518,
+  "pass": true
+ }
+}
