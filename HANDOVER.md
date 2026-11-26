@@ -25,6 +25,10 @@ everything that needs the data happens locally.
 - **Done locally (19-20 Nov):** download, feature rebuild, R0 (reproduced exactly), T1-T4, T6, T7,
   [results/s2_summary.md](results/s2_summary.md), [DECISIONS.md](DECISIONS.md). Sections 3-8 below are
   kept as the record of how that was run.
+- **Stage 3 (26 Nov):** three new-model ideas tested offline, all dropped; two post-hoc hypotheses
+  (heart rate leads at low false-alarm rates; label-free change detection complements supervised
+  detection) await confirmation on the 71 other training patients. See
+  [STAGE3_SPEC.md](STAGE3_SPEC.md) and the stage-3 section of [DECISIONS.md](DECISIONS.md).
 - **Not done:** T8 and the P4 reproduction (need Manya's CHB-MIT paths); the P5 full run (needs Manya's
   go for 82.7 GB more download and a stage-3 protocol first). See DECISIONS.md, "What to do next".
 

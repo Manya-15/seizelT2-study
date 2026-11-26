@@ -30,6 +30,27 @@ Literature points behind each test: [LITERATURE_NOTES.md](LITERATURE_NOTES.md).
 | P4 CHB-MIT / Siena audit | T7 detection leakage (gap >= 0.10) | random split 0.95 vs patient 0.76 | go |
 | P5 falsification benchmark | T6 standard protocol and controls | random 0.96, patient 0.42, label-shifted 0.97, fake seizures 0.93 | go (82.7 GB more download) |
 
+## Stage 3 (26 Nov 2026): three new-model ideas, offline tests
+
+Three ideas built on what SeizeIT2 has beyond EEG were each tested once on the 25 pilot patients
+(CPU only). The non-EEG signals are ECG, EMG and two motion sensors; the labels include seizure type,
+lobe and sleep/wake. Bars were fixed before running in [STAGE3_SPEC.md](STAGE3_SPEC.md); results are in
+[results/s3_summary.md](results/s3_summary.md), decisions in [DECISIONS.md](DECISIONS.md).
+
+| Idea | Deciding test | Result | Decision |
+| --- | --- | --- | --- |
+| 1. Multimodal detector for the blind spot of behind-the-ear EEG | fusion gain at 24 false alarms / 24 h, overall (bar +0.10) and frontal (bar +0.15) | +0.097 (-0.004 to 0.19); frontal +0.088 | drop |
+| 2. Seizure-type diary (impaired awareness, motor, sleep) | impaired vs aware, leave-one-patient-out (bar 0.75) | 0.16: awareness is confounded with patient identity | drop |
+| 3. Label-free detection from cross-modal consistency | per-second AUROC (bar 0.75) and gain over an own-history control (bar +0.05) | 0.749; -0.022 | drop |
+
+Two post-hoc observations are carried forward as hypotheses for new patients:
+- **Heart rate leads at low false-alarm rates.** At 6 false alarms per 24 h, heart rate alone reaches
+  18% of seizures against 5% for EEG.
+- **Label-free change detection complements supervised detection.** It matches the supervised
+  detector overall and covers frontal, hyperkinetic and sleep seizures better.
+
+Both are to be confirmed on the 71 other training patients, on Kaggle or Colab, before any GPU model is built.
+
 ## Pilot verdict
 
 On this pilot, neither proposal clears its own kill test.
@@ -156,7 +177,8 @@ Raw signals (11.3 GB) and feature tables are not in the repository; the commands
 ## Layout
 
 - `PILOT_SPEC.md`: protocol, verified dataset facts, pre-fixed decision rules
-- `STAGE2_SPEC.md`: stage-2 protocol; `DECISIONS.md`: stage-2 go / no-go per proposal and next steps
+- `STAGE2_SPEC.md`: stage-2 protocol; `STAGE3_SPEC.md`: stage-3 protocol; `DECISIONS.md`: go / no-go per proposal and idea, and next steps
+- `src/s3lib.py`: stage-3 event-level evaluation; `scripts/s3_*.py`: stage-3 tests (`s3_posthoc_*` are post hoc)
 - `src/feats.py`: per-second and per-minute feature tables; `src/folds.py`: fixed patient folds; `src/p2ev.py`: annotation-only hazard models
 - `scripts/`: download, indexing, feature build and the three experiments
 - `results/`: outputs of every experiment

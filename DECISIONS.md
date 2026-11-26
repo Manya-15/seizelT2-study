@@ -14,7 +14,7 @@ Every number is in [results/s2_summary.md](results/s2_summary.md). The rebuild r
 
 ## What to do next
 
-1. **P5 full run (needs Manya's go for the download).** Before downloading, freeze a short stage-3
+1. **P5 full run (needs Manya's go for the download).** Before downloading, freeze a short P5
    protocol that names the reported numbers:
    - the T6 battery unchanged on all 96 training patients (250 lead seizures, 215 with 35 minutes in the same run);
    - the alarm view against chance per patient;
@@ -34,3 +34,40 @@ Every number is in [results/s2_summary.md](results/s2_summary.md). The rebuild r
    One caveat for anyone reopening P1: T2's pre-registered combined model is built on a logistic
    reference that loses to the raw detector score (0.54 vs 0.66). So T2 understates what postictal
    features could add to a stronger detector. T1's failure decides P1 regardless.
+
+# Stage 3 decisions: three new-model ideas (26 Nov 2026)
+
+Pre-registered in [STAGE3_SPEC.md](STAGE3_SPEC.md); every number is in
+[results/s3_summary.md](results/s3_summary.md). Each idea had one offline test on the 25 pilot patients.
+None passed, so none goes to a GPU stage as written.
+
+| Idea | Decision | Reason |
+| --- | --- | --- |
+| 1. Multimodal detector for the blind spot of behind-the-ear EEG | **drop** | Fusion gains +0.10 overall (bar +0.10, lower bound -0.004) and +0.09 on frontal seizures (bar +0.15). The gain is larger on temporal seizures than frontal ones, the opposite of the blind-spot claim. Overall fusion is already published. |
+| 2. Seizure-type diary | **drop** | Awareness cannot be separated from patient identity: 12 vs 12 patients, 5 with both types, and only 9 such patients in the whole training split. Motor and sleep tagging need one obvious signal each (motion, pre-ictal heart rate), not a new model. |
+| 3. Label-free cross-modal detection | **drop** | The cross-modal score reaches 0.749 per-second AUROC (bar 0.75) and is *worse* than the same model without motion (0.770). |
+
+## What the failures point to (post hoc, needs new patients)
+
+Two observations came out of the analysis after the tests. Neither was a pre-registered test, and both
+were seen on the same 25 patients. They are hypotheses, not results:
+
+- **H1, heart rate leads at low false-alarm rates.** At 6 false alarms per 24 h, a heart-rate-only
+  detector reaches 18% of seizures against 5% for EEG only (+0.13, interval 0.003 to 0.20). The gain
+  holds whichever single patient is left out. Early fusion loses this advantage (14%).
+- **H2, label-free change detection complements supervised detection.** A detector with no seizure
+  labels (each signal against its own recent baseline) matches the supervised all-signal detector
+  overall (36% vs 36% at 24 per 24 h). It covers frontal, hyperkinetic and sleep seizures better,
+  and temporal ones worse.
+
+Together they suggest one new model: a heart-rate-led, label-efficient hybrid detector. It would
+combine a supervised detector, a label-free change score and a heart-rate pathway kept separate so
+fusion does not wash out its low-false-alarm advantage.
+
+**Next step.** Confirm H1 and H2 on patients these 25 never touched: the 71 other training patients.
+1. Pre-register H1 and H2 with fixed bars first.
+2. Run the data download, feature build and tests on Kaggle or Colab, which read the OpenNeuro
+   bucket directly (the 82.7 GB would take 15-23 h on the local connection).
+3. Only if H1 or H2 holds there does a raw-signal GPU model get built.
+
+The test split (sub-097..125) stays locked throughout.
