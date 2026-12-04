@@ -296,6 +296,24 @@ combine a supervised detector, a label-free change score and a separate heart-ra
     at 6 / 24 h 0.547 vs 0.053. The same code re-run locally on the pilot reproduces the
     stage-3 numbers exactly (H1 +0.132 there), so the difference is the patients, not the code. The pilot's leads were properties of those patients.
   - **Decision (STAGE4_SPEC rule):** H1 and H2 dropped; no heart-rate-led hybrid model.
+- **User's new idea (Idea C):** train separate per-patient models on all signals, merge them, and route a new patient
+  to the patterns it resembles. Version 2 is a network whose units are experts, with learned weights, routing and a
+  final activation. Literature scan, feasibility and a refined design are in
+  [IDEA_PATIENT_EXPERTS.md](IDEA_PATIENT_EXPERTS.md). Not pre-registered, not implemented.
+  - The idea is a mixture of experts (1991 onward). Its pieces exist in seizure work; a gated expert network for
+    multimodal wearable detection did not turn up.
+  - Constraint: over all 125 patients there are 883 seizures; 28 patients have a single seizure, and only 38 have 5 or
+    more. So the experts are built on patient neighbourhoods, not single patients.
+  - A new final activation cannot change sensitivity at a fixed false-alarm rate, because only the order of scores
+    matters. The maths goes into the merge instead: a gated generalised mean with learned order.
+  - On the user's request, the test split's annotations were read for seizure counts only (no signals, no models).
+- **User:** "Let's try the expert idea. Write the tests fully detailed, then we run the bigger test on Kaggle."
+  [STAGE5_SPEC.md](STAGE5_SPEC.md) is drafted with two decisive tests on the 96 training patients:
+  - **C1:** training on similar patients beats training on random ones;
+  - **C2:** the gated expert network beats the pooled detector.
+
+  A pass on C2 leads to one confirmation on the locked 29 (stage 6). Awaiting the user's approval before it is frozen
+  and the notebook is built.
 
 ## 7. Where things stand
 
@@ -305,6 +323,7 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 | P4 CHB-MIT / Siena audit | go (stage 2) | T8 event budget, then the Abdelhameed & Bayoumi reproduction. Inputs appear to be on disk in `F:\ACADEMIC RESEARCH PAPERS`: `chb-mit-scalp-eeg-database-1.0.0/`, `siena-scalp-eeg-database-1.0.0/`, `final/`, `CHB-MIT DB timestamp.csv` |
 | H1 / H2 confirmation (stage 4) | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
 | Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | pre-registered; notebook 2 ready | run `kaggle/s4_nb2_history_adapt.ipynb` on Kaggle, bring back the results zip |
+| Idea C, gated expert network (stage 5) | spec drafted ([STAGE5_SPEC.md](STAGE5_SPEC.md)) | user's approval, then freeze, build `kaggle/s5_patient_experts.ipynb` and check locally |
 | P1, P2, P3; stage-3 Ideas 1-3 | closed | their nulls are results for the P5 write-up |
 | Test split sub-097..125 | locked | untouched until a final, pre-registered evaluation |
 
