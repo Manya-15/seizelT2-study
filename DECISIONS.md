@@ -80,4 +80,19 @@ stage touched. The runs use two notebooks in `kaggle/`, which read the data dire
 +0.05 event sensitivity with a patient-bootstrap lower bound above 0.
 
 A test that passes becomes a component of a raw-signal GPU model, which gets its own protocol first. A test that
-fails is dropped. **Status:** notebooks ready; not yet run.
+fails is dropped.
+
+## Notebook 1 result (run on Kaggle 4 Dec 2026): H1 and H2 both dropped
+
+Every number is in [results/s4_summary.md](results/s4_summary.md).
+
+| Hypothesis | Decision | Result |
+| --- | --- | --- |
+| H1 heart rate leads at low false-alarm rates | **drop** | Reversed: `ecg` - `eeg` = -0.081 at 6 / 24 h (interval -0.230 to 0.040). It is negative whichever patient is left out. |
+| H2 label-free change score adds to supervised detection | **drop** | `hybrid2` - `all` = +0.025 at 24 / 24 h (interval -0.025 to 0.058), half the bar. It is +0.007 without one patient, and negative at 6 / 24 h. |
+
+Post hoc: the 25 pilot patients were picked for seizures per GB. Their seizures are short (median 14 s vs 72 s) and
+dense (8.2 vs 1.0 per day), so leads seen there did not carry over. The heart-rate-led hybrid model is not built.
+
+**Status:** notebook 2 (Ideas A and B) not yet run. If neither passes, stage 4 ends with P4 and P5 as the remaining
+work (rule in STAGE4_SPEC.md).

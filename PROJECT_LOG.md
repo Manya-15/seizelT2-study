@@ -18,6 +18,7 @@ the committed results files linked in each section.
 | 26 Nov | Stage 3: three ideas pre-registered and tested offline | All three fail; two post-hoc leads (H1, H2) | [STAGE3_SPEC.md](STAGE3_SPEC.md), `e328194`, `571413f` |
 | 4 Dec | Repository checked: GitHub up to date; local folder renamed `seizelT2-study_offline` | This log added | - |
 | 4 Dec | Stage 4 pre-registered: H1, H2, Ideas A, B on 71 unseen patients; two Kaggle notebooks that read OpenNeuro directly | Ready to run on Kaggle | [STAGE4_SPEC.md](STAGE4_SPEC.md), `297c120`, `c417936` |
+| 4 Dec | Stage 4 notebook 1 run on Kaggle (71 unseen patients) | H1 and H2 both fail; heart-rate-led hybrid dropped | [results/s4_summary.md](results/s4_summary.md) |
 
 ---
 
@@ -266,6 +267,35 @@ combine a supervised detector, a label-free change score and a separate heart-ra
   - Code (`src/s4lib.py`, `scripts/s4_*.py`) and notebooks (`kaggle/`) followed (`c417936`).
   - Smoke tests: one patient re-fetched from OpenNeuro gave feature tables identical to the pilot build, and both
     analysis scripts ran end to end on 6 pilot patients (plumbing only).
+- **First Kaggle attempt failed at `git clone`** (Kaggle could not authenticate to GitHub).
+  - **User:** "Why are you connecting git to the Kaggle notebook? No need. Fix both notebooks." Also: "Don't commit to
+    GitHub; ask me before any commit."
+  - Each notebook is now self-contained. The code is embedded as `%%writefile` cells: `folds.py`, `feats.py` and
+    `kaggle/stage4_engine.py`. File list, events index and signals come from OpenNeuro inside the notebook.
+  - Checks before handover:
+    - the engine's output equals `scripts/s4_*.py` exactly on 6 pilot patients;
+    - the index rebuilt from OpenNeuro equals the repository's;
+    - both notebooks ran end to end in a folder with no repository.
+- **Notebook 1 run on Kaggle** (user, 4 Dec). The run checks out:
+  - 71 of 71 patients usable, 1,909 runs, 0 build errors;
+  - the embedded code was identical to the local files;
+  - download and build took 21 min, the tests 27 min.
+
+  **Both pre-registered tests fail:**
+  - **H1 reversed.** Heart rate 0.466 vs EEG 0.547 at 6 false alarms / 24 h: -0.081, interval -0.230 to 0.040. It
+    is negative whichever patient is left out, and EEG leads in every seizure-duration band.
+  - **H2 too small.** `hybrid2` 0.789 vs `all` 0.764 at 24 / 24 h: +0.025, interval -0.025 to 0.058. Of the 11
+    seizures gained, 6 come from one patient (sub-034); without that patient the gain is +0.007. At 6 / 24 h the
+    hybrid is worse (-0.034, interval -0.073 to -0.006).
+  - **Post hoc.** The pilot patients were picked for seizures per GB:
+    - median seizure 14 s vs 72 s here;
+    - 8.2 seizures per day vs 1.0;
+    - 61% of seizures under 20 s vs 8%.
+
+    Every detector is far more sensitive on the unseen patients: `all` at 24 / 24 h scores 0.764 vs 0.355, and `eeg`
+    at 6 / 24 h 0.547 vs 0.053. The same code re-run locally on the pilot reproduces the
+    stage-3 numbers exactly (H1 +0.132 there), so the difference is the patients, not the code. The pilot's leads were properties of those patients.
+  - **Decision (STAGE4_SPEC rule):** H1 and H2 dropped; no heart-rate-led hybrid model.
 
 ## 7. Where things stand
 
@@ -273,7 +303,7 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 | --- | --- | --- |
 | P5 falsification benchmark | go (stage 2) | user's go for 82.7 GB download (about 15-23 h locally, or run on Kaggle / Colab); a P5 protocol first |
 | P4 CHB-MIT / Siena audit | go (stage 2) | T8 event budget, then the Abdelhameed & Bayoumi reproduction. Inputs appear to be on disk in `F:\ACADEMIC RESEARCH PAPERS`: `chb-mit-scalp-eeg-database-1.0.0/`, `siena-scalp-eeg-database-1.0.0/`, `final/`, `CHB-MIT DB timestamp.csv` |
-| H1 / H2 confirmation (stage 4) | pre-registered; notebook 1 ready | run `kaggle/s4_nb1_hybrid.ipynb` on Kaggle, bring back the results zip |
+| H1 / H2 confirmation (stage 4) | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
 | Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | pre-registered; notebook 2 ready | run `kaggle/s4_nb2_history_adapt.ipynb` on Kaggle, bring back the results zip |
 | P1, P2, P3; stage-3 Ideas 1-3 | closed | their nulls are results for the P5 write-up |
 | Test split sub-097..125 | locked | untouched until a final, pre-registered evaluation |
@@ -286,7 +316,7 @@ combine a supervised detector, a label-free change score and a separate heart-ra
   intervals (2,000 draws).
 - The test split is never read.
 - Nulls are reported as results. Nothing is retuned on the same patients after it fails.
-- Every step that produces results is committed and pushed to `main`.
+- Every step that produces results is committed and pushed to `main`, but only after the user says yes (from 4 Dec).
 
 ## 9. Where everything is
 

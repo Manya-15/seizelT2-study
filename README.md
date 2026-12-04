@@ -62,7 +62,21 @@ straight from the OpenNeuro bucket, build the features with the unchanged pipeli
 | [kaggle/s4_nb1_hybrid.ipynb](kaggle/s4_nb1_hybrid.ipynb) | H1 heart rate vs EEG at 6 false alarms / 24 h; H2 supervised + label-free change score vs supervised at 24 / 24 h | >= +0.05, lower bound > 0 |
 | [kaggle/s4_nb2_history_adapt.ipynb](kaggle/s4_nb2_history_adapt.ipynb) | A candidates re-ranked with a seizure-history prior; B detector with per-patient label-free normalisation, both at 24 / 24 h | >= +0.05, lower bound > 0 |
 
-Status: notebooks ready, not yet run on the unseen patients.
+The notebooks are self-contained:
+- **No repository or git at run time.** `kaggle/build_notebooks.py` embeds `src/folds.py`, `src/feats.py` and
+  `kaggle/stage4_engine.py` as `%%writefile` cells.
+- **Everything else comes from OpenNeuro.** That includes the file list and the seizure index.
+- **Verified locally:**
+  - the engine reproduces `scripts/s4_*.py` exactly on 6 pilot patients;
+  - the index built from OpenNeuro equals `data/index`;
+  - both notebooks run end to end with no repository on the path.
+
+**Notebook 1 result (4 Dec): H1 and H2 both fail** ([results/s4_summary.md](results/s4_summary.md)).
+- Heart rate does *worse* than EEG at 6 false alarms / 24 h: 0.466 vs 0.547.
+- The hybrid adds +0.025 at 24 / 24 h, against a bar of +0.05; most of that comes from one patient.
+- The pilot leads came from its unusual patients, with short and dense seizures.
+
+Notebook 2 (Ideas A and B) not yet run.
 
 ## Pilot verdict
 

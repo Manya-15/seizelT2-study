@@ -1,0 +1,269 @@
+{
+ "note": "post hoc; no verdict in STAGE4_SPEC.md changes",
+ "H1_by_patient": {
+  "ecg_better": 19,
+  "eeg_better": 28,
+  "tie": 24,
+  "largest_for_eeg": {
+   "sub-034": {
+    "n": 30,
+    "eeg6": 13,
+    "ecg6": 1
+   },
+   "sub-092": {
+    "n": 6,
+    "eeg6": 5,
+    "ecg6": 0
+   },
+   "sub-022": {
+    "n": 7,
+    "eeg6": 4,
+    "ecg6": 0
+   },
+   "sub-015": {
+    "n": 9,
+    "eeg6": 5,
+    "ecg6": 1
+   }
+  },
+  "largest_for_ecg": {
+   "sub-074": {
+    "n": 9,
+    "eeg6": 1,
+    "ecg6": 4
+   },
+   "sub-030": {
+    "n": 7,
+    "eeg6": 1,
+    "ecg6": 5
+   },
+   "sub-072": {
+    "n": 20,
+    "eeg6": 13,
+    "ecg6": 17
+   },
+   "sub-073": {
+    "n": 75,
+    "eeg6": 49,
+    "ecg6": 54
+   }
+  }
+ },
+ "H1_by_seizure": {
+  "eeg_only": 71,
+  "ecg_only": 45,
+  "both": 105,
+  "neither": 101
+ },
+ "patient_weighted": {
+  "eeg6": 0.553,
+  "ecg6": 0.434,
+  "all24": 0.743,
+  "hybrid224": 0.772,
+  "all6": 0.627,
+  "hybrid26": 0.62
+ },
+ "H2_by_seizure": {
+  "gained": 11,
+  "lost": 3,
+  "gained_list": [
+   {
+    "sub": "sub-034",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "awake",
+    "duration": 12.0
+   },
+   {
+    "sub": "sub-034",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "awake",
+    "duration": 9.0
+   },
+   {
+    "sub": "sub-034",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "asleep",
+    "duration": 14.0
+   },
+   {
+    "sub": "sub-034",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "asleep",
+    "duration": 28.0
+   },
+   {
+    "sub": "sub-034",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "awake",
+    "duration": 17.0
+   },
+   {
+    "sub": "sub-034",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "awake",
+    "duration": 22.0
+   },
+   {
+    "sub": "sub-045",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "awake",
+    "duration": 138.0
+   },
+   {
+    "sub": "sub-057",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "asleep",
+    "duration": 36.0
+   },
+   {
+    "sub": "sub-062",
+    "lobe": "temporal",
+    "motor": "non-motor",
+    "vig": "asleep",
+    "duration": 25.0
+   },
+   {
+    "sub": "sub-062",
+    "lobe": "temporal",
+    "motor": "non-motor",
+    "vig": "asleep",
+    "duration": 28.0
+   },
+   {
+    "sub": "sub-089",
+    "lobe": "frontal",
+    "motor": "hyperkinetic",
+    "vig": "awake",
+    "duration": 54.0
+   }
+  ],
+  "lost_list": [
+   {
+    "sub": "sub-015",
+    "lobe": "temporal",
+    "motor": "other motor",
+    "vig": "awake",
+    "duration": 43.0
+   },
+   {
+    "sub": "sub-022",
+    "lobe": "temporal",
+    "motor": "other motor",
+    "vig": "awake",
+    "duration": 25.0
+   },
+   {
+    "sub": "sub-081",
+    "lobe": "temporal",
+    "motor": "unknown",
+    "vig": "un",
+    "duration": 33.0
+   }
+  ]
+ },
+ "H2_by_patient": {
+  "hybrid2_better": 5,
+  "all_better": 3,
+  "tie": 63
+ },
+ "H2_without_sub034": 0.007,
+ "hybrid2_minus_all_at_6": {
+  "gain": -0.034,
+  "ci95": [
+   -0.07289106301861406,
+   -0.005596233131322247
+  ]
+ },
+ "by_duration": {
+  "<30 s": {
+   "n": 65.0,
+   "eeg6": 0.292,
+   "ecg6": 0.169,
+   "all24": 0.492,
+   "hybrid2_24": 0.6
+  },
+  "30-60 s": {
+   "n": 69.0,
+   "eeg6": 0.565,
+   "ecg6": 0.391,
+   "all24": 0.696,
+   "hybrid2_24": 0.696
+  },
+  "60-120 s": {
+   "n": 143.0,
+   "eeg6": 0.629,
+   "ecg6": 0.608,
+   "all24": 0.895,
+   "hybrid2_24": 0.895
+  },
+  ">120 s": {
+   "n": 45.0,
+   "eeg6": 0.622,
+   "ecg6": 0.556,
+   "all24": 0.844,
+   "hybrid2_24": 0.867
+  }
+ },
+ "makeup": {
+  "unseen71": {
+   "patients": 71,
+   "hours": 7597.8,
+   "seizures": 322,
+   "seizures_per_day": 1.02,
+   "median_duration_s": 72.5,
+   "share_shorter_than_20s": 0.084,
+   "top_patient_share": 0.233,
+   "top5_share": 0.444,
+   "share_lobe": {
+    "temporal": 0.422,
+    "frontal": 0.422,
+    "other/unknown": 0.155
+   },
+   "share_motor": {
+    "hyperkinetic": 0.339,
+    "other motor": 0.314,
+    "non-motor": 0.202,
+    "unknown": 0.146
+   },
+   "share_vig": {
+    "awake": 0.602,
+    "asleep": 0.304,
+    "un": 0.093
+   }
+  },
+  "pilot25": {
+   "patients": 25,
+   "hours": 1116.9,
+   "seizures": 380,
+   "seizures_per_day": 8.17,
+   "median_duration_s": 14.0,
+   "share_shorter_than_20s": 0.611,
+   "top_patient_share": 0.197,
+   "top5_share": 0.687,
+   "share_lobe": {
+    "other/unknown": 0.5,
+    "frontal": 0.297,
+    "temporal": 0.203
+   },
+   "share_motor": {
+    "non-motor": 0.484,
+    "hyperkinetic": 0.342,
+    "unknown": 0.147,
+    "other motor": 0.026
+   },
+   "share_vig": {
+    "asleep": 0.463,
+    "awake": 0.395,
+    "un": 0.142
+   }
+  }
+ }
+}
