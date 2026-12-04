@@ -303,6 +303,11 @@ combine a supervised detector, a label-free change score and a separate heart-ra
     history (`rerank_diary`) reaches 0.814, +0.040 over the raw score.
   - **B:** `adapt` 0.783 vs `all` 0.773 at 24 / 24 h: +0.009, interval -0.041 to 0.050.
   - **Decision (STAGE4_SPEC rule):** A and B dropped. Stage 4 closes with nothing passing; P4 and P5 remain.
+  - **Post hoc (5 Dec):** `all` scored 0.764 in notebook 1 and 0.773 here, on the same patients.
+    - The training rows, columns, seed and LightGBM version were identical; the fitted models were not.
+    - The two sessions ran on different Kaggle images, so most likely on different machines.
+    - About 0.01 at 24 / 24 h is therefore run-to-run noise between Kaggle sessions
+      ([results/s4_summary.md](results/s4_summary.md)).
 - **User's new idea (Idea C):** train separate per-patient models on all signals, merge them, and route a new patient
   to the patterns it resembles. Version 2 is a network whose units are experts, with learned weights, routing and a
   final activation. Literature scan, feasibility and a refined design are in
@@ -346,7 +351,8 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 
 ## 9. Where everything is
 
-- Protocols: [PILOT_SPEC.md](PILOT_SPEC.md), [STAGE2_SPEC.md](STAGE2_SPEC.md), [STAGE3_SPEC.md](STAGE3_SPEC.md)
+- Protocols: [PILOT_SPEC.md](PILOT_SPEC.md), [STAGE2_SPEC.md](STAGE2_SPEC.md), [STAGE3_SPEC.md](STAGE3_SPEC.md),
+  [STAGE4_SPEC.md](STAGE4_SPEC.md)
 - Decisions: [DECISIONS.md](DECISIONS.md); overview: [README.md](README.md); pilot story: [REPORT.md](REPORT.md)
 - Results: `results/` (`p1*`, `p2*` pilot; `s2_*` stage 2; `s3_*` stage 3; `r0/` the reproduction)
 - Code: `src/feats.py` (features), `src/folds.py` (patient folds), `src/s3lib.py` (stage-3

@@ -148,7 +148,16 @@ Per-second AUROC: all 0.914, adapt 0.926.
 - False alarms per patient at the pooled 24 / 24 h cutoff: `all` median 20.2, 90th percentile 41.3, max 143.2;
   `adapt` median 21.9, 90th percentile 43.7, max 93.1. One patient is above 3 times the pooled rate with each.
 - Group intervals (lobe, motor type, awareness, vigilance) are wide with 322 seizures; none is read as a finding.
-- `all` scores 0.773 at 24 / 24 h here and 0.764 in notebook 1 on the same patients (not investigated).
+- `all` scores 0.773 at 24 / 24 h here and 0.764 in notebook 1 on the same patients. Checked post hoc (5 Dec):
+  - both notebooks train `all` on the same rows (same sampling seed and sequence), with the same 66 float32
+    columns, the same LightGBM 4.6.0 settings and seed;
+  - the fitted models still differ: permissive threshold 0.01095 vs 0.01067, per-second AUROC 0.9144 vs 0.9138;
+  - the only recorded environment difference is the Python patch version (3.13.16 vs 3.13.18), so the two runs
+    used different Kaggle images and most likely different machines.
+
+  The likely cause is LightGBM's multi-threaded floating-point sums giving slightly different trees on different
+  hardware. So about 0.01 at 24 / 24 h is run-to-run noise between Kaggle sessions, a fifth of the +0.05 bar.
+  Comparisons within one run share the same models and are not affected.
 
 ## Decisions for notebook 2 (rules of STAGE4_SPEC.md applied mechanically)
 
