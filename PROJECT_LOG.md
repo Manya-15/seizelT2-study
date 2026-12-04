@@ -1,0 +1,289 @@
+# SeizeIT2 study: project log
+
+What was proposed and when, what each test found, and what was done next. Compiled 4 Dec 2026 from
+the working conversation with Claude Code and the repository history (`git log`). Numbers come from
+the committed results files linked in each section.
+
+## Timeline at a glance
+
+| Date (2026) | What | Outcome | Record |
+| --- | --- | --- | --- |
+| to 17 Nov | 2.5 years of CHB-MIT / Siena work; audit names a SeizeIT2 wearable benchmark as the top pick | Background; nothing published | `../../RESEARCH_HANDOFF.md` |
+| 17 Nov | Proposals P1-P5 written (claude.ai project "EEG") | P1, P2 modelling; P3 stretch; P4, P5 evaluation | not in repo |
+| 18-19 Nov | Pilot on 25 SeizeIT2 patients (cloud session) | P1 and P2 fail their kill tests | [REPORT.md](REPORT.md), commit `4684d01` |
+| 19 Nov | Review finds two weaknesses; stage 2 pre-registered; handover written | Tests T1-T8 with fixed bars | [STAGE2_SPEC.md](STAGE2_SPEC.md), `4a62f8e`-`6be603e` |
+| 19 Nov evening | Local session: data download, feature rebuild, R0 reproduction | Pilot reproduced exactly | `f700234` |
+| 19-20 Nov night | Stage 2 tests run, decisions made | P1 shelved, P2 closed, P3 no-go, P4 go, P5 go | [DECISIONS.md](DECISIONS.md), `36da993`, `b2a9e0a` |
+| 20 Nov | Brainstorm: user wants a new model, not a benchmark | Official SeizeIT2 repo studied; three multimodal ideas proposed | this log, section 4 |
+| 26 Nov | Stage 3: three ideas pre-registered and tested offline | All three fail; two post-hoc leads (H1, H2) | [STAGE3_SPEC.md](STAGE3_SPEC.md), `e328194`, `571413f` |
+| 4 Dec | Repository checked: GitHub up to date; local folder renamed `seizelT2-study_offline` | This log added | - |
+
+---
+
+## 0. Before this study (to 17 Nov 2026)
+
+Source: `F:\ACADEMIC RESEARCH PAPERS\RESEARCH_HANDOFF.md` (compiled 17 Nov 2026).
+
+- About 2.5 years on scalp EEG (CHB-MIT, Siena). The main pieces of work were:
+  - a 4-class PSD-peak-feature framework;
+  - a parameter-verified reproduction of Abdelhameed & Bayoumi (98.79% on CHB-MIT);
+  - a hand-built 197-row seizure-interval sheet (`CHB-MIT DB timestamp.csv`);
+  - two 15-paper literature reviews.
+- Key finding of the November audit: CHB-MIT holds only about 33 usable prediction events at a
+  30-minute pre-ictal window, so published 90-99% prediction results there cannot be measuring what
+  they claim.
+- The audit ranked a first prediction benchmark on **SeizeIT2** (OpenNeuro ds005873: 125 patients,
+  ~11,600 h, wearable EEG + ECG + EMG + motion) as the top direction.
+- The **17 Nov proposals document** turned this into five proposals:
+  - **P1** seizure-lifecycle detector: a postictal footprint to filter false alarms, plus an
+    "EEG-silent" seizure state;
+  - **P2** decomposed seizure hazard: patient rate, drift, clustering kernel, physiology;
+  - **P3** stretch: shortcut learning in pre-ictal protocols;
+  - **P4** CHB-MIT / Siena evaluation audit;
+  - **P5** falsification benchmark on SeizeIT2.
+
+## 1. Pilot (18-19 Nov, cloud session)
+
+Protocol fixed first in [PILOT_SPEC.md](PILOT_SPEC.md); results in [REPORT.md](REPORT.md) and [README.md](README.md).
+
+**Day-1 data facts (all 125 patients, annotations only).**
+- `channels` and `confidence` are empty for every seizure, so P1's EEG-silent state cannot be
+  labelled.
+- All timestamps read 2000-01-01, so gaps between runs are unknown.
+- The copy holds 883 seizures (the README says 886). Sampling is 256 Hz, motion 25 Hz.
+- Official split: sub-001..096 for training, sub-097..125 for testing. The test split has been
+  locked ever since.
+
+**Pilot subset.** 25 training patients picked for seizures per GB: 608 EDF files, 1,117 h, 380
+seizures. Features: one row per second (Table A) and one row per minute (Table B), all causal.
+
+| Proposal | Test | Result | Verdict |
+| --- | --- | --- | --- |
+| P1 | Postictal change separates true from false detector candidates (bar AUROC 0.70) | 0.52 (0.55 within patient) | fail |
+| P1 | Postictal evidence cuts false alarms by >= 30% | -9% to +5% | fail |
+| P2 | Drift and clustering kernel add skill over a patient rate | -0.17 / -0.37 bits | fail as specified |
+| P2 | Physiology adds skill over patient rate + recent seizures | -0.31 / -0.11 bits, identical when time-shifted | fail |
+
+**What held up.**
+- A running patient rate is a very strong baseline: +1.20 bits per seizure, and its riskiest 10%
+  of minutes hold 55% of seizures.
+- Seizures cluster: 3.6 times the expected rate in the 10 minutes after a seizure, back to
+  baseline in about 2 h.
+- A weak postictal footprint exists (single features 0.59-0.62). It is clearer for focal impaired
+  awareness seizures (FIAS, 0.66) and absent for focal aware ones (0.48).
+
+## 2. Review and stage-2 pre-registration (19 Nov, cloud session)
+
+A review found two weaknesses that could have hidden a real P1 effect:
+- **Contaminated baselines.** When a seizure follows a recent one, P1's "before" window sits inside
+  the previous seizure's aftermath. Post hoc AUROC was 0.41 for those candidates, 0.59 for clean
+  ones, and 0.70 for FIAS with clean baselines.
+- **Overfitting second stage.** P1's gradient-boosting classifier lost to the raw detector score.
+
+Stage 2 was then pre-registered in [STAGE2_SPEC.md](STAGE2_SPEC.md):
+- T1-T3 for P1 (clean-baseline postictal test, false-alarm value, heart rate on missed seizures);
+- T4 for P2 (two new physiology feature sets) and T5 (power);
+- T6 for P3/P5 (standard pre-ictal protocol against label-shift, fake-seizure and identity
+  controls);
+- T7 and T8 for P4 (detection leakage, CHB-MIT event budget).
+
+Annotation-only checks ([results/s2_annot.md](results/s2_annot.md)): 250 lead seizures in the 96
+training patients, 77 in the pilot. The test code was smoke-tested on synthetic tables. The cloud
+session could not reach OpenNeuro, so it wrote [HANDOVER.md](HANDOVER.md) for a local session.
+
+## 3. Stage 2 run locally (19-20 Nov, this conversation)
+
+**Request (19 Nov).** "Access the GitHub to see what is going on, and read HANDOVER.md to know what
+to do."
+
+**Setup and data.**
+- Cloned the repo and created `.venv` (Python 3.11.6, pandas < 3).
+- Downloaded the pilot subset: 771 files, 12.1 GB, 0 failures. The connection ran at 1-1.6 MB/s
+  (measured: the link, not the server, was the limit), so it took about 2.2 h.
+- Built features patient by patient while the download ran (`scratch/build_loop.py`): 25 patients,
+  163 runs, 1,116.9 h, no build errors.
+
+**Smoke test and one fix.**
+- Ran every script on 3 real patients before the full run.
+- `s2_p1.py` crashed when every bootstrap draw was undefined. It now reports no interval in that
+  case and counts it as a fail. No bar or model changed (commit `f790609`).
+- `scripts/s2_summary.py` was written **before any result was seen**, to apply the decision rules
+  mechanically.
+
+**R0: does the rebuild reproduce the pilot?** Yes, exactly: 8 of 8 checks pass, with 2,518
+candidates / 193 true. The rebuilt candidate file is byte-identical to the pilot's (`f700234`,
+[results/s2_r0.md](results/s2_r0.md)).
+
+**Stage 2 results** ([results/s2_summary.md](results/s2_summary.md)):
+
+| Test | Bar | Result | Verdict |
+| --- | --- | --- | --- |
+| T1 clean-baseline postictal | AUROC >= 0.70, lower bound > 0.60 | 0.58 (0.47-0.73) | fail |
+| T1, FIAS only | same bar | 0.75 (0.54-0.88) | fail |
+| T2 false alarms at 30% sensitivity | >= 30% fewer | 53% more | fail |
+| T3 heart rate on missed seizures | AUROC >= 0.70, lower bound > 0.60 | 0.72 (0.55-0.81), 100 seizures | fail |
+| T4 normalised / short-horizon physiology | beats 19 of 20 time-shifted copies | no timing gain | fail |
+| T6 P5 premise | random split >= 0.75; patient split 0.10 lower; controls >= 0.70 | 0.96; 0.42; label shift 0.97, fake seizures 0.93 | pass |
+| T6 P3 premise | shortcut-only >= 0.65; identity >= 0.20 | 0.93; 0.995 | pass |
+| T7 detection leakage | random split >= patient split + 0.10 | 0.95 vs 0.76 | pass |
+
+**Decisions** ([DECISIONS.md](DECISIONS.md), commits `36da993`, `b2a9e0a`):
+- P1 shelved;
+- P2 closed as a modelling paper, its events-only findings moved into P5;
+- P3 no-go, because P2's full run was not triggered;
+- **P4 go**: needs T8 and the local CHB-MIT data;
+- **P5 go**: needs 82.7 GB more download for the 71 remaining training patients.
+
+A caveat was also recorded. T2's combined model is built on a logistic reference that loses to
+the raw detector score (0.54 vs 0.66), so T2 understates what postictal features could add.
+
+## 4. Choosing what next: "a new model, not a benchmark" (20 Nov)
+
+**User:** "What ideas do we have to work on?" Answer: P5 as the strongest paper, P4 as its
+scalp-EEG companion, the closed proposals' findings folded into P5, and a few post-hoc leads.
+
+**User:** "Both P4 and P5 are benchmark papers, no new finding. I want a new model." The evidence
+says forecasting is dead on this dataset but detection has headroom: the official baseline gives
+11 false alarms per hour. First round of model ideas:
+- **A.** Detector with a seizure-history prior (patient rate + clustering kernel, the parts of P2
+  that held).
+- **B.** Detector that adapts to each new patient without labels (patient identity is 99.5%
+  decodable).
+- **C.** ECG / motion-led detection for seizures the EEG cannot see.
+- A self-supervised foundation model was ruled out on this machine (no GPU; EEG foundation models
+  barely beat random initialisation on SeizeIT2).
+
+**User:** shared the official repo [mbhagubai/seizeit2](https://github.com/mbhagubai/seizeit2):
+"SeizeIT2 has a lot more than EEG; maybe something unique." Findings:
+- **Official baseline.** The ChronoNet baseline uses **only the 2 behind-the-ear EEG channels**.
+  ECG, EMG and motion (about 78 GB of the dataset) are unused.
+- **Official split.** The official code uses the same 29 patients (sub-097..125) for validation and
+  test.
+- **Labels.** Every seizure carries an ILAE 2017 type (awareness, motor / non-motor, motor subtype),
+  onset side, onset lobe and sleep/wake state.
+- **Montage.** Electrodes were placed on the suspected seizure side, but the montage does **not**
+  reliably match the recorded side (sub-056, sub-090, sub-004, sub-059 mismatch).
+- **Training-split label counts (96 patients, 702 seizures).**
+  - Awareness: FIA 289 (54 patients), FA 274 (27), FBTC 33.
+  - Motor 317, non-motor 249.
+  - Onset side: left 325, right 77, unknown 293.
+  - Onset lobe: frontal 249, temporal 213.
+  - Asleep 274, awake 344.
+  - Side and lobe are nearly constant per patient. Only 9 patients have both FA and FIA seizures.
+- **Pilot detector blind spot.** At 50 false alarms per 24 h it reached 35% of frontal vs 65% of
+  temporal seizures, and 39% of non-motor seizures.
+
+**User's compute plan:** small offline tests first; then Kaggle / Colab GPU for bigger tests; the
+lab GPU VM only for ideas that are clearly worth it.
+
+**Second round, three multimodal ideas:**
+1. **Multimodal detector for the blind spot** of behind-the-ear EEG (frontal, non-motor seizures).
+2. **Automatic seizure-type diary:** impaired awareness, motor, sleep.
+3. **Label-free detection from cross-modal consistency:** seizures break the normal link between
+   movement and heart rate / EEG.
+
+## 5. Stage 3: offline tests of the three ideas (26 Nov)
+
+**User:** "Yes, run the tests", then "do in-depth testing and analysis offline; for intensive work
+we will use Colab and Kaggle."
+
+**Literature check:**
+- Overall EEG + ECG + EMG fusion on SeizeIT2 is already published: Zhang et al. 2024, arXiv
+  2403.13066, and PhysioWave-T, arXiv 2611.08969 (61% to 79% sensitivity at 11 false alarms per
+  hour). Idea 1 therefore rested only on its blind-spot claim.
+- No wearable seizure-type classifier and no cross-modal-residual detector were found.
+
+**Pre-registration.** [STAGE3_SPEC.md](STAGE3_SPEC.md) was committed and pushed before any run
+(`e328194`). Each idea got one test with fixed bars on the 25 pilot patients, CPU only.
+
+**Code:**
+- [src/s3lib.py](src/s3lib.py): event-level evaluation, with sensitivity at 6 / 12 / 24 / 50 false
+  alarms per 24 h, seizure groups and a patient bootstrap;
+- [scripts/s3_detect.py](scripts/s3_detect.py) (Idea 1), [scripts/s3_types.py](scripts/s3_types.py)
+  (Idea 2), [scripts/s3_xmodal.py](scripts/s3_xmodal.py) (Idea 3).
+
+All were smoke-tested on 3 patients first. The rebuilt pilot detector again gave exactly 2,518 / 193
+candidates.
+
+**Results** ([results/s3_summary.md](results/s3_summary.md), commit `571413f`):
+
+| Idea | Deciding test (bar) | Result | Decision |
+| --- | --- | --- | --- |
+| 1. Multimodal blind-spot detector | fusion gain at 24 false alarms / 24 h: overall >= +0.10, frontal >= +0.15 | +0.097 (-0.004 to 0.19); frontal +0.088 | drop |
+| 2. Seizure-type diary | impaired vs aware, leave-one-patient-out, AUROC >= 0.75 | 0.16; motor 0.58; sleep 0.76 | drop |
+| 3. Cross-modal consistency | per-second AUROC >= 0.75 and >= +0.05 over an own-history control | 0.749; -0.022 | drop |
+
+Why each failed:
+- **Idea 1.** Fusion helps temporal seizures (+0.18) more than frontal ones (+0.09), the opposite of
+  the hypothesis. Even with all signals, 79% of frontal seizures stay missed.
+- **Idea 2.** Awareness is almost a per-patient constant, so held-out-patient models learn who the
+  patient is.
+  - Post hoc: random patient-level labels give held-out AUROCs from 0.20 to 0.78, so the test had
+    no power.
+  - Motor and sleep need one obvious signal each: motion during the seizure 0.88; heart rate before
+    it 0.90.
+- **Idea 3.** Conditioning on movement removed the seizure's own movement-linked changes along with
+  the artefacts. Every target got worse than its own-history control.
+
+**Post-hoc leads** (not pre-registered, seen on the same 25 patients, so hypotheses only;
+[scripts/s3_posthoc_detect.py](scripts/s3_posthoc_detect.py),
+[scripts/s3_posthoc_types.py](scripts/s3_posthoc_types.py)):
+- **H1, heart rate leads at low false-alarm rates.**
+  - At 6 false alarms per 24 h, heart rate alone reaches 18.4% of seizures vs 5.3% for EEG alone
+    (+0.13, 0.003 to 0.20).
+  - It holds whichever single patient is left out (+0.10 to +0.15).
+  - Early fusion of all signals loses this advantage (14.2%). The lead disappears by 50 false
+    alarms per 24 h.
+- **H2, label-free change detection complements supervised detection.**
+  - Comparing each signal with its own recent baseline, with no seizure labels, reaches 36% at
+    24 / 24 h, the same as the supervised all-signal detector.
+  - It catches more frontal (26% vs 21%), hyperkinetic (49% vs 43%) and sleep (43% vs 36%)
+    seizures, and fewer temporal ones (29% vs 52%).
+
+Together H1 and H2 suggest one candidate model: a **heart-rate-led hybrid detector**. It would
+combine a supervised detector, a label-free change score and a separate heart-rate pathway.
+
+**Proposed next step (awaiting the user's go).**
+1. Pre-register H1 and H2.
+2. Confirm them on the **71 training patients these tests never touched**, on Kaggle or Colab,
+   which read the OpenNeuro bucket directly.
+3. Build a raw-signal GPU model only if a hypothesis holds there.
+
+## 6. 4 Dec
+
+- **User:** "Update the git with everything." GitHub `main` already equalled the local copy
+  (`571413f`). Raw signals, feature tables, `.venv` and `scratch/` stay out of git by design.
+- The local folder had been renamed from `seizelT2-study` to `seizelT2-study_offline`. Same
+  repository, same remote.
+- This log was added.
+
+## 7. Where things stand
+
+| Item | State | Needs |
+| --- | --- | --- |
+| P5 falsification benchmark | go (stage 2) | user's go for 82.7 GB download (about 15-23 h locally, or run on Kaggle / Colab); a P5 protocol first |
+| P4 CHB-MIT / Siena audit | go (stage 2) | T8 event budget, then the Abdelhameed & Bayoumi reproduction. Inputs appear to be on disk in `F:\ACADEMIC RESEARCH PAPERS`: `chb-mit-scalp-eeg-database-1.0.0/`, `siena-scalp-eeg-database-1.0.0/`, `final/`, `CHB-MIT DB timestamp.csv` |
+| H1 / H2 confirmation (stage 4) | proposed | user's go; pre-registration; Kaggle / Colab notebook for the 71 unseen training patients |
+| Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | never tested | could be folded into the stage-4 hybrid detector |
+| P1, P2, P3; stage-3 Ideas 1-3 | closed | their nulls are results for the P5 write-up |
+| Test split sub-097..125 | locked | untouched until a final, pre-registered evaluation |
+
+## 8. Rules followed throughout
+
+- Bars, features, windows and models are fixed in a spec and pushed **before** a test runs.
+  Anything decided after seeing results is labelled post hoc and changes no verdict.
+- Evaluation is always by held-out patient (`src/folds.py`, seed 20261118), with patient-bootstrap
+  intervals (2,000 draws).
+- The test split is never read.
+- Nulls are reported as results. Nothing is retuned on the same patients after it fails.
+- Every step that produces results is committed and pushed to `main`.
+
+## 9. Where everything is
+
+- Protocols: [PILOT_SPEC.md](PILOT_SPEC.md), [STAGE2_SPEC.md](STAGE2_SPEC.md), [STAGE3_SPEC.md](STAGE3_SPEC.md)
+- Decisions: [DECISIONS.md](DECISIONS.md); overview: [README.md](README.md); pilot story: [REPORT.md](REPORT.md)
+- Results: `results/` (`p1*`, `p2*` pilot; `s2_*` stage 2; `s3_*` stage 3; `r0/` the reproduction)
+- Code: `src/feats.py` (features), `src/folds.py` (patient folds), `src/s3lib.py` (stage-3
+  evaluation), `scripts/` (download, build, tests)
+- Literature points: [LITERATURE_NOTES.md](LITERATURE_NOTES.md)
+- Repository: https://github.com/Manya-15/seizelT2-study (branch `main`)

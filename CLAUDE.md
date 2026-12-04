@@ -1,9 +1,11 @@
 # Instructions for Claude Code in this repository
 
-Start with [HANDOVER.md](HANDOVER.md): it says where the work stands and the exact next steps.
+Start with [PROJECT_LOG.md](PROJECT_LOG.md) (what was proposed, found and decided, in order) and
+[HANDOVER.md](HANDOVER.md). Open decisions are at the end of [DECISIONS.md](DECISIONS.md).
 
-- The protocol for the current stage is [STAGE2_SPEC.md](STAGE2_SPEC.md). Its pass bars, features,
-  windows, models and decision rules are fixed; anything added after seeing results is labelled post hoc.
+- Each stage's protocol ([STAGE2_SPEC.md](STAGE2_SPEC.md), [STAGE3_SPEC.md](STAGE3_SPEC.md)) fixes its pass
+  bars, features, windows, models and decision rules before it runs; anything added after seeing results
+  is labelled post hoc. A new stage gets its own spec, pushed before any test runs.
 - The test split sub-097..125 is locked. Evaluate by held-out patient (`src/folds.py`), resample
   patients for intervals, seed 20261118.
 - Report what was measured, nulls included. Never tune until something passes.
