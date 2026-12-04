@@ -17,6 +17,7 @@ the committed results files linked in each section.
 | 20 Nov | Brainstorm: user wants a new model, not a benchmark | Official SeizeIT2 repo studied; three multimodal ideas proposed | this log, section 4 |
 | 26 Nov | Stage 3: three ideas pre-registered and tested offline | All three fail; two post-hoc leads (H1, H2) | [STAGE3_SPEC.md](STAGE3_SPEC.md), `e328194`, `571413f` |
 | 4 Dec | Repository checked: GitHub up to date; local folder renamed `seizelT2-study_offline` | This log added | - |
+| 4 Dec | Stage 4 pre-registered: H1, H2, Ideas A, B on 71 unseen patients; two Kaggle notebooks that read OpenNeuro directly | Ready to run on Kaggle | [STAGE4_SPEC.md](STAGE4_SPEC.md), `297c120`, `c417936` |
 
 ---
 
@@ -256,6 +257,15 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 - The local folder had been renamed from `seizelT2-study` to `seizelT2-study_offline`. Same
   repository, same remote.
 - This log was added.
+- **User:** "We will run these 2 [stage 4 and Ideas A / B]. Make 2 Kaggle notebooks; take the dataset directly from
+  OpenNeuro and load it there only. We will do it for 80 patients."
+  - Only **71** training patients are untouched by earlier stages; the 25 pilot patients were used to find H1 and H2,
+    and the 29 test-split patients are locked. The notebooks therefore default to `unseen71`. The patient set is one
+    setting (`all96`, an explicit list), but only `unseen71` counts as confirmation.
+  - [STAGE4_SPEC.md](STAGE4_SPEC.md) was pushed before any stage-4 data was downloaded (`297c120`).
+  - Code (`src/s4lib.py`, `scripts/s4_*.py`) and notebooks (`kaggle/`) followed (`c417936`).
+  - Smoke tests: one patient re-fetched from OpenNeuro gave feature tables identical to the pilot build, and both
+    analysis scripts ran end to end on 6 pilot patients (plumbing only).
 
 ## 7. Where things stand
 
@@ -263,8 +273,8 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 | --- | --- | --- |
 | P5 falsification benchmark | go (stage 2) | user's go for 82.7 GB download (about 15-23 h locally, or run on Kaggle / Colab); a P5 protocol first |
 | P4 CHB-MIT / Siena audit | go (stage 2) | T8 event budget, then the Abdelhameed & Bayoumi reproduction. Inputs appear to be on disk in `F:\ACADEMIC RESEARCH PAPERS`: `chb-mit-scalp-eeg-database-1.0.0/`, `siena-scalp-eeg-database-1.0.0/`, `final/`, `CHB-MIT DB timestamp.csv` |
-| H1 / H2 confirmation (stage 4) | proposed | user's go; pre-registration; Kaggle / Colab notebook for the 71 unseen training patients |
-| Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | never tested | could be folded into the stage-4 hybrid detector |
+| H1 / H2 confirmation (stage 4) | pre-registered; notebook 1 ready | run `kaggle/s4_nb1_hybrid.ipynb` on Kaggle, bring back the results zip |
+| Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | pre-registered; notebook 2 ready | run `kaggle/s4_nb2_history_adapt.ipynb` on Kaggle, bring back the results zip |
 | P1, P2, P3; stage-3 Ideas 1-3 | closed | their nulls are results for the P5 write-up |
 | Test split sub-097..125 | locked | untouched until a final, pre-registered evaluation |
 

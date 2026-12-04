@@ -31,6 +31,18 @@ DETS = {"eeg": L3.ctx_cols(L3.BLOCKS["eeg"]), "ecg": L3.ctx_cols(L3.BLOCKS["ecg"
 PAIRS = [("ecg", "eeg"), ("hybrid2", "all"), ("hybrid3", "all"), ("SH", "all"), ("all", "eeg"), ("ecg", "all")]
 
 
+def pct_score(ref, x):
+    """Empirical percentile of x against the sorted reference sample, in [0, 1). Values above the reference
+    maximum keep their order through a tie-break below the resolution of the percentile grid."""
+    n = len(ref)
+    pct = np.searchsorted(ref, x, side="right") / (n + 1.0)
+    top = x > ref[-1]
+    if top.any():
+        span = max(float(np.nanmax(x[top]) - ref[-1]), 1e-12)
+        pct[top] += (x[top] - ref[-1]) / span * (0.5 / (n + 1.0))
+    return pct.astype(np.float64)
+
+
 def reg():
     return lgb.LGBMRegressor(n_estimators=200, learning_rate=0.05, num_leaves=31, min_child_samples=100,
                              n_jobs=4, verbose=-1, random_state=SEED)
@@ -126,7 +138,7 @@ def main():
         ref = {d: np.sort(np.concatenate([P[s][d][::50] for s in other])) for d in ("all", "SH", "ecg")}
         for s in subs:
             if fold[s] == k:
-                pct = {d: (np.searchsorted(ref[d], P[s][d], side="right") / len(ref[d])).astype(np.float32) for d in ref}
+                pct = {d: pct_score(ref[d], P[s][d]) for d in ref}
                 P[s]["hybrid2"] = np.maximum(pct["all"], pct["SH"])
                 P[s]["hybrid3"] = np.maximum(P[s]["hybrid2"], pct["ecg"])
                 for h in ("hybrid2", "hybrid3"):
@@ -153,12 +165,13 @@ def main():
     # ---- robustness for H1: top-5 removed and leave-one-patient-out
     top5 = sorted(subs, key=lambda s: -nsz[s])[:5]
     rest = [s for s in subs if s not in top5]
-    rob = {"top5": top5, "top5_removed": {fa: {d: L3.sens(tabs[d], rest, hours_of, float(fa))["all"] for d in dets} for fa in ("6", "24")},
-           "lopo_ecg_minus_eeg_6": {}}
-    for s in subs:
-        q = [x for x in subs if x != s]
-        rob["lopo_ecg_minus_eeg_6"][s] = L3.sens(tabs["ecg"], q, hours_of, 6.0)["all"] - L3.sens(tabs["eeg"], q, hours_of, 6.0)["all"]
-    lo = list(rob["lopo_ecg_minus_eeg_6"].values())
+    rob = {"top5": top5, "top5_removed": {fa: ({d: L3.sens(tabs[d], rest, hours_of, float(fa))["all"] for d in dets} if rest else None)
+                                          for fa in ("6", "24")}, "lopo_ecg_minus_eeg_6": {}}
+    if len(subs) > 1:
+        for s in subs:
+            q = [x for x in subs if x != s]
+            rob["lopo_ecg_minus_eeg_6"][s] = L3.sens(tabs["ecg"], q, hours_of, 6.0)["all"] - L3.sens(tabs["eeg"], q, hours_of, 6.0)["all"]
+    lo = list(rob["lopo_ecg_minus_eeg_6"].values()) or [float("nan")]
     rob["lopo_range"] = [float(min(lo)), float(max(lo))]
 
     # ---- verdicts
@@ -200,7 +213,7 @@ def main():
           "", "At 24 false / 24 h by group:", "",
           L.md_table(["Group (seizures)"] + dets,
                      [[f"{g} ({res['group_counts'][g]})"] + [f3(s24[d][g]) for d in dets] for g in res["group_counts"] if not g.endswith((":un", ":other"))]),
-          "", f"H1 robustness: top-5 removed, at 6 / 24 h: ecg {f3(rob['top5_removed']['6']['ecg'])} vs eeg {f3(rob['top5_removed']['6']['eeg'])}; "
+          "", f"H1 robustness: top-5 removed, at 6 / 24 h: ecg {f3((rob['top5_removed']['6'] or {}).get('ecg'))} vs eeg {f3((rob['top5_removed']['6'] or {}).get('eeg'))}; "
               f"leave-one-patient-out, ecg - eeg at 6 / 24 h ranges {rob['lopo_range'][0]:+.3f} to {rob['lopo_range'][1]:+.3f}.",
           "", "Per-second AUROC: " + ", ".join(f"{k} {v:.3f}" for k, v in auc.items()) + f". Runtime {res['runtime_min']:.0f} min."]
     (out / f"s4_hybrid{tag}.md").write_text("\n".join(md) + "\n", encoding="utf-8")

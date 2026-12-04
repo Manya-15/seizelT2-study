@@ -71,3 +71,13 @@ fusion does not wash out its low-false-alarm advantage.
 3. Only if H1 or H2 holds there does a raw-signal GPU model get built.
 
 The test split (sub-097..125) stays locked throughout.
+
+# Stage 4: confirmation on unseen patients (pre-registered 4 Dec 2026)
+
+H1 and H2 from stage 3, and Ideas A (seizure-history prior) and B (patient-adaptive detector) from 20 Nov, are
+pre-registered in [STAGE4_SPEC.md](STAGE4_SPEC.md). They will be tested on the 71 training patients that no earlier
+stage touched. The runs use two notebooks in `kaggle/`, which read the data directly from OpenNeuro. Each test needs
++0.05 event sensitivity with a patient-bootstrap lower bound above 0.
+
+A test that passes becomes a component of a raw-signal GPU model, which gets its own protocol first. A test that
+fails is dropped. **Status:** notebooks ready; not yet run.

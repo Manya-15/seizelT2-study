@@ -51,6 +51,19 @@ Two post-hoc observations are carried forward as hypotheses for new patients:
 
 Both are to be confirmed on the 71 other training patients, on Kaggle or Colab, before any GPU model is built.
 
+## Stage 4 (pre-registered 4 Dec 2026): confirmation on 71 unseen patients
+
+Bars are in [STAGE4_SPEC.md](STAGE4_SPEC.md). Two Kaggle notebooks (they also run on Colab) download SeizeIT2
+straight from the OpenNeuro bucket, build the features with the unchanged pipeline and run the tests. They use the
+71 training patients that no earlier stage touched (322 seizures, 7,598 h); the test split stays locked.
+
+| Notebook | Tests | Bar (each) |
+| --- | --- | --- |
+| [kaggle/s4_nb1_hybrid.ipynb](kaggle/s4_nb1_hybrid.ipynb) | H1 heart rate vs EEG at 6 false alarms / 24 h; H2 supervised + label-free change score vs supervised at 24 / 24 h | >= +0.05, lower bound > 0 |
+| [kaggle/s4_nb2_history_adapt.ipynb](kaggle/s4_nb2_history_adapt.ipynb) | A candidates re-ranked with a seizure-history prior; B detector with per-patient label-free normalisation, both at 24 / 24 h | >= +0.05, lower bound > 0 |
+
+Status: notebooks ready, not yet run on the unseen patients.
+
 ## Pilot verdict
 
 On this pilot, neither proposal clears its own kill test.
@@ -179,6 +192,8 @@ Raw signals (11.3 GB) and feature tables are not in the repository; the commands
 - `PILOT_SPEC.md`: protocol, verified dataset facts, pre-fixed decision rules
 - `STAGE2_SPEC.md`: stage-2 protocol; `STAGE3_SPEC.md`: stage-3 protocol; `DECISIONS.md`: go / no-go per proposal and idea, and next steps
 - `src/s3lib.py`: stage-3 event-level evaluation; `scripts/s3_*.py`: stage-3 tests (`s3_posthoc_*` are post hoc)
+- `src/s4lib.py`, `scripts/s4_*.py`, `kaggle/`: stage-4 streaming fetch from OpenNeuro, tests and notebooks
+- `PROJECT_LOG.md`: what was proposed, found and decided, in order
 - `src/feats.py`: per-second and per-minute feature tables; `src/folds.py`: fixed patient folds; `src/p2ev.py`: annotation-only hazard models
 - `scripts/`: download, indexing, feature build and the three experiments
 - `results/`: outputs of every experiment
