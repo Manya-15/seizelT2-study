@@ -190,6 +190,8 @@ def main():
     sc = {"raw": F["peak"].to_numpy(float), "rerank_base": lr_scores(F, BASE, fold_of, folds),
           "rerank_diary": lr_scores(F, BASE + DIARY, fold_of, folds), "rerank_hist": np.full(len(F), np.nan)}
     for k in folds:
+        if not (fold_of != k).any() or not (fold_of == k).any():
+            continue                                            # no training (or no held-out) candidates for this fold
         strong = float(np.quantile(F.loc[fold_of != k, "peak"], 0.90))
         Fk = add_history(F, strong)
         s_k = lr_scores(Fk, BASE + HIST, fold_of, [k])          # train on folds != k, score fold k
