@@ -108,6 +108,54 @@ changes both how hard detection looks and which signal looks best.
 
 This is the published multimodal result, not a new finding.
 
-## Notebook 2: Ideas A and B
+## Notebook 2: Ideas A and B (run on Kaggle, 4 Dec 2026)
 
-Not yet run.
+Files: [s4_history_adapt.md](s4_history_adapt.md), [s4_history_adapt.json](s4_history_adapt.json). The candidate
+list (`s4_history_cands.csv`, 8 MB) is kept out of git.
+
+**Run checks.**
+- Kaggle CPU session (4 CPUs) with Python 3.13, pandas 2.3.3 and LightGBM 4.6.0.
+- The embedded code was identical to `kaggle/stage4_engine.py`, `src/feats.py` and `src/folds.py` (SHA-256 with
+  line endings normalised).
+- 71 of 71 patients were usable: 1,909 runs and 0 build errors.
+- The run and seizure index in the results equals the repository's `data/index` for these 71 patients.
+- It was not a smoke run. The tests took 25 min.
+
+| Test | Bar | Result | 95% interval | Verdict |
+| --- | --- | --- | --- | --- |
+| A `rerank_hist` vs the stronger of raw / `rerank_base` at 24 false / 24 h | >= +0.05, lower bound > 0 | 0.811 - 0.795 (`rerank_base`) = **+0.016** | -0.007 to 0.041 | **fail** |
+| B `adapt` vs `all` at 24 false / 24 h | >= +0.05, lower bound > 0 | 0.783 - 0.773 = **+0.009** | -0.041 to 0.050 | **fail** |
+
+Event sensitivity, all 322 seizures (false alarms per 24 h):
+
+| Ranking or detector | 6 | 12 | 24 | 50 |
+| --- | --- | --- | --- | --- |
+| raw (`all` candidates, peak score) | 0.655 | 0.714 | 0.773 | 0.888 |
+| `rerank_base` | 0.655 | 0.708 | 0.795 | 0.879 |
+| `rerank_hist` | 0.686 | 0.736 | 0.811 | 0.885 |
+| `rerank_diary` (annotated seizures as history) | 0.665 | 0.748 | 0.814 | 0.894 |
+| `adapt` | 0.671 | 0.733 | 0.783 | 0.882 |
+
+Per-second AUROC: all 0.914, adapt 0.926.
+
+**Reported, not decisive (pre-registered):**
+- `rerank_hist` - raw: +0.031 at 6 (-0.010 to 0.079), +0.022 at 12 (0.003 to 0.075), +0.037 at 24 (0.007 to 0.074),
+  -0.003 at 50.
+- `rerank_hist` - `rerank_base`: +0.031 at 6, +0.028 at 12 (0.002 to 0.073), +0.016 at 24, +0.006 at 50.
+- `rerank_diary` - raw: +0.034 at 12 (0.006 to 0.100), +0.040 at 24 (0.012 to 0.080). Even true seizure history
+  adds about 4 points, below the bar.
+- `adapt` - `all`: +0.016 at 6, +0.019 at 12, -0.006 at 50; every interval includes 0.
+- False alarms per patient at the pooled 24 / 24 h cutoff: `all` median 20.2, 90th percentile 41.3, max 143.2;
+  `adapt` median 21.9, 90th percentile 43.7, max 93.1. One patient is above 3 times the pooled rate with each.
+- Group intervals (lobe, motor type, awareness, vigilance) are wide with 322 seizures; none is read as a finding.
+- `all` scores 0.773 at 24 / 24 h here and 0.764 in notebook 1 on the same patients (not investigated).
+
+## Decisions for notebook 2 (rules of STAGE4_SPEC.md applied mechanically)
+
+| Idea | Decision | Reason |
+| --- | --- | --- |
+| A seizure-history prior | **drop** | +0.016 over `rerank_base` at 24 / 24 h, a third of the bar, interval includes 0. |
+| B patient-adaptive detector | **drop** | +0.009 at 24 / 24 h, interval -0.041 to 0.050. |
+
+**Stage 4 outcome:** none of H1, H2, A and B passes. By the spec's rule, stage 4 ends with the stage-2 decisions
+(P4 and P5) as the remaining work, and no stage-4 component goes into a GPU model.

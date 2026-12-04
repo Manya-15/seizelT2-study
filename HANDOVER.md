@@ -30,7 +30,8 @@ everything that needs the data happens locally.
   detection) await confirmation on the 71 other training patients. See
   [STAGE3_SPEC.md](STAGE3_SPEC.md) and the stage-3 section of [DECISIONS.md](DECISIONS.md).
 - **Stage 4 (4 Dec):** pre-registered in [STAGE4_SPEC.md](STAGE4_SPEC.md); two Kaggle notebooks in `kaggle/` test H1, H2
-  and Ideas A, B on the 71 unseen training patients, reading the data directly from OpenNeuro. Not yet run.
+  and Ideas A, B on the 71 unseen training patients, reading the data directly from OpenNeuro. Run 4 Dec: all four
+  fail ([results/s4_summary.md](results/s4_summary.md)).
 - **Not done:** T8 and the P4 reproduction (need Manya's CHB-MIT paths); the P5 full run (needs Manya's
   go for 82.7 GB more download and a stage-3 protocol first). See DECISIONS.md, "What to do next".
 

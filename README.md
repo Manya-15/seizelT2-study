@@ -76,7 +76,11 @@ The notebooks are self-contained:
 - The hybrid adds +0.025 at 24 / 24 h, against a bar of +0.05; most of that comes from one patient.
 - The pilot leads came from its unusual patients, with short and dense seizures.
 
-Notebook 2 (Ideas A and B) not yet run.
+**Notebook 2 result (4 Dec): Ideas A and B both fail** ([results/s4_summary.md](results/s4_summary.md)).
+- A seizure-history prior adds +0.016 at 24 / 24 h over the plain reranker (interval -0.007 to 0.041); even true
+  seizure history (`rerank_diary`) adds only about 4 points over the raw score.
+- Per-patient label-free normalisation adds +0.009 (interval -0.041 to 0.050).
+- Nothing in stage 4 passes, so stage 4 ends with P4 and P5 as the remaining work.
 
 ## Pilot verdict
 

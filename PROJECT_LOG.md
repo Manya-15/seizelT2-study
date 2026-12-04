@@ -19,6 +19,7 @@ the committed results files linked in each section.
 | 4 Dec | Repository checked: GitHub up to date; local folder renamed `seizelT2-study_offline` | This log added | - |
 | 4 Dec | Stage 4 pre-registered: H1, H2, Ideas A, B on 71 unseen patients; two Kaggle notebooks that read OpenNeuro directly | Ready to run on Kaggle | [STAGE4_SPEC.md](STAGE4_SPEC.md), `297c120`, `c417936` |
 | 4 Dec | Stage 4 notebook 1 run on Kaggle (71 unseen patients) | H1 and H2 both fail; heart-rate-led hybrid dropped | [results/s4_summary.md](results/s4_summary.md) |
+| 4 Dec | Stage 4 notebook 2 run on Kaggle (71 unseen patients) | Ideas A and B both fail; stage 4 closed | [results/s4_summary.md](results/s4_summary.md) |
 
 ---
 
@@ -296,6 +297,12 @@ combine a supervised detector, a label-free change score and a separate heart-ra
     at 6 / 24 h 0.547 vs 0.053. The same code re-run locally on the pilot reproduces the
     stage-3 numbers exactly (H1 +0.132 there), so the difference is the patients, not the code. The pilot's leads were properties of those patients.
   - **Decision (STAGE4_SPEC rule):** H1 and H2 dropped; no heart-rate-led hybrid model.
+- **Notebook 2 run on Kaggle** (user, 4 Dec). 71 of 71 patients usable, 0 build errors, embedded code identical to the
+  local files, index equal to `data/index`; tests took 25 min. **Both pre-registered tests fail:**
+  - **A:** `rerank_hist` 0.811 vs `rerank_base` 0.795 at 24 / 24 h: +0.016, interval -0.007 to 0.041. True seizure
+    history (`rerank_diary`) reaches 0.814, +0.040 over the raw score.
+  - **B:** `adapt` 0.783 vs `all` 0.773 at 24 / 24 h: +0.009, interval -0.041 to 0.050.
+  - **Decision (STAGE4_SPEC rule):** A and B dropped. Stage 4 closes with nothing passing; P4 and P5 remain.
 - **User's new idea (Idea C):** train separate per-patient models on all signals, merge them, and route a new patient
   to the patterns it resembles. Version 2 is a network whose units are experts, with learned weights, routing and a
   final activation. Literature scan, feasibility and a refined design are in
@@ -322,7 +329,7 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 | P5 falsification benchmark | go (stage 2) | user's go for 82.7 GB download (about 15-23 h locally, or run on Kaggle / Colab); a P5 protocol first |
 | P4 CHB-MIT / Siena audit | go (stage 2) | T8 event budget, then the Abdelhameed & Bayoumi reproduction. Inputs appear to be on disk in `F:\ACADEMIC RESEARCH PAPERS`: `chb-mit-scalp-eeg-database-1.0.0/`, `siena-scalp-eeg-database-1.0.0/`, `final/`, `CHB-MIT DB timestamp.csv` |
 | H1 / H2 confirmation (stage 4) | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
-| Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | pre-registered; notebook 2 ready | run `kaggle/s4_nb2_history_adapt.ipynb` on Kaggle, bring back the results zip |
+| Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
 | Idea C, gated expert network (stage 5) | spec drafted ([STAGE5_SPEC.md](STAGE5_SPEC.md)) | user's approval, then freeze, build `kaggle/s5_patient_experts.ipynb` and check locally |
 | P1, P2, P3; stage-3 Ideas 1-3 | closed | their nulls are results for the P5 write-up |
 | Test split sub-097..125 | locked | untouched until a final, pre-registered evaluation |

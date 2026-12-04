@@ -94,5 +94,13 @@ Every number is in [results/s4_summary.md](results/s4_summary.md).
 Post hoc: the 25 pilot patients were picked for seizures per GB. Their seizures are short (median 14 s vs 72 s) and
 dense (8.2 vs 1.0 per day), so leads seen there did not carry over. The heart-rate-led hybrid model is not built.
 
-**Status:** notebook 2 (Ideas A and B) not yet run. If neither passes, stage 4 ends with P4 and P5 as the remaining
-work (rule in STAGE4_SPEC.md).
+## Notebook 2 result (run on Kaggle 4 Dec 2026): Ideas A and B both dropped
+
+| Idea | Decision | Result |
+| --- | --- | --- |
+| A seizure-history prior | **drop** | `rerank_hist` - `rerank_base` = +0.016 at 24 / 24 h (interval -0.007 to 0.041). True seizure history (`rerank_diary`) adds +0.040 over the raw score, still below the bar. |
+| B patient-adaptive detector | **drop** | `adapt` - `all` = +0.009 at 24 / 24 h (interval -0.041 to 0.050). |
+
+**Status:** stage 4 is closed: none of H1, H2, A and B passes. By the rule in STAGE4_SPEC.md, P4 and P5 are the
+remaining work. Personalising the detector, with history or with per-patient normalisation, moved event sensitivity
+by 1 to 4 points on unseen patients.
