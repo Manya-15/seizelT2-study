@@ -301,3 +301,47 @@ Smoke results and local check outputs are plumbing only and are not reported as 
 | fail | fail | Idea C is dropped. The remaining work is P4 and P5 (stage-2 decisions). |
 
 A test that fails is not retuned on these patients. Nothing above changes after seeing results.
+
+## Amendment 1 (4 Dec 2026, after the spec was frozen, before any stage-5 code ran on data or any result existed)
+
+Found while writing the code. None of these depend on any stage-5 output.
+
+1. **No clock time.** Every recording's `dateTime` in SeizeIT2 is anonymised: all 2,072 training runs read
+   2000-01-01 00:00:00. State features 9 and 10 (sin and cos of clock time) therefore cannot be computed and are
+   dropped, leaving s_t with 8 features. The rest flag (feature 8) and motion remain as sleep/wake proxies.
+2. **Global intercept.** A learned constant c is added to z_final. It shifts every score equally, so it cannot change
+   any ranking or any event result. Without it, beta · b(f) would double as an intercept, because b is about the same
+   for most patients, and beta could not do its job.
+3. **Small tau.** For |tau| < 1e-3 the pool uses the second-order expansion
+   sum_k g_k z_k + (tau/2) · (sum_k g_k z_k² − (sum_k g_k z_k)²) instead of the first-order limit. The value differs
+   by O(tau). With the first-order limit, tau would have zero gradient at its starting value 0, and L-BFGS could
+   never move it.
+4. **Parameter counts after 1 and 2.**
+   - `G_full`: 5 × 9 + 3 = 48 parameters.
+   - `G_mod`: 4 × 9 + 3 = 39 parameters.
+5. **Clarifications (no change).**
+   - The fingerprint window is the first 86,400 non-impedance seconds on the zero-gap clock.
+   - The permissive threshold is searched with `thr_rp1` for the four single-signal reference experts (`eeg`, `hr`,
+     `mov`, `all`, as for the stage-3/4 detectors). It is searched with `thr_quantile` for every combined score,
+     including `clu` (as stage 4 did for its non-detector scores).
+   - The gate is fitted with PyTorch's L-BFGS in float64.
+   - Check 5 (dry run) uses 9 pilot patients instead of 6: sub-004, -013, -036, -037, -041, -051, -053, -090,
+     -091. With 6, C1 has too few eligible source patients (3 or more seizures, not the target) to draw nearest,
+     random and farthest sets. In the dry run only, k is half the eligible set instead of 10. The run is
+     plumbing only.
+
+## Amendment 2 (4 Dec 2026, found in the check-5 dry run; plumbing only, no stage-5 result seen)
+
+**Push loss, how q is held.** The spec says q "is recomputed every iteration". The first code recomputed it at every
+function evaluation, including the evaluations inside L-BFGS's line search. That way the objective changes while the
+line search is measuring it, and the line search fails. In the dry run the `push` gate kept its starting tau and beta
+in every fold. On synthetic data it stopped after 4 iterations, with a cross-entropy of 0.33 vs 0.032 without push.
+
+The code now follows the spec's wording:
+- q is computed once before each L-BFGS iteration, then held fixed during that iteration's line search;
+- it carries no gradient;
+- the optimiser keeps its history across iterations;
+- the fit stops after 200 iterations, or when no parameter moves by more than 1e-10.
+
+On the same synthetic data the fit now runs 106 iterations, with a cross-entropy of 0.0323 (0.0323 without push).
+Local check 2c guards this. Nothing else changes.

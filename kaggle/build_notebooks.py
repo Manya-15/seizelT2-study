@@ -193,6 +193,118 @@ Expected time on a Kaggle CPU session: about 1 h to download and build features 
 `REUSE_FEAT`), then about 1-1.5 h for the tests.
 """
 
+# ============================================================================ stage 5 (STAGE5_SPEC.md)
+NB5_TITLE = """
+# SeizeIT2 stage 5: the gated expert network (Idea C) on the 96 training patients
+
+A self-contained run, pre-registered in `STAGE5_SPEC.md` (with Amendment 1). Its tests and bars were fixed before any
+stage-5 code ran. The output is a seizure **detector**: a probability per second, turned into alarms.
+
+| Test | Question | Bar |
+| --- | --- | --- |
+| **C1 premise** | Does a detector trained on the 10 patients who most resemble a new patient (label-free fingerprint of their first 24 h) beat one trained on 10 random patients? Same 30 seizures per set. | `nearest` - `random` at 24 false alarms / 24 h >= +0.05, patient-bootstrap lower bound > 0, and `nearest` > `farthest` |
+| **C2 model** | Does the gated expert network (EEG, heart-rate, motion/EMG, all-signal and patient-cluster experts, a learned gate and a learned generalised-mean merge) beat the pooled all-signal detector on held-out patients? | `G_full` - `all` at 24 / 24 h >= +0.05, lower bound > 0, and >= 0 at 6 / 24 h |
+
+The test split (sub-097..125) stays locked. Expected time on a Kaggle CPU session: about 30 min to download and build
+features, then about 3.5 h for both tests (estimate).
+"""
+
+HOWTO5 = HOWTO.replace("LightGBM runs on the CPU.", "LightGBM and the small PyTorch gate run on the CPU.").replace(
+    "`folds.py`, `feats.py` and `stage4_engine.py`", "`folds.py`, `feats.py`, `stage4_engine.py` and `stage5_engine.py`").replace(
+    "3. Run all cells, or Save Version → Save & Run All to run it unattended.",
+    "3. Run all cells, or Save Version → Save & Run All to run it unattended. Expect about 5-6 hours: download and "
+    "features about 30 min, C1 about 1.5 h, C2 about 3-4 h (Kaggle stops a session at 12 h).\n"
+    "   C1's results are saved before C2 starts. If the session ever stops during C2, run it again with `RUN = (\"C2\",)`.")
+
+CONFIG5 = r'''
+# ---- Settings -------------------------------------------------------------------------------------------
+PATIENT_SET = "all96"      # STAGE5_SPEC.md: all 96 training patients (702 seizures, 8,715 h). For a dry run only:
+                           #   "pilot25", or an explicit list "sub-002,sub-004,..." (with SMOKE = True).
+                           # The test split sub-097..125 is refused.
+RUN = ("C1", "C2")         # C1 premise test, C2 gated expert network (each result is saved as soon as it is done)
+SMOKE = False              # True: 200 bootstrap draws, for a dry run only. Results marked SMOKE are not results.
+REUSE_FEAT = None          # Folder with feature tables from an earlier stage-4/5 run attached as a Kaggle dataset
+                           # (e.g. "/kaggle/input/<dataset-name>/feat"); those patients are not re-downloaded.
+'''
+
+SETUP5 = SETUP.replace('for pkg in ("lightgbm", "pyarrow", "scikit-learn", "scipy"):',
+                       'for pkg in ("lightgbm", "pyarrow", "scikit-learn", "scipy", "torch"):').replace(
+    'for p in ("numpy", "pandas", "scipy", "scikit-learn", "lightgbm", "pyarrow")}',
+    'for p in ("numpy", "pandas", "scipy", "scikit-learn", "lightgbm", "pyarrow", "torch")}')
+
+IMPORT5 = r'''
+# Import the code written above (re-import cleanly if this cell is run again).
+for m in ("stage5_engine", "stage4_engine", "feats", "folds"):
+    sys.modules.pop(m, None)
+import stage4_engine as E4
+import stage5_engine as E5
+E5.configure(INDEX, FEAT)
+SUBS = E4.patient_set(PATIENT_SET)
+print(E5.ENGINE5, "|", len(SUBS), "patients:", ", ".join(SUBS))
+'''
+
+INDEX5 = r'''
+# List the patients' files in the OpenNeuro bucket and download their events files (a few MB):
+# writes index/manifest.csv, index/events_all.csv and index/runs.csv.
+index_info = E4.build_index(SUBS)
+'''
+
+FETCH5 = r'''
+# Download each patient's EDF files from OpenNeuro, build the feature tables, delete the raw files, next chunk.
+# Re-running skips patients already built.
+E4.fetch_and_build(SUBS, RAW, chunk_gb=CHUNK_GB, workers=16, jobs=JOBS, reuse=REUSE_FEAT)
+info, usable = E4.integrity(SUBS)
+print("integrity:", info)
+'''
+
+RUN5 = r'''
+res = E5.run_stage5(PATIENT_SET, OUT, run=RUN, smoke=SMOKE)
+if "C1" in res: print("C1:", res["C1"]["C1"])
+if "C2" in res: print("C2:", res["C2"]["C2"])
+'''
+
+SHOW5 = r'''
+tag = "_smoke" if SMOKE else ""
+from pathlib import Path
+for name in ("s5_premise", "s5_experts"):
+    f = Path(OUT) / f"{name}{tag}.md"
+    if f.exists():
+        report = f.read_text(encoding="utf-8")
+        try:
+            from IPython.display import Markdown, display
+            display(Markdown(report))
+        except ImportError:
+            print(report)
+shutil.copytree(INDEX, f"{OUT}/index", dirs_exist_ok=True, ignore=shutil.ignore_patterns("events"))
+shutil.make_archive(f"{WORK}/stage5_results", "zip", OUT)
+print(f"Results zipped to {WORK}/stage5_results.zip: download it from the Output panel (Kaggle) or the Files pane (Colab).")
+'''
+
+AFTER5 = """
+**After the run.**
+- Download `stage5_results.zip` from the Output panel and send it to the local Claude Code session. The verdicts are
+  decided only by the pre-registered bars in `STAGE5_SPEC.md`.
+- The run keeps `/kaggle/working/feat` (feature tables for all 96 patients) in the saved version, for reuse.
+"""
+
+
+def notebook5():
+    lib = [writefile(f"{LIB}/{n}", (ROOT / p).read_text(encoding="utf-8"))
+           for n, p in (("folds.py", "src/folds.py"), ("feats.py", "src/feats.py"),
+                        ("stage4_engine.py", "kaggle/stage4_engine.py"), ("stage5_engine.py", "kaggle/stage5_engine.py"))]
+    cells = [md(NB5_TITLE), md(HOWTO5), code(CONFIG5), code(SETUP5),
+             md("## Code\nThe next four cells write the study code to files (hidden by default; expand to read). "
+                "`feats.py` is the unchanged pilot feature pipeline; `stage4_engine.py` holds the OpenNeuro access and the "
+                "shared evaluation; `stage5_engine.py` holds C1 and C2."),
+             *lib, code(IMPORT5),
+             md("## 1. File list and seizure index from OpenNeuro"), code(INDEX5),
+             md("## 2. Download the signals and build the feature tables"), code(FETCH5),
+             md("## 3. Run the pre-registered tests"), code(RUN5),
+             md("## 4. Results"), code(SHOW5), md(AFTER5)]
+    return {"cells": cells, "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
+                                         "language_info": {"name": "python"}}, "nbformat": 4, "nbformat_minor": 4}
+
+
 for fname, title, run, name, zipname in (
         ("s4_nb1_hybrid.ipynb", NB1_TITLE, "res = E.run_hybrid(PATIENT_SET, OUT, smoke=SMOKE)\nprint('H1:', res['H1'])\nprint('H2:', res['H2'])",
          "s4_hybrid", "stage4_nb1_results"),
@@ -201,3 +313,7 @@ for fname, title, run, name, zipname in (
     nb = notebook(title, run, name, zipname)
     (OUT / fname).write_text(json.dumps(nb, indent=1, ensure_ascii=False), encoding="utf-8")
     print("wrote", OUT / fname, len(nb["cells"]), "cells")
+
+nb5 = notebook5()
+(OUT / "s5_patient_experts.ipynb").write_text(json.dumps(nb5, indent=1, ensure_ascii=False), encoding="utf-8")
+print("wrote", OUT / "s5_patient_experts.ipynb", len(nb5["cells"]), "cells")
