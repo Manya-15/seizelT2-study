@@ -35,6 +35,9 @@ everything that needs the data happens locally.
 - **Stage 5 (4-5 Dec):** the user's gated expert network (Idea C), pre-registered in [STAGE5_SPEC.md](STAGE5_SPEC.md)
   and run on Kaggle on all 96 training patients. C1 (similar patients transfer better) and C2 (the network beats the
   pooled detector) both fail; Idea C is dropped ([results/s5_summary.md](results/s5_summary.md)).
+- **Stage 5, Ideas D and E (5 Dec):** frozen with the co-author in [STAGE5DE_SPEC.md](STAGE5DE_SPEC.md); code in
+  `kaggle/stage5de_engine.py`, five notebooks from `kaggle/build_s5_notebook.py`. Idea E ran on Kaggle and fails
+  (E1 -0.016, E2 +0.017); Idea D's four notebooks await their run. See [results/s5DE_summary.md](results/s5DE_summary.md).
 - **Not done:** T8 and the P4 reproduction (need Manya's CHB-MIT paths); the P5 full run (needs Manya's
   go for 82.7 GB more download and a stage-3 protocol first). See DECISIONS.md, "What to do next".
 

@@ -1,0 +1,867 @@
+{
+ "stage": "5",
+ "idea": "E",
+ "spec": "STAGE5DE_SPEC.md",
+ "smoke": false,
+ "patient_set": "all96",
+ "n_patients_all": 96,
+ "integrity": {
+  "requested": 96,
+  "usable": 96,
+  "missing": [],
+  "log_lines": 2072,
+  "runs_in_index": 2072,
+  "runs_with_error": 0,
+  "error_examples": [],
+  "hours_index": 8714.738055555556,
+  "seizures_index": 702
+ },
+ "env": {
+  "python": "3.13.18",
+  "engine": "stage4-engine 2026-12-04",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "pyarrow": "23.0.1",
+  "sha256_stage4_engine.py": "b86e82b51965a40f",
+  "sha256_feats.py": "6e50d878ef740f2c",
+  "sha256_folds.py": "2e4d444ccf7c86ee",
+  "cpus": 4,
+  "engine5": "stage5de-engine 2026-12-05",
+  "sha256_stage5de_engine.py": "4424901fae36257b",
+  "lgbm_jobs": 4
+ },
+ "n_features": 109,
+ "alpha": 0.5,
+ "leakage_rules": [
+  "1. Held-out patients never enter discovery, set selection (F_c, F_shared, F_pers), LightGBM training, z_train, control-template draws or random-set draws (each fold uses its 4 training folds only).",
+  "2. Per-patient normalisation (Idea E) uses only that patient's unlabelled data up to offset_1 + 60 s.",
+  "3. Every model, set, scaling and weight is fitted on training patients only; nothing is tuned on held-out patients.",
+  "4. Table B values come from the previous complete minute; Table A context windows are causal and never cross a run.",
+  "5. Idea E: only [onset_1, offset_1] of Seizure #1 is read for the template; scoring and evaluation use t > offset_1 + 60 s.",
+  "6. The test split sub-097..125 is refused by patient_set() and never downloaded."
+ ],
+ "partition": {
+  "F_shared": {
+   "features": {
+    "A:e1_rms": {
+     "folds": 5,
+     "identifiability": 0.6516944370392214
+    },
+    "A:e1_rms~m10": {
+     "folds": 5,
+     "identifiability": 0.6572663309124207
+    },
+    "A:e1_a": {
+     "folds": 5,
+     "identifiability": 0.6522215451026191
+    },
+    "A:e1_rms~dev": {
+     "folds": 5,
+     "identifiability": 0.5171757449703123
+    },
+    "A:e1_b~m10": {
+     "folds": 4,
+     "identifiability": 0.6417872640888325
+    },
+    "A:e1_b": {
+     "folds": 4,
+     "identifiability": 0.6374745352114017
+    },
+    "A:e1_d~m10": {
+     "folds": 4,
+     "identifiability": 0.6612914359670158
+    },
+    "A:e0_rms~m10": {
+     "folds": 3,
+     "identifiability": 0.6522583599741053
+    },
+    "A:e1_th~m10": {
+     "folds": 3,
+     "identifiability": 0.6902729664124674
+    },
+    "A:e0_ll~dev": {
+     "folds": 3,
+     "identifiability": 0.5164435983579385
+    },
+    "A:e1_a~m10": {
+     "folds": 2,
+     "identifiability": 0.6706684076397861
+    },
+    "A:e1_b~dev": {
+     "folds": 2,
+     "identifiability": 0.5151471313166549
+    },
+    "A:acc_e~m10": {
+     "folds": 2,
+     "identifiability": 0.6346118506460191
+    },
+    "A:e0_g~dev": {
+     "folds": 2,
+     "identifiability": 0.5150951606162263
+    },
+    "A:e1_th": {
+     "folds": 2,
+     "identifiability": 0.6685252217273673
+    },
+    "A:e1_ll~dev": {
+     "folds": 1,
+     "identifiability": 0.5160521801578654
+    },
+    "A:e1_g~dev": {
+     "folds": 1,
+     "identifiability": 0.5138007335318453
+    },
+    "A:e0_b~dev": {
+     "folds": 1,
+     "identifiability": 0.5152879730715425
+    },
+    "A:e1_d": {
+     "folds": 1,
+     "identifiability": 0.6392908847134825
+    },
+    "A:e0_a~m10": {
+     "folds": 1,
+     "identifiability": 0.6723613552320511
+    },
+    "A:e0_a": {
+     "folds": 1,
+     "identifiability": 0.6564980965631425
+    },
+    "A:e0_rms": {
+     "folds": 1,
+     "identifiability": 0.6477886952936615
+    },
+    "A:e1_g": {
+     "folds": 1,
+     "identifiability": 0.62509484740083
+    },
+    "A:acc_e": {
+     "folds": 1,
+     "identifiability": 0.629970534085891
+    }
+   },
+   "families": {
+    "EEG": 57,
+    "motion": 3
+   },
+   "mean_identifiability": 0.6192528141561303,
+   "per_fold": {
+    "0": [
+     "A:e1_rms",
+     "A:e1_rms~m10",
+     "A:e1_a",
+     "A:e1_b~m10",
+     "A:e1_b",
+     "A:e1_rms~dev",
+     "A:e1_d~m10",
+     "A:e1_a~m10",
+     "A:e0_rms~m10",
+     "A:e1_b~dev",
+     "A:acc_e~m10",
+     "A:e1_th~m10"
+    ],
+    "1": [
+     "A:e1_b",
+     "A:e1_b~m10",
+     "A:e1_rms",
+     "A:e1_rms~m10",
+     "A:e1_ll~dev",
+     "A:e1_a",
+     "A:e0_ll~dev",
+     "A:e1_g~dev",
+     "A:e1_b~dev",
+     "A:e0_g~dev",
+     "A:e1_rms~dev",
+     "A:e1_th~m10"
+    ],
+    "2": [
+     "A:e1_rms",
+     "A:e1_rms~m10",
+     "A:e1_d~m10",
+     "A:e1_rms~dev",
+     "A:e1_b~m10",
+     "A:e0_ll~dev",
+     "A:e1_b",
+     "A:e1_a",
+     "A:e0_b~dev",
+     "A:e0_g~dev",
+     "A:e1_th",
+     "A:e1_d"
+    ],
+    "3": [
+     "A:e1_rms",
+     "A:e1_rms~m10",
+     "A:e0_a~m10",
+     "A:e1_b",
+     "A:e1_a",
+     "A:e1_b~m10",
+     "A:e0_rms~m10",
+     "A:e0_a",
+     "A:e1_rms~dev",
+     "A:e1_d~m10",
+     "A:e0_rms",
+     "A:e1_g"
+    ],
+    "4": [
+     "A:acc_e~m10",
+     "A:e1_rms~m10",
+     "A:e1_rms",
+     "A:e1_a",
+     "A:acc_e",
+     "A:e1_rms~dev",
+     "A:e1_th~m10",
+     "A:e1_d~m10",
+     "A:e1_a~m10",
+     "A:e0_rms~m10",
+     "A:e1_th",
+     "A:e0_ll~dev"
+    ]
+   },
+   "rules": {
+    "0": "bars",
+    "1": "bars",
+    "2": "bars",
+    "3": "bars",
+    "4": "bars"
+   }
+  },
+  "F_pers": {
+   "features": {
+    "A:slow1~m10": {
+     "folds": 5,
+     "identifiability": 0.6374273295425843
+    },
+    "B:rp_th": {
+     "folds": 5,
+     "identifiability": 0.6162852862787612
+    },
+    "B:hr_mean": {
+     "folds": 5,
+     "identifiability": 0.6590756642491555
+    },
+    "A:slow0~m10": {
+     "folds": 5,
+     "identifiability": 0.6236926204014728
+    },
+    "B:rp_th_1": {
+     "folds": 5,
+     "identifiability": 0.6247839397281318
+    },
+    "B:rp_th_0": {
+     "folds": 5,
+     "identifiability": 0.6041647759645273
+    },
+    "A:slow1~dev": {
+     "folds": 5,
+     "identifiability": 0.5069257268793782
+    },
+    "B:rp_g_1": {
+     "folds": 5,
+     "identifiability": 0.6171376979558085
+    },
+    "A:slow1": {
+     "folds": 5,
+     "identifiability": 0.6129823691981898
+    },
+    "B:ap_exp_1": {
+     "folds": 5,
+     "identifiability": 0.6170861780402952
+    },
+    "B:rp_b_1": {
+     "folds": 5,
+     "identifiability": 0.6316493271320069
+    },
+    "B:ap_exp": {
+     "folds": 5,
+     "identifiability": 0.6189872845440754
+    },
+    "B:rp_g_0": {
+     "folds": 5,
+     "identifiability": 0.6134348648264892
+    },
+    "B:sp_ent_1": {
+     "folds": 5,
+     "identifiability": 0.6192998581714096
+    },
+    "B:gyr_c": {
+     "folds": 4,
+     "identifiability": 0.6534178732953366
+    },
+    "B:rp_b": {
+     "folds": 4,
+     "identifiability": 0.6362734941608574
+    },
+    "A:gyr_c~dev": {
+     "folds": 3,
+     "identifiability": 0.5099596992871351
+    },
+    "A:hr~m10": {
+     "folds": 3,
+     "identifiability": 0.656510569358421
+    },
+    "A:gyr_e~dev": {
+     "folds": 3,
+     "identifiability": 0.5146835432160125
+    },
+    "A:slow0": {
+     "folds": 3,
+     "identifiability": 0.6000152104077776
+    },
+    "A:e1_g~dev": {
+     "folds": 3,
+     "identifiability": 0.5138007335318453
+    },
+    "B:rp_a": {
+     "folds": 3,
+     "identifiability": 0.633352854338315
+    },
+    "B:acc_c": {
+     "folds": 3,
+     "identifiability": 0.6526228879215598
+    },
+    "A:hr~dev": {
+     "folds": 2,
+     "identifiability": 0.5118131722999386
+    },
+    "B:rp_g": {
+     "folds": 2,
+     "identifiability": 0.6173015138227099
+    },
+    "B:rp_a_1": {
+     "folds": 2,
+     "identifiability": 0.6356801026892884
+    },
+    "B:act_frac": {
+     "folds": 2,
+     "identifiability": 0.6088698702908693
+    },
+    "B:rmssd": {
+     "folds": 2,
+     "identifiability": 0.6783710865984517
+    },
+    "A:acc_e~dev": {
+     "folds": 1,
+     "identifiability": 0.5164857211591242
+    },
+    "A:acc_c~dev": {
+     "folds": 1,
+     "identifiability": 0.5184760029906487
+    },
+    "B:rp_d_1": {
+     "folds": 1,
+     "identifiability": 0.6196044510829539
+    },
+    "B:sp_ent": {
+     "folds": 1,
+     "identifiability": 0.6276173286310079
+    },
+    "B:rp_d_0": {
+     "folds": 1,
+     "identifiability": 0.6156522585428316
+    },
+    "B:rp_d": {
+     "folds": 1,
+     "identifiability": 0.6236269396645552
+    },
+    "B:ap_exp_0": {
+     "folds": 1,
+     "identifiability": 0.6132074790633831
+    },
+    "B:emg": {
+     "folds": 1,
+     "identifiability": 0.624946625059327
+    },
+    "A:emg~m10": {
+     "folds": 1,
+     "identifiability": 0.6222232028137761
+    },
+    "A:hr": {
+     "folds": 1,
+     "identifiability": 0.6553672471581795
+    },
+    "A:e0_b~dev": {
+     "folds": 1,
+     "identifiability": 0.5152879730715425
+    }
+   },
+   "families": {
+    "EEG": 88,
+    "ECG": 13,
+    "motion": 17,
+    "EMG": 2
+   },
+   "mean_identifiability": 0.6089402774934103,
+   "per_fold": {
+    "0": [
+     "A:slow1~m10",
+     "B:rp_th",
+     "B:hr_mean",
+     "A:slow0~m10",
+     "B:rp_th_1",
+     "A:hr~dev",
+     "B:rp_th_0",
+     "A:slow1~dev",
+     "A:gyr_c~dev",
+     "A:hr~m10",
+     "B:gyr_c",
+     "A:gyr_e~dev",
+     "B:rp_g_1",
+     "A:slow1",
+     "B:ap_exp_1",
+     "B:rp_b_1",
+     "B:ap_exp",
+     "A:slow0",
+     "B:rp_g",
+     "A:e1_g~dev",
+     "B:rp_g_0",
+     "B:rp_a",
+     "B:rp_a_1",
+     "B:sp_ent_1"
+    ],
+    "1": [
+     "A:slow1~m10",
+     "A:slow0~m10",
+     "B:rp_th",
+     "B:hr_mean",
+     "B:rp_th_1",
+     "B:rp_th_0",
+     "A:gyr_c~dev",
+     "A:slow1",
+     "A:slow1~dev",
+     "B:sp_ent_1",
+     "A:gyr_e~dev",
+     "B:rp_b",
+     "B:rp_g_1",
+     "B:gyr_c",
+     "B:rp_b_1",
+     "A:acc_e~dev",
+     "B:acc_c",
+     "B:rp_g_0",
+     "B:rp_a",
+     "A:acc_c~dev",
+     "B:ap_exp_1",
+     "A:hr~m10",
+     "B:ap_exp",
+     "A:slow0"
+    ],
+    "2": [
+     "A:slow1~m10",
+     "B:hr_mean",
+     "A:slow0~m10",
+     "B:rp_th",
+     "B:rp_b_1",
+     "B:sp_ent_1",
+     "A:slow1",
+     "B:rp_th_1",
+     "B:rp_th_0",
+     "B:rp_b",
+     "A:gyr_e~dev",
+     "B:ap_exp",
+     "B:ap_exp_1",
+     "B:rp_d_1",
+     "B:sp_ent",
+     "B:rp_g_1",
+     "A:slow1~dev",
+     "B:rp_a",
+     "B:rp_d_0",
+     "A:gyr_c~dev",
+     "B:rp_d",
+     "B:act_frac",
+     "B:rp_g_0",
+     "B:ap_exp_0"
+    ],
+    "3": [
+     "A:slow1~m10",
+     "B:rp_th_0",
+     "B:rp_th",
+     "B:hr_mean",
+     "A:slow0~m10",
+     "B:gyr_c",
+     "B:rp_th_1",
+     "B:rp_b_1",
+     "A:slow1",
+     "B:acc_c",
+     "B:ap_exp",
+     "B:rp_g",
+     "B:ap_exp_1",
+     "B:rmssd",
+     "B:rp_g_1",
+     "B:emg",
+     "B:act_frac",
+     "B:rp_g_0",
+     "B:rp_b",
+     "B:rp_a_1",
+     "B:sp_ent_1",
+     "A:slow1~dev",
+     "A:emg~m10",
+     "A:e1_g~dev"
+    ],
+    "4": [
+     "A:slow1~m10",
+     "A:slow0~m10",
+     "B:hr_mean",
+     "A:slow1",
+     "B:rp_th",
+     "A:hr~m10",
+     "B:gyr_c",
+     "B:rp_b",
+     "A:slow1~dev",
+     "A:slow0",
+     "B:rp_b_1",
+     "B:rp_th_1",
+     "A:hr~dev",
+     "B:rp_th_0",
+     "B:acc_c",
+     "B:sp_ent_1",
+     "B:rmssd",
+     "B:ap_exp_1",
+     "B:rp_g_0",
+     "A:hr",
+     "A:e0_b~dev",
+     "B:rp_g_1",
+     "A:e1_g~dev",
+     "B:ap_exp"
+    ]
+   },
+   "rules": {
+    "0": "s >= 0.15",
+    "1": "s >= 0.15",
+    "2": "s >= 0.15",
+    "3": "s >= 0.15",
+    "4": "s >= 0.15"
+   }
+  }
+ },
+ "n_patients": 70,
+ "n_later_seizures": 606,
+ "hours_post": 4577.8375,
+ "permissive_threshold": {
+  "S_shared": 0.04667963832616806,
+  "P": 0.5287433862686157,
+  "S_hybrid": 0.9034222960472107,
+  "S_hybrid_x": 0.7439504861831665,
+  "all106": 0.01411339920014143
+ },
+ "templates_ok": 69,
+ "E1": {
+  "gain": -0.016265742972933483,
+  "ci95": [
+   -0.05742181942906275,
+   0.03254963298956594
+  ],
+  "minus_all106": -0.07855025455209164,
+  "pass_": false
+ },
+ "E2": {
+  "diff": 0.01714724929010636,
+  "ci95": [
+   -0.009951862268672692,
+   0.04510560270303596
+  ],
+  "pass_": false
+ },
+ "by_level": {
+  "6": {
+   "detectors": {
+    "S_shared": {
+     "patient_weighted": 0.3736729477356908,
+     "pooled": 0.24917491749174916,
+     "false_per_24h": 5.997591657633108
+    },
+    "P": {
+     "patient_weighted": 0.07749269677841107,
+     "pooled": 0.0429042904290429,
+     "false_per_24h": 5.997591657633108
+    },
+    "S_hybrid": {
+     "patient_weighted": 0.3248920956777435,
+     "pooled": 0.24752475247524752,
+     "false_per_24h": 5.997591657633108
+    },
+    "S_hybrid_x": {
+     "patient_weighted": 0.3043000983596322,
+     "pooled": 0.23102310231023102,
+     "false_per_24h": 5.997591657633108
+    },
+    "all106": {
+     "patient_weighted": 0.45470902136943286,
+     "pooled": 0.367986798679868,
+     "false_per_24h": 5.997591657633108
+    }
+   },
+   "diffs": {
+    "S_hybrid-S_shared": {
+     "point": -0.0487808520579473,
+     "ci95": [
+      -0.1324241094612335,
+      0.05599653378618195
+     ]
+    },
+    "S_hybrid-S_hybrid_x": {
+     "point": 0.020591997318111344,
+     "ci95": [
+      -0.0005097891258605608,
+      0.07048802556167418
+     ]
+    },
+    "S_hybrid-all106": {
+     "point": -0.12981692569168934,
+     "ci95": [
+      -0.2748489672883485,
+      0.004160838084656126
+     ]
+    }
+   }
+  },
+  "12": {
+   "detectors": {
+    "S_shared": {
+     "patient_weighted": 0.44076968909351594,
+     "pooled": 0.3465346534653465,
+     "false_per_24h": 11.995183315266216
+    },
+    "P": {
+     "patient_weighted": 0.1762267880125023,
+     "pooled": 0.12376237623762376,
+     "false_per_24h": 11.995183315266216
+    },
+    "S_hybrid": {
+     "patient_weighted": 0.49333095741648136,
+     "pooled": 0.3613861386138614,
+     "false_per_24h": 11.995183315266216
+    },
+    "S_hybrid_x": {
+     "patient_weighted": 0.4635864572772444,
+     "pooled": 0.3481848184818482,
+     "false_per_24h": 11.995183315266216
+    },
+    "all106": {
+     "patient_weighted": 0.5469616598284146,
+     "pooled": 0.47029702970297027,
+     "false_per_24h": 11.995183315266216
+    }
+   },
+   "diffs": {
+    "S_hybrid-S_shared": {
+     "point": 0.052561268322965427,
+     "ci95": [
+      -0.041249162801427576,
+      0.10300881155554824
+     ]
+    },
+    "S_hybrid-S_hybrid_x": {
+     "point": 0.029744500139236962,
+     "ci95": [
+      -0.015788971033331958,
+      0.06822571534459
+     ]
+    },
+    "S_hybrid-all106": {
+     "point": -0.05363070241193324,
+     "ci95": [
+      -0.19538780213692708,
+      0.04694940047883848
+     ]
+    }
+   }
+  },
+  "24": {
+   "detectors": {
+    "S_shared": {
+     "patient_weighted": 0.6102510586540572,
+     "pooled": 0.48514851485148514,
+     "false_per_24h": 23.99560928058281
+    },
+    "P": {
+     "patient_weighted": 0.32230283452087966,
+     "pooled": 0.26897689768976896,
+     "false_per_24h": 23.99560928058281
+    },
+    "S_hybrid": {
+     "patient_weighted": 0.5939853156811237,
+     "pooled": 0.466996699669967,
+     "false_per_24h": 23.99560928058281
+    },
+    "S_hybrid_x": {
+     "patient_weighted": 0.5768380663910173,
+     "pooled": 0.4570957095709571,
+     "false_per_24h": 23.99560928058281
+    },
+    "all106": {
+     "patient_weighted": 0.6725355702332153,
+     "pooled": 0.5841584158415841,
+     "false_per_24h": 23.99560928058281
+    }
+   },
+   "diffs": {
+    "S_hybrid-S_shared": {
+     "point": -0.016265742972933483,
+     "ci95": [
+      -0.05742181942906275,
+      0.03254963298956594
+     ]
+    },
+    "S_hybrid-S_hybrid_x": {
+     "point": 0.01714724929010636,
+     "ci95": [
+      -0.009951862268672692,
+      0.04510560270303596
+     ]
+    },
+    "S_hybrid-all106": {
+     "point": -0.07855025455209164,
+     "ci95": [
+      -0.17140501380334516,
+      0.030694701480242975
+     ]
+    }
+   }
+  },
+  "50": {
+   "detectors": {
+    "S_shared": {
+     "patient_weighted": 0.7070685529439646,
+     "pooled": 0.6237623762376238,
+     "false_per_24h": 49.999153530460624
+    },
+    "P": {
+     "patient_weighted": 0.4704890797502267,
+     "pooled": 0.44884488448844884,
+     "false_per_24h": 49.999153530460624
+    },
+    "S_hybrid": {
+     "patient_weighted": 0.7202926574333645,
+     "pooled": 0.6402640264026402,
+     "false_per_24h": 49.999153530460624
+    },
+    "S_hybrid_x": {
+     "patient_weighted": 0.7118640735569252,
+     "pooled": 0.6221122112211221,
+     "false_per_24h": 49.999153530460624
+    },
+    "all106": {
+     "patient_weighted": 0.7763601200538002,
+     "pooled": 0.7293729372937293,
+     "false_per_24h": 49.999153530460624
+    }
+   },
+   "diffs": {
+    "S_hybrid-S_shared": {
+     "point": 0.013224104489399813,
+     "ci95": [
+      -0.017979918671258248,
+      0.025447970009839258
+     ]
+    },
+    "S_hybrid-S_hybrid_x": {
+     "point": 0.0084285838764393,
+     "ci95": [
+      -0.010236496295947547,
+      0.03385648144174965
+     ]
+    },
+    "S_hybrid-all106": {
+     "point": -0.056067462620435715,
+     "ci95": [
+      -0.130960719741643,
+      0.0168297304026497
+     ]
+    }
+   }
+  }
+ },
+ "subgroups_at_24": {
+  "later seizure in the same recording as Seizure #1": {
+   "n_patients": 30,
+   "S_shared": 0.5957070707070707,
+   "P": 0.43626262626262624,
+   "S_hybrid": 0.582121212121212,
+   "S_hybrid_x": 0.5593434343434343,
+   "all106": 0.608989898989899
+  },
+  "later seizure in a subsequent recording": {
+   "n_patients": 58,
+   "S_shared": 0.6008884371161783,
+   "P": 0.2862731308257468,
+   "S_hybrid": 0.5905608913903336,
+   "S_hybrid_x": 0.5685237680601068,
+   "all106": 0.6744210212112824
+  },
+  "concordant (one seizure type)": {
+   "n_patients": 29,
+   "S_shared": 0.651254805000346,
+   "P": 0.5401842729428936,
+   "S_hybrid": 0.6148626288935444,
+   "S_hybrid_x": 0.614956998785774,
+   "all106": 0.6012749372440216
+  },
+  "discordant (more than one type)": {
+   "n_patients": 41,
+   "S_shared": 0.578651299494939,
+   "P": 0.1383629641010899,
+   "S_hybrid": 0.5809830539659276,
+   "S_hybrid_x": 0.566782878180386,
+   "all106": 0.7184096308427064
+  },
+  "top-5-seizure patients removed": {
+   "n_patients": 65,
+   "patients_removed": [
+    "sub-039",
+    "sub-073",
+    "sub-047",
+    "sub-035",
+    "sub-087"
+   ],
+   "S_shared": 0.6328885210373413,
+   "P": 0.35082899556583763,
+   "S_hybrid": 0.6342936585495569,
+   "S_hybrid_x": 0.6157620842557321,
+   "all106": 0.6872110647972717
+  }
+ },
+ "z_train": {
+  "0": {
+   "mS": 0.017101671756116023,
+   "sdS": 0.05593801684424905,
+   "mP": 0.08935802365793291,
+   "sdP": 0.35089966380110527,
+   "n": 13479153
+  },
+  "1": {
+   "mS": 0.01882181275075581,
+   "sdS": 0.0554789542565887,
+   "mP": 0.09485688041388972,
+   "sdP": 0.36206147047304155,
+   "n": 13222317
+  },
+  "2": {
+   "mS": 0.016625208607717993,
+   "sdS": 0.04759252726017689,
+   "mP": 0.14571514951261796,
+   "sdP": 0.39533053556566483,
+   "n": 12999133
+  },
+  "3": {
+   "mS": 0.014863523779702938,
+   "sdS": 0.04057666096822092,
+   "mP": 0.11774998592524125,
+   "sdP": 0.3473821984672232,
+   "n": 12954909
+  },
+  "4": {
+   "mS": 0.02140242120924049,
+   "sdS": 0.06507688741469951,
+   "mP": 0.1113281961755835,
+   "sdP": 0.3593551088628329,
+   "n": 13022348
+  }
+ },
+ "timing": {
+  "phase1_s": 321.93421483039856,
+  "discovery_s": 45.158568143844604,
+  "stage2B_s": 2930.064403295517
+ }
+}

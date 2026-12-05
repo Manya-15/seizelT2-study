@@ -118,6 +118,22 @@ If C2 passes, the network is frozen and tested once on the 29 locked test patien
 - **Defect.** The `push` variant's fit diverged and its row is invalid. It was reported only, so the verdicts are
   unaffected.
 
+## Stage 5, Ideas D and E (frozen 5 Dec 2026, written with the co-author)
+
+Bars are in [STAGE5DE_SPEC.md](STAGE5DE_SPEC.md); every number is in [results/s5DE_summary.md](results/s5DE_summary.md).
+
+| Idea | Notebooks | Tests | Result |
+| --- | --- | --- | --- |
+| D: per-category feature sets found inside each patient, used blindly on new patients | `kaggle/s5_D1_motor.ipynb`, `s5_D2_vigilance.ipynb`, `s5_D3_awareness.ipynb`, `s5_D4_lobe.ipynb` | D1 direction kept >= 0.70; D2 beats random same-size sets by >= +0.05 | pending |
+| E: shared detector plus a template from each patient's first seizure | `kaggle/s5_E_oneshot.ipynb` | E1 gain >= +0.05 over the shared detector; E2 own template beats another patient's | **both fail** (5 Dec) |
+
+**Idea E result (5 Dec): E1 and E2 both fail.**
+- Adding the first-seizure template gives -0.016 at 24 / 24 h (interval -0.057 to 0.033); the full detector `all106`
+  stays best.
+- The own template beats another patient's by +0.017 (interval -0.010 to 0.045).
+- A pre-run planted test had shown that the frozen formula caps the template's effect, so this null rules out the
+  combination rather than personalisation as such.
+
 ## Pilot verdict
 
 On this pilot, neither proposal clears its own kill test.

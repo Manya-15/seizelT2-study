@@ -148,3 +148,33 @@ were not designed on. At 24 / 24 h none moved event sensitivity by more than abo
 - B, per-patient normalisation: +0.009;
 - C1, similar-patient training: +0.010;
 - C2, the gated expert network: -0.001.
+
+# Stage 5, Ideas D and E (frozen 5 Dec 2026)
+
+Ideas D (category feature sets that transfer blindly) and E (one-shot personal template) were pre-registered with the
+co-author in [STAGE5DE_SPEC.md](STAGE5DE_SPEC.md), on the 96 training patients under fixed bars. Every number is in
+[results/s5DE_summary.md](results/s5DE_summary.md).
+
+## Idea E result (run on Kaggle 5 Dec 2026): dropped
+
+| Test | Decision | Result |
+| --- | --- | --- |
+| E1 template adds to the shared detector | **fail** | `S_hybrid` - `S_shared` = -0.016 at 24 / 24 h, patient-weighted (interval -0.057 to 0.033); `S_hybrid` - `all106` = -0.079 |
+| E2 own template beats another patient's | **fail** | +0.017 (interval -0.010 to 0.045) |
+
+**Decision (spec rule):** Idea E is dropped and its null reported; no confirmation run.
+
+**Caveat reported with the null.** The pre-handover planted test 2 failed. The frozen formula
+`z(S_shared) + 0.5 z(P)` caps the template's contribution at about +1.1 to +1.3 on the real data, while a
+shared-detector probability of 0.5 already scores +7.4 to +12.0. So the test could hardly show a gain. The null
+rules out this combination, not the value of a patient's first seizure. Post hoc, the template alone does better for
+patients with a single seizure type (0.540 vs 0.138). Any repaired version tested on these 96 patients would be
+exploratory.
+
+With E, six pre-registered changes to the pooled feature-level detector have now been tested on patients they were
+not designed on; E's -0.016 at 24 / 24 h fits the stage-4 and Idea C pattern above (none above about +0.04).
+
+## Idea D: pending
+
+Four Kaggle notebooks (`kaggle/s5_D1_motor.ipynb` .. `s5_D4_lobe.ipynb`, one per category pair) are built and checked;
+their parts are joined locally with `combine_d()` before D1 and D2 are judged.

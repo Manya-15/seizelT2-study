@@ -22,6 +22,9 @@ the committed results files linked in each section.
 | 4 Dec | Stage 4 notebook 2 run on Kaggle (71 unseen patients) | Ideas A and B both fail; stage 4 closed | [results/s4_summary.md](results/s4_summary.md) |
 | 4 Dec | User's Idea C (gated expert network) pre-registered as stage 5; notebook built, local checks and two dry runs pass | Ready to run on Kaggle | [STAGE5_SPEC.md](STAGE5_SPEC.md), `53db559` |
 | 4-5 Dec | Stage 5 run on Kaggle (all 96 training patients) | C1 and C2 both fail; Idea C dropped | [results/s5_summary.md](results/s5_summary.md) |
+| 5 Dec | Stage 5 Ideas D (category feature sets that transfer) and E (one-shot personal template) pre-registered with the co-author | Frozen before any code; tests D1, D2, E1, E2 on the 96 training patients | [STAGE5DE_SPEC.md](STAGE5DE_SPEC.md) |
+| 5 Dec | Ideas D and E: code and local checks; split into 5 Kaggle notebooks (4 for D, 1 for E) | All checks pass except planted test 2 (the E formula caps the template's effect) | [results/s5DE_summary.md](results/s5DE_summary.md) |
+| 5 Dec | Idea E run on Kaggle (96 patients, 70 with >= 2 seizures) | E1 and E2 both fail; Idea E dropped. Idea D results pending | [results/s5DE_summary.md](results/s5DE_summary.md) |
 
 ---
 
@@ -370,6 +373,31 @@ combine a supervised detector, a label-free change score and a separate heart-ra
     - The dry run's tau 4 / beta 1 saturation was the missed early sign.
     - Reported only; the verdicts are unaffected.
   - **Decision (STAGE5_SPEC table, C1 fail and C2 fail):** Idea C is dropped. P4 and P5 remain.
+- **Ideas D and E (5 Dec).** Two more stage-5 ideas were written with the co-author and,
+  after a review round, frozen in [STAGE5DE_SPEC.md](STAGE5DE_SPEC.md):
+  - **D:** for each seizure category, find the features that change the same way in most patients, then test blindly
+    on held-out patients whether they keep their direction (D1) and detect that category better than random
+    same-size sets (D2).
+  - **E:** split the features into a shared part (one general detector) and a personal part (a template from each
+    patient's first seizure); E1 asks whether the template adds to the shared detector, E2 whether the patient's own
+    template beats another patient's.
+- **Code and checks (5 Dec).**
+  - `kaggle/stage5de_engine.py` implements both ideas (notebooks from `kaggle/build_s5_notebook.py`). The spec's
+    feature count was corrected before any code ran: 109 features, not 106.
+  - The smoke run projected 11-12 h for everything, so the split rule gave five notebooks: four for D (one per
+    category pair) and one for E.
+  - Leakage tests for D and E, planted test 1 and a split-equals-single-run test all pass.
+  - **Planted test 2 fails.** The frozen formula `z(S_shared) + 0.5 z(P)` caps the template's contribution at
+    about +1.3, while the shared detector's false alarms reach +6.5 to +10.8. The user was told before the run.
+- **Idea E run on Kaggle (user, 5 Dec), as frozen.** 96 of 96 patients, 0 build errors, embedded code identical to
+  the local files, index equal to `data/index`. **Both tests fail** ([results/s5DE_summary.md](results/s5DE_summary.md)):
+  - **E1:** `S_hybrid` 0.594 vs `S_shared` 0.610 at 24 / 24 h, patient-weighted: -0.016, interval -0.057 to 0.033.
+    `all106` scores 0.673.
+  - **E2:** own template vs another patient's: +0.017, interval -0.010 to 0.045.
+  - **Decision (STAGE5DE_SPEC rule):** Idea E dropped; the null is reported together with planted test 2, which
+    shows that the formula had little room to show a gain.
+  - **Post hoc:** the template alone catches 0.540 of later seizures in patients with one seizure type, against
+    0.138 with mixed types. Any repaired version on these patients is exploratory.
 
 ## 7. Where things stand
 
@@ -380,6 +408,8 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 | H1 / H2 confirmation (stage 4) | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
 | Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
 | Idea C, gated expert network (stage 5) | **C1 and C2 both fail on all 96; dropped** (5 Dec) | nothing; see [results/s5_summary.md](results/s5_summary.md) |
+| Idea D (category feature sets), stage 5 | code checked, four notebooks built (`kaggle/s5_D1_motor.ipynb` .. `s5_D4_lobe.ipynb`) | user runs them on Kaggle; join the four parts with `combine_d()` and judge D1, D2 |
+| Idea E (one-shot personal template), stage 5 | **E1 and E2 fail on all 96; dropped** (5 Dec) | nothing; see [results/s5DE_summary.md](results/s5DE_summary.md) |
 | P1, P2, P3; stage-3 Ideas 1-3 | closed | their nulls are results for the P5 write-up |
 | Test split sub-097..125 | locked | untouched until a final, pre-registered evaluation |
 
@@ -396,7 +426,7 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 ## 9. Where everything is
 
 - Protocols: [PILOT_SPEC.md](PILOT_SPEC.md), [STAGE2_SPEC.md](STAGE2_SPEC.md), [STAGE3_SPEC.md](STAGE3_SPEC.md),
-  [STAGE4_SPEC.md](STAGE4_SPEC.md), [STAGE5_SPEC.md](STAGE5_SPEC.md)
+  [STAGE4_SPEC.md](STAGE4_SPEC.md), [STAGE5_SPEC.md](STAGE5_SPEC.md), [STAGE5DE_SPEC.md](STAGE5DE_SPEC.md)
 - Decisions: [DECISIONS.md](DECISIONS.md); overview: [README.md](README.md); pilot story: [REPORT.md](REPORT.md)
 - Results: `results/` (`p1*`, `p2*` pilot; `s2_*` stage 2; `s3_*` stage 3; `s4_*` stage 4; `s5_*` stage 5; `r0/` the
   reproduction)
