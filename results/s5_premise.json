@@ -1,0 +1,589 @@
+{
+ "stage": "5",
+ "test": "C1 premise",
+ "env": {
+  "python": "3.13.18",
+  "engine": "stage4-engine 2026-12-04",
+  "engine5": "stage5-engine 2026-12-04",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "pyarrow": "23.0.1",
+  "torch": "2.11.0+cpu",
+  "sha256_stage4_engine.py": "b86e82b51965a40f",
+  "sha256_stage5_engine.py": "ef6ff252048f5885",
+  "sha256_feats.py": "6e50d878ef740f2c",
+  "sha256_folds.py": "2e4d444ccf7c86ee",
+  "cpus": 4
+ },
+ "integrity": {
+  "requested": 96,
+  "usable": 96,
+  "missing": [],
+  "log_lines": 2072,
+  "runs_in_index": 2072,
+  "runs_with_error": 0,
+  "error_examples": [],
+  "hours_index": 8714.738055555556,
+  "seizures_index": 702
+ },
+ "n_targets": 96,
+ "n_eligible_sources": 55,
+ "k": 10,
+ "n_seizures": 702,
+ "hours": 8714.738055555556,
+ "distinct_source_sets": 461,
+ "permissive_threshold": {
+  "nearest": 0.0006429825102387512,
+  "random1": 0.0007153774748216708,
+  "random2": 0.000939849103502654,
+  "random3": 0.0009330131540149742,
+  "farthest": 0.0037368095171776785
+ },
+ "sensitivity": {
+  "6": {
+   "nearest": {
+    "all": 0.3547008547008547,
+    "lobe:frontal": 0.37349397590361444,
+    "lobe:other/unknown": 0.22916666666666666,
+    "lobe:temporal": 0.47417840375586856,
+    "motor:hyperkinetic": 0.3891213389121339,
+    "motor:non-motor": 0.2248995983935743,
+    "motor:other motor": 0.5855855855855856,
+    "motor:unknown": 0.33980582524271846,
+    "aware:FA": 0.3722627737226277,
+    "aware:FIA": 0.3494809688581315,
+    "aware:other": 0.33093525179856115,
+    "vig:asleep": 0.35766423357664234,
+    "vig:awake": 0.375,
+    "vig:un": 0.2619047619047619
+   },
+   "random": {
+    "all": 0.2706552706552707,
+    "lobe:frontal": 0.23159303882195448,
+    "lobe:other/unknown": 0.17500000000000002,
+    "lobe:temporal": 0.42410015649452265,
+    "motor:hyperkinetic": 0.23849372384937237,
+    "motor:non-motor": 0.20080321285140565,
+    "motor:other motor": 0.5345345345345346,
+    "motor:unknown": 0.22977346278317154,
+    "aware:FA": 0.24330900243309003,
+    "aware:FIA": 0.2860438292964244,
+    "aware:other": 0.29256594724220625,
+    "vig:asleep": 0.23965936739659366,
+    "vig:awake": 0.28875968992248063,
+    "vig:un": 0.2976190476190476
+   },
+   "farthest": {
+    "all": 0.17094017094017094,
+    "lobe:frontal": 0.1927710843373494,
+    "lobe:other/unknown": 0.075,
+    "lobe:temporal": 0.2535211267605634,
+    "motor:hyperkinetic": 0.16736401673640167,
+    "motor:non-motor": 0.15261044176706828,
+    "motor:other motor": 0.17117117117117117,
+    "motor:unknown": 0.22330097087378642,
+    "aware:FA": 0.2518248175182482,
+    "aware:FIA": 0.12802768166089964,
+    "aware:other": 0.10071942446043165,
+    "vig:asleep": 0.12773722627737227,
+    "vig:awake": 0.1511627906976744,
+    "vig:un": 0.39285714285714285
+   },
+   "random1": {
+    "all": 0.28062678062678065,
+    "lobe:frontal": 0.2971887550200803,
+    "lobe:other/unknown": 0.125,
+    "lobe:temporal": 0.43661971830985913,
+    "motor:hyperkinetic": 0.2719665271966527,
+    "motor:non-motor": 0.17670682730923695,
+    "motor:other motor": 0.5495495495495496,
+    "motor:unknown": 0.2621359223300971,
+    "aware:FA": 0.27007299270072993,
+    "aware:FIA": 0.3044982698961938,
+    "aware:other": 0.2517985611510791,
+    "vig:asleep": 0.22992700729927007,
+    "vig:awake": 0.33430232558139533,
+    "vig:un": 0.2261904761904762
+   },
+   "random2": {
+    "all": 0.21367521367521367,
+    "lobe:frontal": 0.17269076305220885,
+    "lobe:other/unknown": 0.1375,
+    "lobe:temporal": 0.3474178403755869,
+    "motor:hyperkinetic": 0.15481171548117154,
+    "motor:non-motor": 0.1646586345381526,
+    "motor:other motor": 0.44144144144144143,
+    "motor:unknown": 0.22330097087378642,
+    "aware:FA": 0.17153284671532848,
+    "aware:FIA": 0.20761245674740483,
+    "aware:other": 0.30935251798561153,
+    "vig:asleep": 0.22627737226277372,
+    "vig:awake": 0.22093023255813954,
+    "vig:un": 0.14285714285714285
+   },
+   "random3": {
+    "all": 0.3176638176638177,
+    "lobe:frontal": 0.2248995983935743,
+    "lobe:other/unknown": 0.2625,
+    "lobe:temporal": 0.48826291079812206,
+    "motor:hyperkinetic": 0.28870292887029286,
+    "motor:non-motor": 0.26104417670682734,
+    "motor:other motor": 0.6126126126126126,
+    "motor:unknown": 0.20388349514563106,
+    "aware:FA": 0.28832116788321166,
+    "aware:FIA": 0.3460207612456747,
+    "aware:other": 0.31654676258992803,
+    "vig:asleep": 0.26277372262773724,
+    "vig:awake": 0.311046511627907,
+    "vig:un": 0.5238095238095238
+   }
+  },
+  "12": {
+   "nearest": {
+    "all": 0.4415954415954416,
+    "lobe:frontal": 0.40160642570281124,
+    "lobe:other/unknown": 0.3625,
+    "lobe:temporal": 0.5774647887323944,
+    "motor:hyperkinetic": 0.4560669456066946,
+    "motor:non-motor": 0.3092369477911647,
+    "motor:other motor": 0.6756756756756757,
+    "motor:unknown": 0.47572815533980584,
+    "aware:FA": 0.44525547445255476,
+    "aware:FIA": 0.43944636678200694,
+    "aware:other": 0.43884892086330934,
+    "vig:asleep": 0.45255474452554745,
+    "vig:awake": 0.4563953488372093,
+    "vig:un": 0.34523809523809523
+   },
+   "random": {
+    "all": 0.3831908831908832,
+    "lobe:frontal": 0.3239625167336011,
+    "lobe:other/unknown": 0.30972222222222223,
+    "lobe:temporal": 0.5352112676056339,
+    "motor:hyperkinetic": 0.33612273361227335,
+    "motor:non-motor": 0.3172690763052209,
+    "motor:other motor": 0.6246246246246246,
+    "motor:unknown": 0.3915857605177993,
+    "aware:FA": 0.3430656934306569,
+    "aware:FIA": 0.41407151095732414,
+    "aware:other": 0.3980815347721822,
+    "vig:asleep": 0.3515815085158151,
+    "vig:awake": 0.39728682170542634,
+    "vig:un": 0.4285714285714286
+   },
+   "farthest": {
+    "all": 0.32051282051282054,
+    "lobe:frontal": 0.321285140562249,
+    "lobe:other/unknown": 0.30833333333333335,
+    "lobe:temporal": 0.3333333333333333,
+    "motor:hyperkinetic": 0.28870292887029286,
+    "motor:non-motor": 0.3493975903614458,
+    "motor:other motor": 0.26126126126126126,
+    "motor:unknown": 0.3883495145631068,
+    "aware:FA": 0.39416058394160586,
+    "aware:FIA": 0.2906574394463668,
+    "aware:other": 0.23741007194244604,
+    "vig:asleep": 0.26277372262773724,
+    "vig:awake": 0.32848837209302323,
+    "vig:un": 0.47619047619047616
+   },
+   "random1": {
+    "all": 0.38461538461538464,
+    "lobe:frontal": 0.3815261044176707,
+    "lobe:other/unknown": 0.25,
+    "lobe:temporal": 0.539906103286385,
+    "motor:hyperkinetic": 0.37656903765690375,
+    "motor:non-motor": 0.28112449799196787,
+    "motor:other motor": 0.6306306306306306,
+    "motor:unknown": 0.3883495145631068,
+    "aware:FA": 0.3722627737226277,
+    "aware:FIA": 0.4290657439446367,
+    "aware:other": 0.31654676258992803,
+    "vig:asleep": 0.3248175182481752,
+    "vig:awake": 0.4418604651162791,
+    "vig:un": 0.34523809523809523
+   },
+   "random2": {
+    "all": 0.34045584045584043,
+    "lobe:frontal": 0.26907630522088355,
+    "lobe:other/unknown": 0.31666666666666665,
+    "lobe:temporal": 0.4507042253521127,
+    "motor:hyperkinetic": 0.27615062761506276,
+    "motor:non-motor": 0.30120481927710846,
+    "motor:other motor": 0.5315315315315315,
+    "motor:unknown": 0.3786407766990291,
+    "aware:FA": 0.2737226277372263,
+    "aware:FIA": 0.356401384083045,
+    "aware:other": 0.43884892086330934,
+    "vig:asleep": 0.38321167883211676,
+    "vig:awake": 0.32558139534883723,
+    "vig:un": 0.2619047619047619
+   },
+   "random3": {
+    "all": 0.42450142450142453,
+    "lobe:frontal": 0.321285140562249,
+    "lobe:other/unknown": 0.3625,
+    "lobe:temporal": 0.6150234741784038,
+    "motor:hyperkinetic": 0.35564853556485354,
+    "motor:non-motor": 0.36947791164658633,
+    "motor:other motor": 0.7117117117117117,
+    "motor:unknown": 0.4077669902912621,
+    "aware:FA": 0.38321167883211676,
+    "aware:FIA": 0.45674740484429066,
+    "aware:other": 0.43884892086330934,
+    "vig:asleep": 0.3467153284671533,
+    "vig:awake": 0.42441860465116277,
+    "vig:un": 0.6785714285714286
+   }
+  },
+  "24": {
+   "nearest": {
+    "all": 0.5470085470085471,
+    "lobe:frontal": 0.46987951807228917,
+    "lobe:other/unknown": 0.5,
+    "lobe:temporal": 0.6901408450704225,
+    "motor:hyperkinetic": 0.5397489539748954,
+    "motor:non-motor": 0.43373493975903615,
+    "motor:other motor": 0.7567567567567568,
+    "motor:unknown": 0.6116504854368932,
+    "aware:FA": 0.5547445255474452,
+    "aware:FIA": 0.5363321799307958,
+    "aware:other": 0.5539568345323741,
+    "vig:asleep": 0.5437956204379562,
+    "vig:awake": 0.5552325581395349,
+    "vig:un": 0.5238095238095238
+   },
+   "random": {
+    "all": 0.5370370370370371,
+    "lobe:frontal": 0.4738955823293172,
+    "lobe:other/unknown": 0.49444444444444446,
+    "lobe:temporal": 0.6588419405320813,
+    "motor:hyperkinetic": 0.5202231520223152,
+    "motor:non-motor": 0.4712182061579652,
+    "motor:other motor": 0.7327327327327327,
+    "motor:unknown": 0.5242718446601942,
+    "aware:FA": 0.5231143552311436,
+    "aware:FIA": 0.5582468281430218,
+    "aware:other": 0.5203836930455635,
+    "vig:asleep": 0.524330900243309,
+    "vig:awake": 0.5494186046511628,
+    "vig:un": 0.5277777777777778
+   },
+   "farthest": {
+    "all": 0.4943019943019943,
+    "lobe:frontal": 0.42570281124497994,
+    "lobe:other/unknown": 0.5083333333333333,
+    "lobe:temporal": 0.5586854460093896,
+    "motor:hyperkinetic": 0.4435146443514644,
+    "motor:non-motor": 0.5100401606425703,
+    "motor:other motor": 0.4864864864864865,
+    "motor:unknown": 0.5825242718446602,
+    "aware:FA": 0.551094890510949,
+    "aware:FIA": 0.47750865051903113,
+    "aware:other": 0.4172661870503597,
+    "vig:asleep": 0.42700729927007297,
+    "vig:awake": 0.5087209302325582,
+    "vig:un": 0.6547619047619048
+   },
+   "random1": {
+    "all": 0.5441595441595442,
+    "lobe:frontal": 0.5461847389558233,
+    "lobe:other/unknown": 0.4166666666666667,
+    "lobe:temporal": 0.6854460093896714,
+    "motor:hyperkinetic": 0.5648535564853556,
+    "motor:non-motor": 0.4497991967871486,
+    "motor:other motor": 0.7837837837837838,
+    "motor:unknown": 0.46601941747572817,
+    "aware:FA": 0.5547445255474452,
+    "aware:FIA": 0.6089965397923875,
+    "aware:other": 0.38848920863309355,
+    "vig:asleep": 0.4927007299270073,
+    "vig:awake": 0.6075581395348837,
+    "vig:un": 0.4523809523809524
+   },
+   "random2": {
+    "all": 0.5,
+    "lobe:frontal": 0.43775100401606426,
+    "lobe:other/unknown": 0.5125,
+    "lobe:temporal": 0.5586854460093896,
+    "motor:hyperkinetic": 0.49372384937238495,
+    "motor:non-motor": 0.44176706827309237,
+    "motor:other motor": 0.6306306306306306,
+    "motor:unknown": 0.5145631067961165,
+    "aware:FA": 0.4781021897810219,
+    "aware:FIA": 0.48788927335640137,
+    "aware:other": 0.5683453237410072,
+    "vig:asleep": 0.5656934306569343,
+    "vig:awake": 0.4796511627906977,
+    "vig:un": 0.36904761904761907
+   },
+   "random3": {
+    "all": 0.5669515669515669,
+    "lobe:frontal": 0.43775100401606426,
+    "lobe:other/unknown": 0.5541666666666667,
+    "lobe:temporal": 0.7323943661971831,
+    "motor:hyperkinetic": 0.502092050209205,
+    "motor:non-motor": 0.5220883534136547,
+    "motor:other motor": 0.7837837837837838,
+    "motor:unknown": 0.5922330097087378,
+    "aware:FA": 0.5364963503649635,
+    "aware:FIA": 0.5778546712802768,
+    "aware:other": 0.60431654676259,
+    "vig:asleep": 0.5145985401459854,
+    "vig:awake": 0.561046511627907,
+    "vig:un": 0.7619047619047619
+   }
+  },
+  "50": {
+   "nearest": {
+    "all": 0.6866096866096866,
+    "lobe:frontal": 0.606425702811245,
+    "lobe:other/unknown": 0.6333333333333333,
+    "lobe:temporal": 0.8403755868544601,
+    "motor:hyperkinetic": 0.6736401673640168,
+    "motor:non-motor": 0.5863453815261044,
+    "motor:other motor": 0.8198198198198198,
+    "motor:unknown": 0.8155339805825242,
+    "aware:FA": 0.7262773722627737,
+    "aware:FIA": 0.629757785467128,
+    "aware:other": 0.7266187050359713,
+    "vig:asleep": 0.6861313868613139,
+    "vig:awake": 0.6569767441860465,
+    "vig:un": 0.8095238095238095
+   },
+   "random": {
+    "all": 0.6994301994301995,
+    "lobe:frontal": 0.6546184738955824,
+    "lobe:other/unknown": 0.6749999999999999,
+    "lobe:temporal": 0.7793427230046949,
+    "motor:hyperkinetic": 0.7140864714086472,
+    "motor:non-motor": 0.6278447121820615,
+    "motor:other motor": 0.8348348348348349,
+    "motor:unknown": 0.6925566343042071,
+    "aware:FA": 0.7189781021897811,
+    "aware:FIA": 0.7104959630911187,
+    "aware:other": 0.6378896882494005,
+    "vig:asleep": 0.705596107055961,
+    "vig:awake": 0.7102713178294574,
+    "vig:un": 0.6349206349206349
+   },
+   "farthest": {
+    "all": 0.6566951566951567,
+    "lobe:frontal": 0.5622489959839357,
+    "lobe:other/unknown": 0.7291666666666666,
+    "lobe:temporal": 0.6854460093896714,
+    "motor:hyperkinetic": 0.5857740585774058,
+    "motor:non-motor": 0.6746987951807228,
+    "motor:other motor": 0.6666666666666666,
+    "motor:unknown": 0.7669902912621359,
+    "aware:FA": 0.7116788321167883,
+    "aware:FIA": 0.6124567474048442,
+    "aware:other": 0.6402877697841727,
+    "vig:asleep": 0.6058394160583942,
+    "vig:awake": 0.6715116279069767,
+    "vig:un": 0.7619047619047619
+   },
+   "random1": {
+    "all": 0.7094017094017094,
+    "lobe:frontal": 0.7389558232931727,
+    "lobe:other/unknown": 0.625,
+    "lobe:temporal": 0.7699530516431925,
+    "motor:hyperkinetic": 0.7782426778242678,
+    "motor:non-motor": 0.6265060240963856,
+    "motor:other motor": 0.8468468468468469,
+    "motor:unknown": 0.6019417475728155,
+    "aware:FA": 0.7554744525547445,
+    "aware:FIA": 0.754325259515571,
+    "aware:other": 0.5251798561151079,
+    "vig:asleep": 0.7299270072992701,
+    "vig:awake": 0.7325581395348837,
+    "vig:un": 0.5476190476190477
+   },
+   "random2": {
+    "all": 0.6709401709401709,
+    "lobe:frontal": 0.6184738955823293,
+    "lobe:other/unknown": 0.6916666666666667,
+    "lobe:temporal": 0.7089201877934272,
+    "motor:hyperkinetic": 0.698744769874477,
+    "motor:non-motor": 0.5903614457831325,
+    "motor:other motor": 0.8018018018018018,
+    "motor:unknown": 0.6601941747572816,
+    "aware:FA": 0.6678832116788321,
+    "aware:FIA": 0.6782006920415224,
+    "aware:other": 0.6618705035971223,
+    "vig:asleep": 0.7116788321167883,
+    "vig:awake": 0.6773255813953488,
+    "vig:un": 0.5119047619047619
+   },
+   "random3": {
+    "all": 0.717948717948718,
+    "lobe:frontal": 0.606425702811245,
+    "lobe:other/unknown": 0.7083333333333334,
+    "lobe:temporal": 0.8591549295774648,
+    "motor:hyperkinetic": 0.6652719665271967,
+    "motor:non-motor": 0.6666666666666666,
+    "motor:other motor": 0.8558558558558559,
+    "motor:unknown": 0.8155339805825242,
+    "aware:FA": 0.7335766423357665,
+    "aware:FIA": 0.698961937716263,
+    "aware:other": 0.7266187050359713,
+    "vig:asleep": 0.6751824817518248,
+    "vig:awake": 0.7209302325581395,
+    "vig:un": 0.8452380952380952
+   }
+  }
+ },
+ "ci": {
+  "6": {
+   "nearest": [
+    0.2346064286366542,
+    0.5087600388004377
+   ],
+   "random": [
+    0.20298153499025462,
+    0.3600012722646311
+   ],
+   "farthest": [
+    0.0739693073691839,
+    0.3239136019966232
+   ],
+   "nearest-random": [
+    0.0061604265478405725,
+    0.16717993730126388
+   ],
+   "nearest-farthest": [
+    0.026998858653210816,
+    0.3194496268656716
+   ]
+  },
+  "12": {
+   "nearest": [
+    0.3396961264760316,
+    0.57539972899729
+   ],
+   "random": [
+    0.3037047337692571,
+    0.4779077060931899
+   ],
+   "farthest": [
+    0.15492214753679912,
+    0.4615484706522689
+   ],
+   "nearest-random": [
+    -0.0038427837611567516,
+    0.13300700200616006
+   ],
+   "nearest-farthest": [
+    0.005983978957436657,
+    0.28948577021532895
+   ]
+  },
+  "24": {
+   "nearest": [
+    0.4130812682215743,
+    0.6739804450208173
+   ],
+   "random": [
+    0.4498250239984447,
+    0.6187327148837962
+   ],
+   "farthest": [
+    0.3464159652457236,
+    0.6189449876224943
+   ],
+   "nearest-random": [
+    -0.0597497338100914,
+    0.07767672442326144
+   ],
+   "nearest-farthest": [
+    -0.055331051584355424,
+    0.1819597870960435
+   ]
+  },
+  "50": {
+   "nearest": [
+    0.5653092369477912,
+    0.8048864371361759
+   ],
+   "random": [
+    0.6241676943654977,
+    0.7742607746863066
+   ],
+   "farthest": [
+    0.4987068965517241,
+    0.761423328720046
+   ],
+   "nearest-random": [
+    -0.0895852034173996,
+    0.06299145419675087
+   ],
+   "nearest-farthest": [
+    -0.06308922416228739,
+    0.1331773399014778
+   ]
+  }
+ },
+ "C1": {
+  "gain": 0.009971509971509973,
+  "ci95": [
+   -0.0597497338100914,
+   0.07767672442326144
+  ],
+  "nearest_minus_farthest": 0.05270655270655278,
+  "ci95_far": [
+   -0.055331051584355424,
+   0.1819597870960435
+  ],
+  "pass_": false
+ },
+ "group_counts": {
+  "lobe:frontal": 249,
+  "lobe:other/unknown": 240,
+  "lobe:temporal": 213,
+  "motor:hyperkinetic": 239,
+  "motor:non-motor": 249,
+  "motor:other motor": 111,
+  "motor:unknown": 103,
+  "aware:FA": 274,
+  "aware:FIA": 289,
+  "aware:other": 139,
+  "vig:asleep": 274,
+  "vig:awake": 344,
+  "vig:un": 84
+ },
+ "within_patient_auroc": {
+  "nearest": 0.8686674648136018,
+  "random": 0.8547909089054847,
+  "farthest": 0.8205058557455159
+ },
+ "spearman_nearest": {
+  "rho": -0.29643244709712424,
+  "p": 0.0033613475304974283
+ },
+ "spearman_all_conditions": {
+  "rho": -0.24115349893011684,
+  "p": 8.855248631694618e-08
+ },
+ "after_window": {
+  "n_patients": 87,
+  "n_seizures": 468,
+  "sensitivity_24": {
+   "nearest": 0.6047008547008547,
+   "random": 0.5676638176638177,
+   "farthest": 0.49572649572649574,
+   "random1": 0.5747863247863247,
+   "random2": 0.5491452991452992,
+   "random3": 0.5790598290598291
+  },
+  "gain": 0.03703703703703698,
+  "ci95": [
+   -0.06104535837080139,
+   0.1153036710432753
+  ]
+ },
+ "runtime_min": 75.83222168286642,
+ "smoke": false
+}

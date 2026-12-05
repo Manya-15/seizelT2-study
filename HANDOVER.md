@@ -32,6 +32,9 @@ everything that needs the data happens locally.
 - **Stage 4 (4 Dec):** pre-registered in [STAGE4_SPEC.md](STAGE4_SPEC.md); two Kaggle notebooks in `kaggle/` test H1, H2
   and Ideas A, B on the 71 unseen training patients, reading the data directly from OpenNeuro. Run 4 Dec: all four
   fail ([results/s4_summary.md](results/s4_summary.md)).
+- **Stage 5 (4-5 Dec):** the user's gated expert network (Idea C), pre-registered in [STAGE5_SPEC.md](STAGE5_SPEC.md)
+  and run on Kaggle on all 96 training patients. C1 (similar patients transfer better) and C2 (the network beats the
+  pooled detector) both fail; Idea C is dropped ([results/s5_summary.md](results/s5_summary.md)).
 - **Not done:** T8 and the P4 reproduction (need Manya's CHB-MIT paths); the P5 full run (needs Manya's
   go for 82.7 GB more download and a stage-3 protocol first). See DECISIONS.md, "What to do next".
 

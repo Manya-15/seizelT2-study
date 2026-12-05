@@ -104,3 +104,47 @@ dense (8.2 vs 1.0 per day), so leads seen there did not carry over. The heart-ra
 **Status:** stage 4 is closed: none of H1, H2, A and B passes. By the rule in STAGE4_SPEC.md, P4 and P5 are the
 remaining work. Personalising the detector, with history or with per-patient normalisation, moved event sensitivity
 by 1 to 4 points on unseen patients.
+
+# Stage 5: the gated expert network, Idea C (pre-registered 4 Dec 2026)
+
+The user's idea: separate expert models merged by a learned network that routes each input to the experts that suit
+it. It is pre-registered in [STAGE5_SPEC.md](STAGE5_SPEC.md); Amendment 1 was written before any stage-5 code ran on
+data. Two tests run on the 96 training patients, by held-out patient:
+- **C1:** similar patients transfer better than random ones;
+- **C2:** the gated expert network beats the pooled detector `all`.
+
+The bars are +0.05 at 24 / 24 h with lower bound > 0, as in stage 4.
+
+| C1 | C2 | Next |
+| --- | --- | --- |
+| any | pass | Stage 6: freeze the network and test it once on the 29 locked test patients, under its own spec |
+| pass | fail | Write up; a few-shot variant would need a new spec |
+| fail | fail | Idea C dropped; P4 and P5 remain |
+
+**Status:** notebook `kaggle/s5_patient_experts.ipynb` built and checked locally (4 Dec). Not yet run on Kaggle.
+
+**Expectation, written before the run (5 Dec, after stage 4 closed).** Stage 4's changes to the pooled detector moved
+sensitivity at 24 / 24 h by +0.01 to +0.04 on 71 of these 96 patients. So a C2 pass is unlikely, and C1 is the part
+most likely to teach something new. Tests and bars are unchanged: changing them now would mean choosing them after
+seeing results on most of the same patients. Between Kaggle sessions the same detector varies by about 0.01. C2
+compares scores from one run, so this does not affect it.
+
+## Result (run on Kaggle 4-5 Dec 2026): C1 and C2 both fail; Idea C dropped
+
+Every number is in [results/s5_summary.md](results/s5_summary.md).
+
+| Test | Decision | Result |
+| --- | --- | --- |
+| C1 similar patients transfer better | **fail** | nearest - random = +0.010 at 24 / 24 h (interval -0.060 to 0.078). At 6 / 24 h it is +0.084 (0.006 to 0.167), reported, not decisive. |
+| C2 gated expert network beats `all` | **fail** | `G_full` - `all` = -0.001 at 24 / 24 h (interval -0.060 to 0.058). The gate stays close to an average; every variant is within ±0.03. |
+
+**Decision (spec table, fail / fail):** Idea C is dropped. The remaining work is P4 and P5. The `push` variant's fit
+diverged, so its row is invalid; it was reported only.
+
+Across stages 4 and 5, five pre-registered changes to the pooled feature-level detector were tested on patients they
+were not designed on. At 24 / 24 h none moved event sensitivity by more than about +0.04:
+- H2, a label-free change score: +0.025;
+- A, seizure history: +0.016 over `rerank_base`, +0.037 over the raw score;
+- B, per-patient normalisation: +0.009;
+- C1, similar-patient training: +0.010;
+- C2, the gated expert network: -0.001.

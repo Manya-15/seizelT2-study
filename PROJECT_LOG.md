@@ -20,6 +20,8 @@ the committed results files linked in each section.
 | 4 Dec | Stage 4 pre-registered: H1, H2, Ideas A, B on 71 unseen patients; two Kaggle notebooks that read OpenNeuro directly | Ready to run on Kaggle | [STAGE4_SPEC.md](STAGE4_SPEC.md), `297c120`, `c417936` |
 | 4 Dec | Stage 4 notebook 1 run on Kaggle (71 unseen patients) | H1 and H2 both fail; heart-rate-led hybrid dropped | [results/s4_summary.md](results/s4_summary.md) |
 | 4 Dec | Stage 4 notebook 2 run on Kaggle (71 unseen patients) | Ideas A and B both fail; stage 4 closed | [results/s4_summary.md](results/s4_summary.md) |
+| 4 Dec | User's Idea C (gated expert network) pre-registered as stage 5; notebook built, local checks and two dry runs pass | Ready to run on Kaggle | [STAGE5_SPEC.md](STAGE5_SPEC.md), `53db559` |
+| 4-5 Dec | Stage 5 run on Kaggle (all 96 training patients) | C1 and C2 both fail; Idea C dropped | [results/s5_summary.md](results/s5_summary.md) |
 
 ---
 
@@ -324,8 +326,50 @@ combine a supervised detector, a label-free change score and a separate heart-ra
   - **C1:** training on similar patients beats training on random ones;
   - **C2:** the gated expert network beats the pooled detector.
 
-  A pass on C2 leads to one confirmation on the locked 29 (stage 6). Awaiting the user's approval before it is frozen
-  and the notebook is built.
+  A pass on C2 leads to one confirmation on the locked 29 (stage 6). The spec was frozen and pushed (53db559).
+- **User:** "Yes, make the notebook." `kaggle/s5_patient_experts.ipynb` is built by `kaggle/build_notebooks.py` from
+  `kaggle/stage5_engine.py` (plus the unchanged stage-4 engine, `src/feats.py` and `src/folds.py`).
+  - **Amendment 1** to the spec, written before any stage-5 code ran on data:
+    - SeizeIT2's recording times are anonymised (every run starts 2000-01-01 00:00), so the two clock-time state
+      features are dropped, leaving 8;
+    - the gate gets a global intercept;
+    - the merge uses a second-order expansion at small tau, so tau has a gradient at the start;
+    - gate sizes and threshold rules are spelled out.
+  - **Local checks 1-4 pass** (`scripts/s5_checks.py`):
+    - the stage-5 `eeg`, `hr`, `mov` and `all` experts reproduce the 16 stage-3 pilot sensitivities exactly;
+    - on synthetic data the gate routes by state (more than 92% weight on the right expert) and learns tau > 1 when
+      max beats the mean;
+    - the merge reaches its mean, odds, max and min limits;
+    - the leakage guard fires;
+    - the numpy scorer reproduces the torch fit's loss.
+  - **Check 5:** the notebook runs end to end in an empty folder on 9 pilot patients (`SMOKE = True`). Plumbing
+    only; no stage-5 result is reported.
+  - **Amendment 2** (found in that dry run): the push-loss gate's L-BFGS stalled. Its threshold q was recomputed
+    inside the line search, not once per iteration as the spec says. Fixed to the spec's wording; new check 2c shows
+    the fit now converges.
+- **Expectation for stage 5, written before it runs (5 Dec, after notebook 2).** On the 71 unseen patients, 74% of
+  the 96 that stage 5 uses, every stage-4 change to the pooled detector moved sensitivity at 24 / 24 h by +0.009 to +0.037.
+  - True seizure history moved it by +0.040.
+  - B (label-free per-patient normalisation) is close in spirit to the gate's patient offset; it gave +0.009.
+
+  A C2 pass (+0.05) is therefore unlikely. C1 asks a question stage 4 did not. Tests and bars are unchanged.
+- **Stage 5 run on Kaggle** (user, 4-5 Dec): all 96 patients, 0 build errors, embedded code identical to the local
+  files, index equal to `data/index`; 3 h 44 min in all. **Both tests fail**
+  ([results/s5_summary.md](results/s5_summary.md)):
+  - **C1:** nearest - random = +0.010 at 24 / 24 h (interval -0.060 to 0.078).
+    - Reported, not decisive: nearest > random > farthest at 6 and 12 / 24 h (+0.084 at 6, interval 0.006 to 0.167)
+      and in within-patient AUROC (0.869 / 0.855 / 0.821).
+    - Closer sources give better detectors: Spearman rho -0.30.
+    - Similarity is a small signal. `all`, with far more data, beats nearest-10 by about 0.11.
+  - **C2:** `G_full` 0.654 vs `all` 0.655 at 24 / 24 h: -0.001, interval -0.060 to 0.058.
+    - The gate stays close to an average (weights 0.16-0.22) and tau is near 0 (a mean of logits).
+    - The patient offset does not help (`beta0` +0.010).
+    - Every variant is within ±0.03 of `all`.
+  - **Defect:** the `push` variant diverged in every fold (intercept 119-313, every score 1), so its row is invalid.
+    - The cause is the spec's push loss: q carries no gradient, combined with the Amendment-1 intercept.
+    - The dry run's tau 4 / beta 1 saturation was the missed early sign.
+    - Reported only; the verdicts are unaffected.
+  - **Decision (STAGE5_SPEC table, C1 fail and C2 fail):** Idea C is dropped. P4 and P5 remain.
 
 ## 7. Where things stand
 
@@ -335,7 +379,7 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 | P4 CHB-MIT / Siena audit | go (stage 2) | T8 event budget, then the Abdelhameed & Bayoumi reproduction. Inputs appear to be on disk in `F:\ACADEMIC RESEARCH PAPERS`: `chb-mit-scalp-eeg-database-1.0.0/`, `siena-scalp-eeg-database-1.0.0/`, `final/`, `CHB-MIT DB timestamp.csv` |
 | H1 / H2 confirmation (stage 4) | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
 | Ideas A (history prior) and B (patient-adaptive detector) from 20 Nov | **both fail on unseen71; dropped** (4 Dec) | nothing; see [results/s4_summary.md](results/s4_summary.md) |
-| Idea C, gated expert network (stage 5) | spec drafted ([STAGE5_SPEC.md](STAGE5_SPEC.md)) | user's approval, then freeze, build `kaggle/s5_patient_experts.ipynb` and check locally |
+| Idea C, gated expert network (stage 5) | **C1 and C2 both fail on all 96; dropped** (5 Dec) | nothing; see [results/s5_summary.md](results/s5_summary.md) |
 | P1, P2, P3; stage-3 Ideas 1-3 | closed | their nulls are results for the P5 write-up |
 | Test split sub-097..125 | locked | untouched until a final, pre-registered evaluation |
 
@@ -352,10 +396,12 @@ combine a supervised detector, a label-free change score and a separate heart-ra
 ## 9. Where everything is
 
 - Protocols: [PILOT_SPEC.md](PILOT_SPEC.md), [STAGE2_SPEC.md](STAGE2_SPEC.md), [STAGE3_SPEC.md](STAGE3_SPEC.md),
-  [STAGE4_SPEC.md](STAGE4_SPEC.md)
+  [STAGE4_SPEC.md](STAGE4_SPEC.md), [STAGE5_SPEC.md](STAGE5_SPEC.md)
 - Decisions: [DECISIONS.md](DECISIONS.md); overview: [README.md](README.md); pilot story: [REPORT.md](REPORT.md)
-- Results: `results/` (`p1*`, `p2*` pilot; `s2_*` stage 2; `s3_*` stage 3; `r0/` the reproduction)
+- Results: `results/` (`p1*`, `p2*` pilot; `s2_*` stage 2; `s3_*` stage 3; `s4_*` stage 4; `s5_*` stage 5; `r0/` the
+  reproduction)
 - Code: `src/feats.py` (features), `src/folds.py` (patient folds), `src/s3lib.py` (stage-3
-  evaluation), `scripts/` (download, build, tests)
+  evaluation), `scripts/` (download, build, tests), `kaggle/` (stage-4 and stage-5 engines and notebooks;
+  `scripts/s5_checks.py` runs the stage-5 local checks)
 - Literature points: [LITERATURE_NOTES.md](LITERATURE_NOTES.md)
 - Repository: https://github.com/Manya-15/seizelT2-study (branch `main`)

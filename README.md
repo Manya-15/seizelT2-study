@@ -82,6 +82,42 @@ The notebooks are self-contained:
 - Per-patient label-free normalisation adds +0.009 (interval -0.041 to 0.050).
 - Nothing in stage 4 passes, so stage 4 ends with P4 and P5 as the remaining work.
 
+## Stage 5 (pre-registered 4 Dec 2026): the gated expert network (Idea C)
+
+The protocol is in [STAGE5_SPEC.md](STAGE5_SPEC.md), including Amendment 1. The idea is in
+[IDEA_PATIENT_EXPERTS.md](IDEA_PATIENT_EXPERTS.md).
+
+The model is a seizure **detector**, not a forecaster: every second it gives the probability that a seizure is
+happening now.
+- **Experts.** Five detectors: `eeg`, `hr`, `mov` and `all`, plus `clu`, a mix of detectors trained on clusters of
+  similar patients.
+- **Gate.** Routes each second to the experts that suit the patient's current state (rest or movement, signal
+  quality, heart-rate and EEG deviation).
+- **Merge.** A learned generalised mean.
+- **Offset.** A per-patient correction taken from the patient's first day.
+
+It runs on all 96 training patients, by held-out patient. The test split stays locked.
+
+| Test | Question | Bar |
+| --- | --- | --- |
+| C1 | Does a detector trained on the 10 most similar patients beat one trained on 10 random patients? | nearest - random >= +0.05 at 24 / 24 h, lower bound > 0, and nearest > farthest |
+| C2 | Does the gated expert network beat the pooled detector `all`? | `G_full` - `all` >= +0.05 at 24 / 24 h, lower bound > 0, and not worse at 6 / 24 h |
+
+If C2 passes, the network is frozen and tested once on the 29 locked test patients (stage 6).
+
+| Notebook | Checked locally |
+| --- | --- |
+| [kaggle/s5_patient_experts.ipynb](kaggle/s5_patient_experts.ipynb) | `scripts/s5_checks.py`: the experts reproduce the stage-3 pilot sensitivities exactly; gate, merge and leakage unit tests pass; the notebook runs end to end with no repository |
+
+**Result (Kaggle, 4-5 Dec 2026): C1 and C2 both fail; Idea C dropped** ([results/s5_summary.md](results/s5_summary.md)).
+- **C1.** Detectors trained on the 10 most similar patients beat those trained on 10 random patients by only +0.010 at
+  24 / 24 h (interval -0.060 to 0.078). The ordering nearest > random > farthest does show at 6 and 12 false alarms
+  / 24 h (+0.084 at 6, reported, not decisive). Similarity is a small signal; data volume matters far more.
+- **C2.** The gated expert network scores 0.654 against 0.655 for the pooled detector `all` (-0.001, interval -0.060
+  to 0.058). Its gate stays close to an average, and every variant is within ±0.03 of `all`.
+- **Defect.** The `push` variant's fit diverged and its row is invalid. It was reported only, so the verdicts are
+  unaffected.
+
 ## Pilot verdict
 
 On this pilot, neither proposal clears its own kill test.
@@ -211,6 +247,8 @@ Raw signals (11.3 GB) and feature tables are not in the repository; the commands
 - `STAGE2_SPEC.md`: stage-2 protocol; `STAGE3_SPEC.md`: stage-3 protocol; `DECISIONS.md`: go / no-go per proposal and idea, and next steps
 - `src/s3lib.py`: stage-3 event-level evaluation; `scripts/s3_*.py`: stage-3 tests (`s3_posthoc_*` are post hoc)
 - `src/s4lib.py`, `scripts/s4_*.py`, `kaggle/`: stage-4 streaming fetch from OpenNeuro, tests and notebooks
+- `STAGE5_SPEC.md`, `kaggle/stage5_engine.py`, `scripts/s5_checks.py`: stage-5 gated expert network, its notebook
+  and local checks
 - `PROJECT_LOG.md`: what was proposed, found and decided, in order
 - `src/feats.py`: per-second and per-minute feature tables; `src/folds.py`: fixed patient folds; `src/p2ev.py`: annotation-only hazard models
 - `scripts/`: download, indexing, feature build and the three experiments
