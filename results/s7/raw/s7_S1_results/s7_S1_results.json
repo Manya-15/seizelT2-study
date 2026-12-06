@@ -1,0 +1,4971 @@
+{
+ "engine": "stage7-sessions 2026-12-06",
+ "engine_lib": "stage7-integration 2026-12-06",
+ "session": "S1",
+ "role": "threshold layer: baselines (B0, B2, B3, Idea 1 v1) vs Idea 1 v2; settings sensitivity; time-to-alarm (T1, T3)",
+ "smoke": false,
+ "overrides": {},
+ "modified_config": false,
+ "config": {
+  "seed": 20261118,
+  "patients": "training split sub-001..096 (sub-097..125 refused by the code)",
+  "folds": "src/folds.py fixed 5 patient folds; S3 SPLIT also uses partition variant 1 (seed SEED + 101)",
+  "detector": {
+   "n_estimators": 300,
+   "learning_rate": 0.05,
+   "num_leaves": 31,
+   "min_child_samples": 50,
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.7
+  },
+  "training_sample": "all seizure seconds + 4 % of seconds outside the near-seizure zone; impedance seconds dropped; seizure seconds weighted min(1, 60 s / duration)",
+  "features": "frozen feats.py, 66 causal context features (3 x 22)",
+  "candidate_rule": "8 of 10 s, merge < 90 s, split at 300 s",
+  "tolerance_s": [
+   30,
+   60
+  ],
+  "budgets": {
+   "v": [
+    0.29,
+    1.0,
+    2.0,
+    6.0,
+    24.0
+   ],
+   "b0": [
+    2.0,
+    6.0,
+    24.0
+   ],
+   "evt": [
+    1.0,
+    2.0,
+    6.0
+   ]
+  },
+  "idea1_v1": {
+   "xi_grid": [
+    -0.4,
+    0.6
+   ],
+   "base_rate": 100.0,
+   "T_c_h": 24.0,
+   "delta": 0.1
+  },
+  "idea1_v2": {
+   "xi_grid": [
+    -1.0,
+    0.6
+   ],
+   "base_rate": 200.0,
+   "T_c_h": 24.0,
+   "delta": 0.1
+  },
+  "onset": {
+   "secs": 20,
+   "mult": 3.0
+  },
+  "hard_negatives": {
+   "frac": 0.005,
+   "stride": 2,
+   "gammas": [
+    1.0,
+    3.0
+   ]
+  },
+  "n_boot": 2000,
+  "B_cal": 250,
+  "time_to_alarm": "onset to the counted alarm (first second at/after the rule time with score above the applied threshold); paired on co-detected seizures"
+ },
+ "rules": {
+  "V (Idea 1 v2)": [
+   "Adopt v2 if its raw compliance at k = 24 is >= v1 + 0.10 and its compliance at k = 1, 2 and 6 is not lower than v1's by more than 0.05 (detector all, T_c 24 h, delta 0.1). Otherwise later parts still use v2 (it removes a known defect) and the report says v2 did not help."
+  ],
+  "T1 (Idea 7, corrected TTA)": [
+   "Time-to-alarm = time of the alarm that the detection count uses (a true candidate event whose peak exceeds the applied threshold) minus onset: the first second at or after the event's rule time with score above the applied threshold; earliest such alarm per seizure, negative if before onset. Pairs eeg-ecg, all-eeg, all-ecg at B0 k = 6 and 24, on seizures both detectors alarm on.",
+   "PASS (modality latency is a result): some pair differs by >= 5 s in paired median with a 95 % interval excluding 0 at both k. Otherwise latency is descriptive only."
+  ],
+  "T3 (TTA in matched post-processing)": [
+   "Post-processors PP0 8/10, PP1 5/10, PP2 15/30, PP3 cumulative mean, at matched budgets (B0, k = 6 and 24).",
+   "PASS (TTA adds information that sensitivity hides): at k = 6 or 24, the post-processor with the highest sensitivity is not PP0 and alarms >= 5 s later than PP0 in paired median, interval excluding 0."
+  ],
+  "A-onset (Idea 7 as training signal)": [
+   "PASS: at B0 k = 6, paired median TTA (onset - all) <= -3 s with interval upper bound < 0, AND pooled sensitivity difference lower bound > -0.03 at k = 6 and at k = 24."
+  ],
+  "A-hn (Idea 6, GBDT hard-negative form), for each of hn1, hn3": [
+   "PASS: (Se_pw under Idea 1 v2 at k = 2 differs by >= +0.03 with lower bound > 0, OR pooled B0 sensitivity at k = 2 differs by >= +0.03 with lower bound > 0) AND pooled B0 sensitivity at k = 24 has lower bound > -0.03 AND Idea 1 v2 compliance at k = 2 is not lower by more than 0.05."
+  ],
+  "A-full": [
+   "Justified only if A-onset and some A-hn pass. Interference (the components work against each other): full alarms >= 2 s later than onset (paired median TTA, B0 k = 6, interval excluding 0), or full's Se_pw under Idea 1 v2 at k = 2 is lower than hn3's by > 0.02 with interval excluding 0."
+  ],
+  "Recommendation mapping": [
+   "Time-to-alarm: T1 or T3 pass -> integrate as a co-endpoint of Idea 1 (and a results section); A-onset pass -> also retain onset weighting as a supporting detector component; none pass -> retain only as a descriptive metric.",
+   "Top-push: some A-hn pass -> retain only as a supporting component (GBDT hard-negative form); none -> discard.",
+   "Refined before any run (6 Dec 2026, three-session design): a component is retained only if it ALSO passes the robustness rule R of session S3; see RULES7S['Final mapping (consolidator)'] in stage7_sessions.py."
+  ],
+  "M (Idea 1 v2 vs pooled cutoff at a matched alarm rate)": [
+   "For each k in {1, 2, 6}: B0's budget is moved until its pooled false-alarm rate over the same patients and the same period (after T_c) is at most Idea 1 v2's. This uses the evaluation labels, so it is an evaluation device that favours the baseline, not a method.",
+   "PASS (the core claim survives the fair comparison): at every k, v2 - B0(matched) compliance >= +0.10 with lower bound > 0, AND patient-weighted sensitivity difference lower bound > -0.05. Compliance passing alone -> 'trade-off, not dominance'."
+  ],
+  "M-B2 (is the tail model needed?)": [
+   "Same matching against B2, the per-patient empirical quantile of the first T_c hours, matched by rank: every patient's threshold is their (j+1)-th highest day-1 candidate, j = 0 being the day-1 maximum; the largest j whose pooled rate is at most v2's is used. A k at which even j = 0 alarms more than v2 is 'not matched' and excluded (the same applies to B0; rule M needs B0 matched at all three k).",
+   "PASS (the EVT machinery is justified): at every matched k among 1 and 2, v2 - B2(matched) compliance has lower bound > 0. No matched k -> 'not evaluable'. Otherwise the simpler B2 does as well and the paper must say so."
+  ],
+  "SENS": [
+   "Descriptive only. Never used to choose a setting for any other part or for a confirmatory run."
+  ],
+  "R (robustness of a detector component, S3)": [
+   "Settings: onset -> onset10, onset40, onset20x10 (VAR), SEED, SPLIT, EEG; hn1 -> hn1_f002, hn1_f01 (VAR), SEED, SPLIT, EEG; hn3 -> hn3_f002, hn3_f01, hn10 (VAR), SEED, SPLIT, EEG. Each compared with its own family baseline.",
+   "Measure: onset = paired median time-to-alarm difference at B0 k = 6 (favourable < 0); hn = patient-weighted sensitivity difference under Idea 1 v2 at k = 2 (favourable > 0).",
+   "ROBUST: favourable point estimate in all settings but at most one, AND no setting with the interval entirely on the unfavourable side, AND (hn only) no setting where Idea 1 v2 compliance at k = 2 drops by > 0.05. A missing setting makes the result 'incomplete'."
+  ],
+  "Final mapping (consolidator)": [
+   "A component is retained as a supporting component only if it passes its S2 rule AND is ROBUST in S3. Passing S2 but not robust -> 'not retained (fragile)'. Failing S2 -> not retained; S3 variants never rescue it (that would be tuning until something passes).",
+   "Time-to-alarm: S1 T1 or T3 PASS -> co-endpoint of Idea 1 with its own results section; otherwise a descriptive co-endpoint. Onset weighting retained only as above.",
+   "Top-push: hn1 or hn3 retained as above -> 'supporting component only (GBDT hard negatives)'; otherwise discard."
+  ]
+ },
+ "env": {
+  "python": "3.13.18",
+  "engine": "stage4-engine 2026-12-04",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "lightgbm": "4.6.0",
+  "pyarrow": "23.0.1",
+  "sha256_stage4_engine.py": "b86e82b51965a40f",
+  "sha256_feats.py": "6e50d878ef740f2c",
+  "sha256_folds.py": "2e4d444ccf7c86ee",
+  "cpus": 4,
+  "core": "stage6-core 2026-12-05",
+  "sha256_stage6_core.py": "421c5d3c43e087de",
+  "sha256_stage6_r1.py": "ab21dd4f2ee610bb",
+  "sha256_stage7_integ.py": "59052bdc4941025a",
+  "sha256_stage7_sessions.py": "a4eca9c617a6f78e",
+  "cuda": false,
+  "n_gpu": 0,
+  "gpus": [],
+  "torch": "2.11.0+cpu"
+ },
+ "results": {
+  "V": {
+   "rules": [
+    "Adopt v2 if its raw compliance at k = 24 is >= v1 + 0.10 and its compliance at k = 1, 2 and 6 is not lower than v1's by more than 0.05 (detector all, T_c 24 h, delta 0.1). Otherwise later parts still use v2 (it removes a known defect) and the report says v2 did not help."
+   ],
+   "fits_v1": {
+    "0": {
+     "xi": -0.4,
+     "at_grid_edge": true,
+     "n_used": 75
+    },
+    "1": {
+     "xi": -0.4,
+     "at_grid_edge": true,
+     "n_used": 76
+    },
+    "2": {
+     "xi": -0.4,
+     "at_grid_edge": true,
+     "n_used": 77
+    },
+    "3": {
+     "xi": -0.4,
+     "at_grid_edge": true,
+     "n_used": 76
+    },
+    "4": {
+     "xi": -0.4,
+     "at_grid_edge": true,
+     "n_used": 76
+    }
+   },
+   "fits_v2": {
+    "0": {
+     "xi": -0.54,
+     "at_grid_edge": false,
+     "n_used": 75
+    },
+    "1": {
+     "xi": -0.54,
+     "at_grid_edge": false,
+     "n_used": 76
+    },
+    "2": {
+     "xi": -0.56,
+     "at_grid_edge": false,
+     "n_used": 77
+    },
+    "3": {
+     "xi": -0.56,
+     "at_grid_edge": false,
+     "n_used": 76
+    },
+    "4": {
+     "xi": -0.56,
+     "at_grid_edge": false,
+     "n_used": 76
+    }
+   },
+   "v1": {
+    "0.29": {
+     "se_pooled": 0.1673913043478261,
+     "se_pw": 0.17188519243313763,
+     "comp": 0.8860759493670886,
+     "rate_median": 0.0,
+     "alarmed": 0.1673913043478261,
+     "tta_median": 38.0,
+     "tta_q75": 49.0,
+     "within10": 0.008695652173913044,
+     "within30": 0.05652173913043478,
+     "within30_of_alarmed": 0.33766233766233766,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "1.0": {
+     "se_pooled": 0.2543478260869565,
+     "se_pw": 0.2954337899543379,
+     "comp": 0.9493670886075949,
+     "rate_median": 0.0,
+     "alarmed": 0.2543478260869565,
+     "tta_median": 34.0,
+     "tta_q75": 48.0,
+     "within10": 0.021739130434782608,
+     "within30": 0.10652173913043478,
+     "within30_of_alarmed": 0.4188034188034188,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "2.0": {
+     "se_pooled": 0.31521739130434784,
+     "se_pw": 0.3992335290280496,
+     "comp": 0.9620253164556962,
+     "rate_median": 0.2686692476328187,
+     "alarmed": 0.31521739130434784,
+     "tta_median": 31.0,
+     "tta_q75": 42.0,
+     "within10": 0.03260869565217391,
+     "within30": 0.15217391304347827,
+     "within30_of_alarmed": 0.4827586206896552,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "6.0": {
+     "se_pooled": 0.43043478260869567,
+     "se_pw": 0.5694339172354541,
+     "comp": 0.8354430379746836,
+     "rate_median": 1.8445024646737214,
+     "alarmed": 0.43043478260869567,
+     "tta_median": 23.0,
+     "tta_q75": 39.0,
+     "within10": 0.0891304347826087,
+     "within30": 0.2717391304347826,
+     "within30_of_alarmed": 0.6313131313131313,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "24.0": {
+     "se_pooled": 0.5891304347826087,
+     "se_pw": 0.759273325877068,
+     "comp": 0.5822784810126582,
+     "rate_median": 21.66702086963914,
+     "alarmed": 0.5891304347826087,
+     "tta_median": 11.0,
+     "tta_q75": 23.5,
+     "within10": 0.29347826086956524,
+     "within30": 0.49130434782608695,
+     "within30_of_alarmed": 0.8339483394833949,
+     "n_seizures": 460,
+     "n_patients": 79
+    }
+   },
+   "v2": {
+    "0.29": {
+     "se_pooled": 0.30434782608695654,
+     "se_pw": 0.3622178734507502,
+     "comp": 0.5949367088607594,
+     "rate_median": 0.0,
+     "alarmed": 0.30434782608695654,
+     "tta_median": 30.0,
+     "tta_q75": 44.0,
+     "within10": 0.034782608695652174,
+     "within30": 0.15434782608695652,
+     "within30_of_alarmed": 0.5071428571428571,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "1.0": {
+     "se_pooled": 0.33260869565217394,
+     "se_pw": 0.4161382909328114,
+     "comp": 0.6962025316455697,
+     "rate_median": 0.36067777364965,
+     "alarmed": 0.33260869565217394,
+     "tta_median": 29.0,
+     "tta_q75": 42.0,
+     "within10": 0.04782608695652174,
+     "within30": 0.17391304347826086,
+     "within30_of_alarmed": 0.5228758169934641,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "2.0": {
+     "se_pooled": 0.3565217391304348,
+     "se_pw": 0.4397553816046967,
+     "comp": 0.759493670886076,
+     "rate_median": 0.5397773418464884,
+     "alarmed": 0.3565217391304348,
+     "tta_median": 27.5,
+     "tta_q75": 41.0,
+     "within10": 0.06304347826086956,
+     "within30": 0.1956521739130435,
+     "within30_of_alarmed": 0.5487804878048781,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "6.0": {
+     "se_pooled": 0.41304347826086957,
+     "se_pw": 0.5298140900195695,
+     "comp": 0.8481012658227848,
+     "rate_median": 1.8489588906246657,
+     "alarmed": 0.41304347826086957,
+     "tta_median": 23.0,
+     "tta_q75": 36.75,
+     "within10": 0.08260869565217391,
+     "within30": 0.26521739130434785,
+     "within30_of_alarmed": 0.6421052631578947,
+     "n_seizures": 460,
+     "n_patients": 79
+    },
+    "24.0": {
+     "se_pooled": 0.5434782608695652,
+     "se_pw": 0.7080789302022179,
+     "comp": 0.8354430379746836,
+     "rate_median": 12.249086958531738,
+     "alarmed": 0.5434782608695652,
+     "tta_median": 14.0,
+     "tta_q75": 26.0,
+     "within10": 0.23695652173913043,
+     "within30": 0.44130434782608696,
+     "within30_of_alarmed": 0.812,
+     "n_seizures": 460,
+     "n_patients": 79
+    }
+   },
+   "b0_same_patients_whole_record": {
+    "0.29": {
+     "se_pooled": 0.19767441860465115,
+     "se_pw": 0.2646299349384793,
+     "comp": 0.7974683544303798,
+     "rate_median": 0.0,
+     "alarmed": 0.19767441860465115,
+     "tta_median": 34.0,
+     "tta_q75": 47.0,
+     "within10": 0.008305647840531562,
+     "within30": 0.07475083056478406,
+     "within30_of_alarmed": 0.37815126050420167,
+     "n_seizures": 602,
+     "n_patients": 79
+    },
+    "1.0": {
+     "se_pooled": 0.292358803986711,
+     "se_pw": 0.36554033431406846,
+     "comp": 0.759493670886076,
+     "rate_median": 0.5399240731772095,
+     "alarmed": 0.292358803986711,
+     "tta_median": 28.0,
+     "tta_q75": 40.0,
+     "within10": 0.044850498338870434,
+     "within30": 0.17109634551495018,
+     "within30_of_alarmed": 0.5852272727272727,
+     "n_seizures": 602,
+     "n_patients": 79
+    },
+    "2.0": {
+     "se_pooled": 0.3488372093023256,
+     "se_pw": 0.4454797408990447,
+     "comp": 0.6962025316455697,
+     "rate_median": 1.1350747739265616,
+     "alarmed": 0.3488372093023256,
+     "tta_median": 24.0,
+     "tta_q75": 36.0,
+     "within10": 0.07641196013289037,
+     "within30": 0.22425249169435216,
+     "within30_of_alarmed": 0.6428571428571429,
+     "n_seizures": 602,
+     "n_patients": 79
+    },
+    "6.0": {
+     "se_pooled": 0.4717607973421927,
+     "se_pw": 0.5887491209563995,
+     "comp": 0.7215189873417721,
+     "rate_median": 3.9812488096188936,
+     "alarmed": 0.4717607973421927,
+     "tta_median": 19.5,
+     "tta_q75": 35.0,
+     "within10": 0.1478405315614618,
+     "within30": 0.33222591362126247,
+     "within30_of_alarmed": 0.704225352112676,
+     "n_seizures": 602,
+     "n_patients": 79
+    },
+    "24.0": {
+     "se_pooled": 0.6843853820598007,
+     "se_pw": 0.7187588246844576,
+     "comp": 0.6708860759493671,
+     "rate_median": 17.950862354630523,
+     "alarmed": 0.6843853820598007,
+     "tta_median": 11.0,
+     "tta_q75": 24.0,
+     "within10": 0.3388704318936877,
+     "within30": 0.5431893687707641,
+     "within30_of_alarmed": 0.7936893203883495,
+     "n_seizures": 602,
+     "n_patients": 79
+    }
+   },
+   "v2_minus_v1": {
+    "0.29": {
+     "diff": {
+      "se_pooled": 0.13695652173913045,
+      "se_pw": 0.19033268101761255,
+      "comp": -0.2911392405063291,
+      "tta_paired_median": -4.0,
+      "within30": 0.09782608695652173,
+      "within30_of_alarmed": 0.16948051948051945,
+      "n_coalarmed": 77
+     },
+     "ci": {
+      "se_pooled": [
+       0.06805330392182918,
+       0.2154311149910671
+      ],
+      "se_pw": [
+       0.11820235006530408,
+       0.2704961762282415
+      ],
+      "comp": [
+       -0.3924050632911392,
+       -0.189873417721519
+      ],
+      "tta_paired_median": [
+       -7.0,
+       0.0
+      ],
+      "within30": [
+       0.040606054378429485,
+       0.1564422394724761
+      ],
+      "within30_of_alarmed": [
+       0.04057430811070226,
+       0.2269799416654967
+      ]
+     }
+    },
+    "1.0": {
+     "diff": {
+      "se_pooled": 0.07826086956521744,
+      "se_pw": 0.12070450097847352,
+      "comp": -0.2531645569620252,
+      "tta_paired_median": -3.5,
+      "within30": 0.06739130434782609,
+      "within30_of_alarmed": 0.10407239819004527,
+      "n_coalarmed": 114
+     },
+     "ci": {
+      "se_pooled": [
+       0.03161359011313239,
+       0.13015891728756004
+      ],
+      "se_pw": [
+       0.05759420843776108,
+       0.18894955205669484
+      ],
+      "comp": [
+       -0.35443037974683544,
+       -0.16455696202531644
+      ],
+      "tta_paired_median": [
+       -6.0,
+       0.0
+      ],
+      "within30": [
+       0.01950915478683873,
+       0.12230854747818085
+      ],
+      "within30_of_alarmed": [
+       -0.02733342493280312,
+       0.16614665643167906
+      ]
+     }
+    },
+    "2.0": {
+     "diff": {
+      "se_pooled": 0.04130434782608694,
+      "se_pw": 0.04052185257664709,
+      "comp": -0.20253164556962022,
+      "tta_paired_median": -1.0,
+      "within30": 0.043478260869565216,
+      "within30_of_alarmed": 0.0660218671152229,
+      "n_coalarmed": 139
+     },
+     "ci": {
+      "se_pooled": [
+       0.0027161231884058087,
+       0.0792370303679189
+      ],
+      "se_pw": [
+       -0.013121683433936994,
+       0.09310631552472719
+      ],
+      "comp": [
+       -0.2911392405063291,
+       -0.11392405063291144
+      ],
+      "tta_paired_median": [
+       -2.0,
+       0.0
+      ],
+      "within30": [
+       0.006599399022871729,
+       0.08305830605398466
+      ],
+      "within30_of_alarmed": [
+       -0.0009065604136133665,
+       0.1387870656609881
+      ]
+     }
+    },
+    "6.0": {
+     "diff": {
+      "se_pooled": -0.017391304347826098,
+      "se_pw": -0.03961982721588464,
+      "comp": 0.012658227848101222,
+      "tta_paired_median": 0.0,
+      "within30": -0.006521739130434745,
+      "within30_of_alarmed": 0.010792131844763464,
+      "n_coalarmed": 187
+     },
+     "ci": {
+      "se_pooled": [
+       -0.04235966329615345,
+       0.0015837051255447202
+      ],
+      "se_pw": [
+       -0.09105594709190591,
+       0.003036781801922526
+      ],
+      "comp": [
+       -0.06329113924050633,
+       0.08860759493670878
+      ],
+      "tta_paired_median": [
+       0.0,
+       0.0
+      ],
+      "within30": [
+       -0.04689360119047616,
+       0.023257320159055284
+      ],
+      "within30_of_alarmed": [
+       -0.07855960264900663,
+       0.06880371207769986
+      ]
+     }
+    },
+    "24.0": {
+     "diff": {
+      "se_pooled": -0.04565217391304355,
+      "se_pw": -0.05119439567485007,
+      "comp": 0.25316455696202533,
+      "tta_paired_median": 0.0,
+      "within30": -0.04999999999999999,
+      "within30_of_alarmed": -0.021948339483394808,
+      "n_coalarmed": 247
+     },
+     "ci": {
+      "se_pooled": [
+       -0.08800170454545451,
+       -0.012104561377233078
+      ],
+      "se_pw": [
+       -0.09249719987694499,
+       -0.017415005661630196
+      ],
+      "comp": [
+       0.139240506329114,
+       0.3547468354430363
+      ],
+      "tta_paired_median": [
+       0.0,
+       1.5
+      ],
+      "within30": [
+       -0.0804214748100197,
+       -0.017715665269247997
+      ],
+      "within30_of_alarmed": [
+       -0.061727879803242965,
+       0.04692490140487357
+      ]
+     }
+    }
+   },
+   "decision": {
+    "decision": "v2 did not help (still used: it removes the grid-edge defect)",
+    "criteria": {
+     "comp24_v1": 0.5822784810126582,
+     "comp24_v2": 0.8354430379746836,
+     "xi_v2": {
+      "0": -0.54,
+      "1": -0.54,
+      "2": -0.56,
+      "3": -0.56,
+      "4": -0.56
+     }
+    }
+   }
+  },
+  "M": {
+   "rules": {
+    "M (Idea 1 v2 vs pooled cutoff at a matched alarm rate)": [
+     "For each k in {1, 2, 6}: B0's budget is moved until its pooled false-alarm rate over the same patients and the same period (after T_c) is at most Idea 1 v2's. This uses the evaluation labels, so it is an evaluation device that favours the baseline, not a method.",
+     "PASS (the core claim survives the fair comparison): at every k, v2 - B0(matched) compliance >= +0.10 with lower bound > 0, AND patient-weighted sensitivity difference lower bound > -0.05. Compliance passing alone -> 'trade-off, not dominance'."
+    ],
+    "M-B2 (is the tail model needed?)": [
+     "Same matching against B2, the per-patient empirical quantile of the first T_c hours, matched by rank: every patient's threshold is their (j+1)-th highest day-1 candidate, j = 0 being the day-1 maximum; the largest j whose pooled rate is at most v2's is used. A k at which even j = 0 alarms more than v2 is 'not matched' and excluded (the same applies to B0; rule M needs B0 matched at all three k).",
+     "PASS (the EVT machinery is justified): at every matched k among 1 and 2, v2 - B2(matched) compliance has lower bound > 0. No matched k -> 'not evaluable'. Otherwise the simpler B2 does as well and the paper must say so."
+    ]
+   },
+   "nominal": {
+    "v2": {
+     "0.29": {
+      "se_pooled": 0.30434782608695654,
+      "se_pw": 0.3622178734507502,
+      "comp": 0.5949367088607594,
+      "rate_median": 0.0,
+      "alarmed": 0.30434782608695654,
+      "tta_median": 30.0,
+      "tta_q75": 44.0,
+      "within10": 0.034782608695652174,
+      "within30": 0.15434782608695652,
+      "within30_of_alarmed": 0.5071428571428571,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.33260869565217394,
+      "se_pw": 0.4161382909328114,
+      "comp": 0.6962025316455697,
+      "rate_median": 0.36067777364965,
+      "alarmed": 0.33260869565217394,
+      "tta_median": 29.0,
+      "tta_q75": 42.0,
+      "within10": 0.04782608695652174,
+      "within30": 0.17391304347826086,
+      "within30_of_alarmed": 0.5228758169934641,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.3565217391304348,
+      "se_pw": 0.4397553816046967,
+      "comp": 0.759493670886076,
+      "rate_median": 0.5397773418464884,
+      "alarmed": 0.3565217391304348,
+      "tta_median": 27.5,
+      "tta_q75": 41.0,
+      "within10": 0.06304347826086956,
+      "within30": 0.1956521739130435,
+      "within30_of_alarmed": 0.5487804878048781,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.41304347826086957,
+      "se_pw": 0.5298140900195695,
+      "comp": 0.8481012658227848,
+      "rate_median": 1.8489588906246657,
+      "alarmed": 0.41304347826086957,
+      "tta_median": 23.0,
+      "tta_q75": 36.75,
+      "within10": 0.08260869565217391,
+      "within30": 0.26521739130434785,
+      "within30_of_alarmed": 0.6421052631578947,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.5434782608695652,
+      "se_pw": 0.7080789302022179,
+      "comp": 0.8354430379746836,
+      "rate_median": 12.249086958531738,
+      "alarmed": 0.5434782608695652,
+      "tta_median": 14.0,
+      "tta_q75": 26.0,
+      "within10": 0.23695652173913043,
+      "within30": 0.44130434782608696,
+      "within30_of_alarmed": 0.812,
+      "n_seizures": 460,
+      "n_patients": 79
+     }
+    },
+    "B0": {
+     "0.29": {
+      "se_pooled": 0.22826086956521738,
+      "se_pw": 0.28387618729416253,
+      "comp": 0.7974683544303798,
+      "rate_median": 0.0,
+      "alarmed": 0.22826086956521738,
+      "tta_median": 35.0,
+      "tta_q75": 48.0,
+      "within10": 0.008695652173913044,
+      "within30": 0.08043478260869565,
+      "within30_of_alarmed": 0.3523809523809524,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.33043478260869563,
+      "se_pw": 0.3925395764720856,
+      "comp": 0.7088607594936709,
+      "rate_median": 0.4937566077092322,
+      "alarmed": 0.33043478260869563,
+      "tta_median": 28.5,
+      "tta_q75": 41.0,
+      "within10": 0.043478260869565216,
+      "within30": 0.18695652173913044,
+      "within30_of_alarmed": 0.5657894736842105,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.3934782608695652,
+      "se_pw": 0.464992283582327,
+      "comp": 0.6962025316455697,
+      "rate_median": 1.0839473750240458,
+      "alarmed": 0.3934782608695652,
+      "tta_median": 24.0,
+      "tta_q75": 39.0,
+      "within10": 0.08478260869565217,
+      "within30": 0.24782608695652175,
+      "within30_of_alarmed": 0.6298342541436464,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.5043478260869565,
+      "se_pw": 0.6258663866482109,
+      "comp": 0.6962025316455697,
+      "rate_median": 3.9918851828984008,
+      "alarmed": 0.5043478260869565,
+      "tta_median": 18.5,
+      "tta_q75": 34.0,
+      "within10": 0.1565217391304348,
+      "within30": 0.3630434782608696,
+      "within30_of_alarmed": 0.7198275862068966,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.7152173913043478,
+      "se_pw": 0.7530936814815866,
+      "comp": 0.6455696202531646,
+      "rate_median": 19.47378104875805,
+      "alarmed": 0.7152173913043478,
+      "tta_median": 11.0,
+      "tta_q75": 24.0,
+      "within10": 0.3565217391304348,
+      "within30": 0.5695652173913044,
+      "within30_of_alarmed": 0.7963525835866262,
+      "n_seizures": 460,
+      "n_patients": 79
+     }
+    },
+    "B2": {
+     "0.29": {
+      "se_pooled": 0.39565217391304347,
+      "se_pw": 0.5356947162426614,
+      "comp": 0.16455696202531644,
+      "rate_median": 1.6095629899868042,
+      "alarmed": 0.39565217391304347,
+      "tta_median": 24.0,
+      "tta_q75": 37.75,
+      "within10": 0.07391304347826087,
+      "within30": 0.24782608695652175,
+      "within30_of_alarmed": 0.6263736263736264,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.39565217391304347,
+      "se_pw": 0.5356947162426614,
+      "comp": 0.35443037974683544,
+      "rate_median": 1.6095629899868042,
+      "alarmed": 0.39565217391304347,
+      "tta_median": 24.0,
+      "tta_q75": 37.75,
+      "within10": 0.07391304347826087,
+      "within30": 0.24782608695652175,
+      "within30_of_alarmed": 0.6263736263736264,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.4391304347826087,
+      "se_pw": 0.5928269931427299,
+      "comp": 0.3670886075949367,
+      "rate_median": 3.083282530147354,
+      "alarmed": 0.4391304347826087,
+      "tta_median": 20.5,
+      "tta_q75": 33.75,
+      "within10": 0.1108695652173913,
+      "within30": 0.3,
+      "within30_of_alarmed": 0.6831683168316832,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.5152173913043478,
+      "se_pw": 0.6748668450322309,
+      "comp": 0.379746835443038,
+      "rate_median": 8.291131786597575,
+      "alarmed": 0.5152173913043478,
+      "tta_median": 16.0,
+      "tta_q75": 30.0,
+      "within10": 0.19782608695652174,
+      "within30": 0.3934782608695652,
+      "within30_of_alarmed": 0.7637130801687764,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.6347826086956522,
+      "se_pw": 0.7838331890670681,
+      "comp": 0.35443037974683544,
+      "rate_median": 28.581377533254408,
+      "alarmed": 0.6347826086956522,
+      "tta_median": 10.0,
+      "tta_q75": 20.25,
+      "within10": 0.33695652173913043,
+      "within30": 0.5456521739130434,
+      "within30_of_alarmed": 0.8595890410958904,
+      "n_seizures": 460,
+      "n_patients": 79
+     }
+    },
+    "B3": {
+     "0.29": {
+      "se_pooled": 0.3130434782608696,
+      "se_pw": 0.362941943900848,
+      "comp": 0.5063291139240507,
+      "rate_median": 0.2686692476328187,
+      "alarmed": 0.3130434782608696,
+      "tta_median": 29.0,
+      "tta_q75": 41.25,
+      "within10": 0.04565217391304348,
+      "within30": 0.1673913043478261,
+      "within30_of_alarmed": 0.5347222222222222,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.3130434782608696,
+      "se_pw": 0.362941943900848,
+      "comp": 0.6582278481012658,
+      "rate_median": 0.2686692476328187,
+      "alarmed": 0.3130434782608696,
+      "tta_median": 29.0,
+      "tta_q75": 41.25,
+      "within10": 0.04565217391304348,
+      "within30": 0.1673913043478261,
+      "within30_of_alarmed": 0.5347222222222222,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.3130434782608696,
+      "se_pw": 0.362941943900848,
+      "comp": 0.759493670886076,
+      "rate_median": 0.2686692476328187,
+      "alarmed": 0.3130434782608696,
+      "tta_median": 29.0,
+      "tta_q75": 41.25,
+      "within10": 0.04565217391304348,
+      "within30": 0.1673913043478261,
+      "within30_of_alarmed": 0.5347222222222222,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.3130434782608696,
+      "se_pw": 0.362941943900848,
+      "comp": 0.9493670886075949,
+      "rate_median": 0.2686692476328187,
+      "alarmed": 0.3130434782608696,
+      "tta_median": 29.0,
+      "tta_q75": 41.25,
+      "within10": 0.04565217391304348,
+      "within30": 0.1673913043478261,
+      "within30_of_alarmed": 0.5347222222222222,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.3130434782608696,
+      "se_pw": 0.362941943900848,
+      "comp": 1.0,
+      "rate_median": 0.2686692476328187,
+      "alarmed": 0.3130434782608696,
+      "tta_median": 29.0,
+      "tta_q75": 41.25,
+      "within10": 0.04565217391304348,
+      "within30": 0.1673913043478261,
+      "within30_of_alarmed": 0.5347222222222222,
+      "n_seizures": 460,
+      "n_patients": 79
+     }
+    }
+   },
+   "nominal_v2_minus": {
+    "B0": {
+     "0.29": {
+      "diff": {
+       "se_pooled": 0.07608695652173916,
+       "se_pw": 0.07834168615658765,
+       "comp": -0.20253164556962033,
+       "tta_paired_median": -2.0,
+       "within30": 0.07391304347826087,
+       "within30_of_alarmed": 0.1547619047619047,
+       "n_coalarmed": 88
+      },
+      "ci": {
+       "se_pooled": [
+        -0.011297340441353871,
+        0.16050130527002768
+       ],
+       "se_pw": [
+        -0.015577565384393123,
+        0.16590572446820348
+       ],
+       "comp": [
+        -0.32911392405063294,
+        -0.06329113924050633
+       ],
+       "tta_paired_median": [
+        -6.0,
+        0.0
+       ],
+       "within30": [
+        0.010377517522846236,
+        0.14172515626162657
+       ],
+       "within30_of_alarmed": [
+        0.031240354938271608,
+        0.25217694022118176
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": 0.002173913043478304,
+       "se_pw": 0.02359871446072581,
+       "comp": -0.012658227848101222,
+       "tta_paired_median": 0.0,
+       "within30": -0.013043478260869573,
+       "within30_of_alarmed": -0.04291365669074643,
+       "n_coalarmed": 124
+      },
+      "ci": {
+       "se_pooled": [
+        -0.06512041957076808,
+        0.06513948572826045
+       ],
+       "se_pw": [
+        -0.05597069120944077,
+        0.10318885354996504
+       ],
+       "comp": [
+        -0.139240506329114,
+        0.12658227848101267
+       ],
+       "tta_paired_median": [
+        -2.0,
+        1.0
+       ],
+       "within30": [
+        -0.08239773002957124,
+        0.049825569216390815
+       ],
+       "within30_of_alarmed": [
+        -0.19903528211622346,
+        0.05397290614417366
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": -0.036956521739130443,
+       "se_pw": -0.025236901977630344,
+       "comp": 0.06329113924050633,
+       "tta_paired_median": 0.0,
+       "within30": -0.052173913043478265,
+       "within30_of_alarmed": -0.08105376633876826,
+       "n_coalarmed": 144
+      },
+      "ci": {
+       "se_pooled": [
+        -0.09441387695382936,
+        0.01951846139014748
+       ],
+       "se_pw": [
+        -0.11308208664021159,
+        0.057222870321755985
+       ],
+       "comp": [
+        -0.07594936708860767,
+        0.21518987341772144
+       ],
+       "tta_paired_median": [
+        0.0,
+        2.0
+       ],
+       "within30": [
+        -0.11487094108496985,
+        -0.0017348754448400948
+       ],
+       "within30_of_alarmed": [
+        -0.2367161716171617,
+        -0.0058040654997178025
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": -0.09130434782608693,
+       "se_pw": -0.09605229662864145,
+       "comp": 0.1518987341772151,
+       "tta_paired_median": 0.0,
+       "within30": -0.09782608695652173,
+       "within30_of_alarmed": -0.07772232304900184,
+       "n_coalarmed": 181
+      },
+      "ci": {
+       "se_pooled": [
+        -0.16985438732610383,
+        -0.02173641756492802
+       ],
+       "se_pw": [
+        -0.17902853041348382,
+        -0.017132760678797234
+       ],
+       "comp": [
+        0.025316455696202445,
+        0.2911392405063291
+       ],
+       "tta_paired_median": [
+        0.0,
+        5.0
+       ],
+       "within30": [
+        -0.16666666666666666,
+        -0.03516712917822949
+       ],
+       "within30_of_alarmed": [
+        -0.17412262320756794,
+        -0.014609855394225693
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": -0.17173913043478262,
+       "se_pw": -0.045014751279368714,
+       "comp": 0.189873417721519,
+       "tta_paired_median": 0.0,
+       "within30": -0.12826086956521743,
+       "within30_of_alarmed": 0.01564741641337386,
+       "n_coalarmed": 246
+      },
+      "ci": {
+       "se_pooled": [
+        -0.3084146892262794,
+        -0.030767918088737207
+       ],
+       "se_pw": [
+        -0.09576713848305748,
+        -0.003957047748968427
+       ],
+       "comp": [
+        0.05063291139240511,
+        0.3291139240506329
+       ],
+       "tta_paired_median": [
+        0.0,
+        2.0
+       ],
+       "within30": [
+        -0.24709302325581398,
+        -0.006594541869441184
+       ],
+       "within30_of_alarmed": [
+        -0.028780338161926083,
+        0.06875071626415032
+       ]
+      }
+     }
+    },
+    "B2": {
+     "0.29": {
+      "diff": {
+       "se_pooled": -0.09130434782608693,
+       "se_pw": -0.17347684279191122,
+       "comp": 0.430379746835443,
+       "tta_paired_median": 2.0,
+       "within30": -0.09347826086956523,
+       "within30_of_alarmed": -0.11923076923076925,
+       "n_coalarmed": 140
+      },
+      "ci": {
+       "se_pooled": [
+        -0.16015970904490828,
+        -0.0543196852390648
+       ],
+       "se_pw": [
+        -0.254786394557823,
+        -0.10604396825396821
+       ],
+       "comp": [
+        0.31645569620253167,
+        0.5443037974683544
+       ],
+       "tta_paired_median": [
+        1.0,
+        5.5
+       ],
+       "within30": [
+        -0.1583584543086647,
+        -0.053224948524365136
+       ],
+       "within30_of_alarmed": [
+        -0.2301135442988279,
+        -0.04395067910869804
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": -0.06304347826086953,
+       "se_pw": -0.11955642530985,
+       "comp": 0.3417721518987342,
+       "tta_paired_median": 0.0,
+       "within30": -0.07391304347826089,
+       "within30_of_alarmed": -0.10349780938016229,
+       "n_coalarmed": 153
+      },
+      "ci": {
+       "se_pooled": [
+        -0.11467769784172659,
+        -0.033332012678288434
+       ],
+       "se_pw": [
+        -0.18908388227513206,
+        -0.06239403085177742
+       ],
+       "comp": [
+        0.24050632911392406,
+        0.45569620253164556
+       ],
+       "tta_paired_median": [
+        0.0,
+        3.5
+       ],
+       "within30": [
+        -0.13057151534463188,
+        -0.03917365283969765
+       ],
+       "within30_of_alarmed": [
+        -0.2086772480627872,
+        -0.04548559243569981
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": -0.08260869565217394,
+       "se_pw": -0.15307161153803323,
+       "comp": 0.3924050632911393,
+       "tta_paired_median": 2.0,
+       "within30": -0.1043478260869565,
+       "within30_of_alarmed": -0.13438782902680513,
+       "n_coalarmed": 164
+      },
+      "ci": {
+       "se_pooled": [
+        -0.13529534326492343,
+        -0.05061073192445473
+       ],
+       "se_pw": [
+        -0.23091220238095245,
+        -0.09005009663242614
+       ],
+       "comp": [
+        0.2784810126582279,
+        0.5063291139240507
+       ],
+       "tta_paired_median": [
+        1.0,
+        5.0
+       ],
+       "within30": [
+        -0.17788365220875485,
+        -0.06398153011204485
+       ],
+       "within30_of_alarmed": [
+        -0.2730430567812983,
+        -0.07120481500397238
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": -0.10217391304347828,
+       "se_pw": -0.14505275501266146,
+       "comp": 0.4683544303797468,
+       "tta_paired_median": 4.0,
+       "within30": -0.12826086956521737,
+       "within30_of_alarmed": -0.12160781701088164,
+       "n_coalarmed": 190
+      },
+      "ci": {
+       "se_pooled": [
+        -0.15738737107014164,
+        -0.06542056074766356
+       ],
+       "se_pw": [
+        -0.21038588465269648,
+        -0.08350885156219333
+       ],
+       "comp": [
+        0.35443037974683544,
+        0.5822784810126582
+       ],
+       "tta_paired_median": [
+        2.0,
+        7.0
+       ],
+       "within30": [
+        -0.18863031266457317,
+        -0.08565901424536741
+       ],
+       "within30_of_alarmed": [
+        -0.2147251672346333,
+        -0.05722574984728912
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": -0.09130434782608698,
+       "se_pw": -0.07575425886485021,
+       "comp": 0.4810126582278481,
+       "tta_paired_median": 2.0,
+       "within30": -0.10434782608695647,
+       "within30_of_alarmed": -0.04758904109589035,
+       "n_coalarmed": 250
+      },
+      "ci": {
+       "se_pooled": [
+        -0.1372231119553641,
+        -0.046287537537537574
+       ],
+       "se_pw": [
+        -0.12393684461900903,
+        -0.03634470483916897
+       ],
+       "comp": [
+        0.3670886075949367,
+        0.5949367088607594
+       ],
+       "tta_paired_median": [
+        1.0,
+        3.0
+       ],
+       "within30": [
+        -0.1318687906817403,
+        -0.07201899226911447
+       ],
+       "within30_of_alarmed": [
+        -0.09395093096967383,
+        0.01781722018760133
+       ]
+      }
+     }
+    },
+    "B3": {
+     "0.29": {
+      "diff": {
+       "se_pooled": -0.008695652173913049,
+       "se_pw": -0.0007240704500978135,
+       "comp": 0.08860759493670878,
+       "tta_paired_median": 0.0,
+       "within30": -0.013043478260869573,
+       "within30_of_alarmed": -0.027579365079365092,
+       "n_coalarmed": 136
+      },
+      "ci": {
+       "se_pooled": [
+        -0.02564102564102566,
+        0.010167157275021028
+       ],
+       "se_pw": [
+        -0.04146396396396393,
+        0.04098287430287433
+       ],
+       "comp": [
+        0.012658227848101333,
+        0.16455696202531644
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.025577087022099806,
+        -0.0028483992467043156
+       ],
+       "within30_of_alarmed": [
+        -0.08334373959373963,
+        0.0069815370509292984
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": 0.019565217391304346,
+       "se_pw": 0.05319634703196341,
+       "comp": 0.03797468354430389,
+       "tta_paired_median": 0.0,
+       "within30": 0.006521739130434773,
+       "within30_of_alarmed": -0.011846405228758128,
+       "n_coalarmed": 142
+      },
+      "ci": {
+       "se_pooled": [
+        0.0,
+        0.04961222204348308
+       ],
+       "se_pw": [
+        0.013887061403508722,
+        0.10255208333333336
+       ],
+       "comp": [
+        -0.03797468354430378,
+        0.11392405063291144
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.0067575210957564035,
+        0.022846286247739066
+       ],
+       "within30_of_alarmed": [
+        -0.09925654129772518,
+        0.04095131974275568
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": 0.04347826086956519,
+       "se_pw": 0.07681343770384869,
+       "comp": 0.0,
+       "tta_paired_median": 0.0,
+       "within30": 0.028260869565217395,
+       "within30_of_alarmed": 0.014058265582655882,
+       "n_coalarmed": 143
+      },
+      "ci": {
+       "se_pooled": [
+        0.018031607500884537,
+        0.08635188642097738
+       ],
+       "se_pw": [
+        0.033688961620600824,
+        0.13150713130571864
+       ],
+       "comp": [
+        -0.03797468354430378,
+        0.03797468354430378
+       ],
+       "tta_paired_median": [
+        -1.0,
+        0.0
+       ],
+       "within30": [
+        0.006334986597796939,
+        0.05747283892300423
+       ],
+       "within30_of_alarmed": [
+        -0.09013788033329277,
+        0.08643109102543586
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.09999999999999998,
+       "se_pw": 0.16687214611872148,
+       "comp": -0.10126582278481011,
+       "tta_paired_median": -2.0,
+       "within30": 0.09782608695652176,
+       "within30_of_alarmed": 0.10738304093567252,
+       "n_coalarmed": 143
+      },
+      "ci": {
+       "se_pooled": [
+        0.05272056891341482,
+        0.18202668691459753
+       ],
+       "se_pw": [
+        0.09822823129251707,
+        0.2456559976743578
+       ],
+       "comp": [
+        -0.16455696202531644,
+        -0.03797468354430378
+       ],
+       "tta_paired_median": [
+        -4.0,
+        -1.0
+       ],
+       "within30": [
+        0.05679208504892867,
+        0.15277893133997786
+       ],
+       "within30_of_alarmed": [
+        0.012242168302775238,
+        0.17038131876050064
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.2304347826086956,
+       "se_pw": 0.3451369863013699,
+       "comp": -0.16455696202531644,
+       "tta_paired_median": -12.0,
+       "within30": 0.27391304347826084,
+       "within30_of_alarmed": 0.27727777777777785,
+       "n_coalarmed": 144
+      },
+      "ci": {
+       "se_pooled": [
+        0.15974923693817702,
+        0.3483750091841983
+       ],
+       "se_pw": [
+        0.2585428231292517,
+        0.4398372007406759
+       ],
+       "comp": [
+        -0.25316455696202533,
+        -0.08860759493670889
+       ],
+       "tta_paired_median": [
+        -16.0,
+        -8.0
+       ],
+       "within30": [
+        0.1918796249843221,
+        0.37840167753960846
+       ],
+       "within30_of_alarmed": [
+        0.14511373430235316,
+        0.35770029623077665
+       ]
+      }
+     }
+    }
+   },
+   "matched": {
+    "0.29": {
+     "v2_pooled_rate": 0.8487879469666463,
+     "B0": {
+      "level": 0.7982071835053249,
+      "pooled_rate": 0.8487879469666463,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.30869565217391304,
+       "se_pw": 0.36799007207293205,
+       "comp": 0.5063291139240507,
+       "rate_median": 0.2809947996448538,
+       "alarmed": 0.30869565217391304,
+       "tta_median": 30.0,
+       "tta_q75": 44.5,
+       "within10": 0.03695652173913044,
+       "within30": 0.16304347826086957,
+       "within30_of_alarmed": 0.528169014084507,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": -0.004347826086956497,
+        "se_pw": -0.005772198622181868,
+        "comp": 0.08860759493670878,
+        "tta_paired_median": 0.0,
+        "within30": -0.008695652173913049,
+        "within30_of_alarmed": -0.021026156941649887,
+        "n_coalarmed": 112
+       },
+       "ci": {
+        "se_pooled": [
+         -0.08048949864498646,
+         0.05667045454545456
+        ],
+        "se_pw": [
+         -0.10055178218287981,
+         0.09170927741651419
+        ],
+        "comp": [
+         -0.03797468354430389,
+         0.22784810126582272
+        ],
+        "tta_paired_median": [
+         -1.0,
+         1.5
+        ],
+        "within30": [
+         -0.0838001839064506,
+         0.05494642857142856
+        ],
+        "within30_of_alarmed": [
+         -0.19668455947867708,
+         0.08461782086183892
+        ]
+       }
+      }
+     },
+     "B2": {
+      "level": 0,
+      "pooled_rate": 1.535363086290778,
+      "matched": false,
+      "metrics": {
+       "se_pooled": 0.3282608695652174,
+       "se_pw": 0.3898695368558382,
+       "comp": 0.4430379746835443,
+       "rate_median": 0.5969076865681953,
+       "alarmed": 0.3282608695652174,
+       "tta_median": 28.0,
+       "tta_q75": 40.5,
+       "within10": 0.05434782608695652,
+       "within30": 0.18043478260869567,
+       "within30_of_alarmed": 0.5496688741721855,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": -0.023913043478260843,
+        "se_pw": -0.02765166340508801,
+        "comp": 0.15189873417721517,
+        "tta_paired_median": 0.0,
+        "within30": -0.026086956521739146,
+        "within30_of_alarmed": -0.042526017029328345,
+        "n_coalarmed": 140
+       },
+       "ci": {
+        "se_pooled": [
+         -0.04464341102445942,
+         -0.008927909071640525
+        ],
+        "se_pw": [
+         -0.058263996138996105,
+         -0.005351246367091338
+        ],
+        "comp": [
+         0.07594936708860761,
+         0.240506329113924
+        ],
+        "tta_paired_median": [
+         0.0,
+         0.0
+        ],
+        "within30": [
+         -0.045239756205022776,
+         -0.00982621202133398
+        ],
+        "within30_of_alarmed": [
+         -0.08737720132441354,
+         0.0024294152072134156
+        ]
+       }
+      }
+     }
+    },
+    "1.0": {
+     "v2_pooled_rate": 1.1883031257533048,
+     "B0": {
+      "level": 1.085616868663038,
+      "pooled_rate": 1.1883031257533048,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.3391304347826087,
+       "se_pw": 0.40322450797893494,
+       "comp": 0.6455696202531646,
+       "rate_median": 0.5259105282539953,
+       "alarmed": 0.3391304347826087,
+       "tta_median": 28.0,
+       "tta_q75": 40.25,
+       "within10": 0.04782608695652174,
+       "within30": 0.2,
+       "within30_of_alarmed": 0.5897435897435898,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": -0.006521739130434745,
+        "se_pw": 0.012913782953876463,
+        "comp": 0.05063291139240511,
+        "tta_paired_median": 0.0,
+        "within30": -0.026086956521739146,
+        "within30_of_alarmed": -0.06686777275012568,
+        "n_coalarmed": 126
+       },
+       "ci": {
+        "se_pooled": [
+         -0.07181742158368061,
+         0.056892643284858824
+        ],
+        "se_pw": [
+         -0.0682290742466261,
+         0.09511086654644745
+        ],
+        "comp": [
+         -0.08860759493670889,
+         0.17721518987341778
+        ],
+        "tta_paired_median": [
+         -1.0,
+         1.0
+        ],
+        "within30": [
+         -0.09009299247701309,
+         0.030393496842377406
+        ],
+        "within30_of_alarmed": [
+         -0.1961605530013244,
+         0.008717174300649978
+        ]
+       }
+      }
+     },
+     "B2": {
+      "level": 0,
+      "pooled_rate": 1.535363086290778,
+      "matched": false,
+      "metrics": {
+       "se_pooled": 0.3282608695652174,
+       "se_pw": 0.3898695368558382,
+       "comp": 0.620253164556962,
+       "rate_median": 0.5969076865681953,
+       "alarmed": 0.3282608695652174,
+       "tta_median": 28.0,
+       "tta_q75": 40.5,
+       "within10": 0.05434782608695652,
+       "within30": 0.18043478260869567,
+       "within30_of_alarmed": 0.5496688741721855,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": 0.004347826086956552,
+        "se_pw": 0.02626875407697321,
+        "comp": 0.07594936708860767,
+        "tta_paired_median": 0.0,
+        "within30": -0.0065217391304348005,
+        "within30_of_alarmed": -0.02679305717872138,
+        "n_coalarmed": 146
+       },
+       "ci": {
+        "se_pooled": [
+         -0.015270111567821463,
+         0.029168019480519478
+        ],
+        "se_pw": [
+         -0.004083718820861671,
+         0.06557077625570773
+        ],
+        "comp": [
+         0.012658227848101222,
+         0.15189873417721522
+        ],
+        "tta_paired_median": [
+         0.0,
+         0.0
+        ],
+        "within30": [
+         -0.023121758770821923,
+         0.010364043609671835
+        ],
+        "within30_of_alarmed": [
+         -0.08418718319652,
+         0.019326429216961663
+        ]
+       }
+      }
+     }
+    },
+    "2.0": {
+     "v2_pooled_rate": 1.6485348125529975,
+     "B0": {
+      "level": 1.5223191854125824,
+      "pooled_rate": 1.6485348125529975,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.3652173913043478,
+       "se_pw": 0.4441703657741078,
+       "comp": 0.7848101265822784,
+       "rate_median": 0.8235277297227743,
+       "alarmed": 0.3652173913043478,
+       "tta_median": 27.0,
+       "tta_q75": 40.0,
+       "within10": 0.06739130434782609,
+       "within30": 0.22391304347826088,
+       "within30_of_alarmed": 0.6130952380952381,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": -0.008695652173913049,
+        "se_pw": -0.004414984169411107,
+        "comp": -0.025316455696202445,
+        "tta_paired_median": 0.0,
+        "within30": -0.028260869565217395,
+        "within30_of_alarmed": -0.06431475029036005,
+        "n_coalarmed": 137
+       },
+       "ci": {
+        "se_pooled": [
+         -0.07035507936156551,
+         0.055335968379446654
+        ],
+        "se_pw": [
+         -0.08953266432349503,
+         0.07928679617520222
+        ],
+        "comp": [
+         -0.16455696202531644,
+         0.10158227848101102
+        ],
+        "tta_paired_median": [
+         -1.0,
+         1.0
+        ],
+        "within30": [
+         -0.09188034188034186,
+         0.027708182657056615
+        ],
+        "within30_of_alarmed": [
+         -0.21526567398119117,
+         0.012836858560542817
+        ]
+       }
+      }
+     },
+     "B2": {
+      "level": 0,
+      "pooled_rate": 1.535363086290778,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.3282608695652174,
+       "se_pw": 0.3898695368558382,
+       "comp": 0.759493670886076,
+       "rate_median": 0.5969076865681953,
+       "alarmed": 0.3282608695652174,
+       "tta_median": 28.0,
+       "tta_q75": 40.5,
+       "within10": 0.05434782608695652,
+       "within30": 0.18043478260869567,
+       "within30_of_alarmed": 0.5496688741721855,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": 0.028260869565217395,
+        "se_pw": 0.04988584474885849,
+        "comp": 0.0,
+        "tta_paired_median": 0.0,
+        "within30": 0.015217391304347822,
+        "within30_of_alarmed": -0.00088838636730737,
+        "n_coalarmed": 150
+       },
+       "ci": {
+        "se_pooled": [
+         0.00843403366827614,
+         0.06276975568549287
+        ],
+        "se_pw": [
+         0.017552521929824552,
+         0.09211426940639271
+        ],
+        "comp": [
+         -0.03797468354430378,
+         0.03797468354430378
+        ],
+        "tta_paired_median": [
+         0.0,
+         0.0
+        ],
+        "within30": [
+         -0.0019935657779559363,
+         0.0408725565843621
+        ],
+        "within30_of_alarmed": [
+         -0.07634713046309617,
+         0.05985991379310329
+        ]
+       }
+      }
+     }
+    },
+    "6.0": {
+     "v2_pooled_rate": 3.353655488237105,
+     "B0": {
+      "level": 3.316253420948838,
+      "pooled_rate": 3.3498830973616975,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.4369565217391304,
+       "se_pw": 0.5429668432692154,
+       "comp": 0.8734177215189873,
+       "rate_median": 1.908935245705448,
+       "alarmed": 0.4369565217391304,
+       "tta_median": 22.0,
+       "tta_q75": 39.0,
+       "within10": 0.12173913043478261,
+       "within30": 0.2847826086956522,
+       "within30_of_alarmed": 0.6517412935323383,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": -0.023913043478260843,
+        "se_pw": -0.013152753249645932,
+        "comp": -0.025316455696202556,
+        "tta_paired_median": 0.0,
+        "within30": -0.019565217391304346,
+        "within30_of_alarmed": -0.009636030374443605,
+        "n_coalarmed": 170
+       },
+       "ci": {
+        "se_pooled": [
+         -0.08129450427388149,
+         0.04304933536614415
+        ],
+        "se_pw": [
+         -0.08378485569242018,
+         0.05696579717754122
+        ],
+        "comp": [
+         -0.1392405063291139,
+         0.08860759493670878
+        ],
+        "tta_paired_median": [
+         -1.0,
+         1.0
+        ],
+        "within30": [
+         -0.08125287073490815,
+         0.04082001475288908
+        ],
+        "within30_of_alarmed": [
+         -0.12838656507211352,
+         0.06027107687363778
+        ]
+       }
+      }
+     },
+     "B2": {
+      "level": 1,
+      "pooled_rate": 3.202759853220812,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.39565217391304347,
+       "se_pw": 0.5356947162426614,
+       "comp": 0.8354430379746836,
+       "rate_median": 1.6095629899868042,
+       "alarmed": 0.39565217391304347,
+       "tta_median": 24.0,
+       "tta_q75": 37.75,
+       "within10": 0.07391304347826087,
+       "within30": 0.24782608695652175,
+       "within30_of_alarmed": 0.6263736263736264,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": 0.017391304347826098,
+        "se_pw": -0.005880626223091934,
+        "comp": 0.012658227848101222,
+        "tta_paired_median": 0.0,
+        "within30": 0.017391304347826098,
+        "within30_of_alarmed": 0.015731636784268366,
+        "n_coalarmed": 176
+       },
+       "ci": {
+        "se_pooled": [
+         -0.010417756276150646,
+         0.0498109078547602
+        ],
+        "se_pw": [
+         -0.04542212773998493,
+         0.027396866166557846
+        ],
+        "comp": [
+         -0.03797468354430378,
+         0.07594936708860756
+        ],
+        "tta_paired_median": [
+         -1.0,
+         0.0
+        ],
+        "within30": [
+         -0.0201729106628242,
+         0.04782761788120024
+        ],
+        "within30_of_alarmed": [
+         -0.08548259504736878,
+         0.0653027285516142
+        ]
+       }
+      }
+     }
+    },
+    "24.0": {
+     "v2_pooled_rate": 16.29672858175961,
+     "B0": {
+      "level": 16.190119265236003,
+      "pooled_rate": 16.2929561908842,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.6565217391304348,
+       "se_pw": 0.7280941458856595,
+       "comp": 0.8481012658227848,
+       "rate_median": 12.349662058685398,
+       "alarmed": 0.6565217391304348,
+       "tta_median": 13.0,
+       "tta_q75": 28.0,
+       "within10": 0.29347826086956524,
+       "within30": 0.5065217391304347,
+       "within30_of_alarmed": 0.7715231788079471,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": -0.11304347826086958,
+        "se_pw": -0.020015215683441556,
+        "comp": -0.012658227848101222,
+        "tta_paired_median": 0.0,
+        "within30": -0.06521739130434778,
+        "within30_of_alarmed": 0.04047682119205298,
+        "n_coalarmed": 241
+       },
+       "ci": {
+        "se_pooled": [
+         -0.23372725729322882,
+         0.008333768267223457
+        ],
+        "se_pw": [
+         -0.06351830344910549,
+         0.021380662805662903
+        ],
+        "comp": [
+         -0.12658227848101267,
+         0.10126582278481011
+        ],
+        "tta_paired_median": [
+         0.0,
+         0.0
+        ],
+        "within30": [
+         -0.17223186366479049,
+         0.04762260127931773
+        ],
+        "within30_of_alarmed": [
+         -0.00012156744125351675,
+         0.08416343453843443
+        ]
+       }
+      }
+     },
+     "B2": {
+      "level": 9,
+      "pooled_rate": 16.28163901825798,
+      "matched": true,
+      "metrics": {
+       "se_pooled": 0.5521739130434783,
+       "se_pw": 0.7109171614935063,
+       "comp": 0.7974683544303798,
+       "rate_median": 11.513347843468217,
+       "alarmed": 0.5521739130434783,
+       "tta_median": 15.0,
+       "tta_q75": 28.75,
+       "within10": 0.22608695652173913,
+       "within30": 0.4282608695652174,
+       "within30_of_alarmed": 0.7755905511811023,
+       "n_seizures": 460,
+       "n_patients": 79
+      },
+      "v2_minus": {
+       "diff": {
+        "se_pooled": -0.008695652173913104,
+        "se_pw": -0.002838231291288351,
+        "comp": 0.03797468354430378,
+        "tta_paired_median": 0.0,
+        "within30": 0.013043478260869545,
+        "within30_of_alarmed": 0.03640944881889774,
+        "n_coalarmed": 240
+       },
+       "ci": {
+        "se_pooled": [
+         -0.05484208748522212,
+         0.02898726181703338
+        ],
+        "se_pw": [
+         -0.022651149780940644,
+         0.01616717266615339
+        ],
+        "comp": [
+         -0.03797468354430389,
+         0.11392405063291144
+        ],
+        "tta_paired_median": [
+         0.0,
+         0.0
+        ],
+        "within30": [
+         -0.04274425287356318,
+         0.05936319881525359
+        ],
+        "within30_of_alarmed": [
+         -0.02541617804944003,
+         0.07839903974552839
+        ]
+       }
+      }
+     }
+    }
+   },
+   "decision": {
+    "M": "FAIL",
+    "M-B2": "FAIL (B2 does as well)",
+    "criteria": {
+     "compliance_gain": false,
+     "sensitivity_noninferior": false,
+     "beats_b2": false,
+     "matched_k_b0": [
+      1.0,
+      2.0,
+      6.0
+     ],
+     "matched_k_b2": [
+      2.0
+     ]
+    },
+    "decision": "M: FAIL; M-B2: FAIL (B2 does as well)"
+   }
+  },
+  "SENS": {
+   "rules": [
+    "Descriptive only. Never used to choose a setting for any other part or for a confirmatory run."
+   ],
+   "variants": {
+    "T_c 12 h": {
+     "T_c": 12.0
+    },
+    "T_c 48 h": {
+     "T_c": 48.0
+    },
+    "delta 0.2": {
+     "delta": 0.2
+    },
+    "base level 150": {
+     "rate": 150.0
+    },
+    "base level 300": {
+     "rate": 300.0
+    },
+    "detector eeg": {
+     "key": "eeg"
+    },
+    "detector ecg": {
+     "key": "ecg"
+    }
+   },
+   "by_variant": {
+    "v2 (primary)": {
+     "0.29": {
+      "se_pooled": 0.30434782608695654,
+      "se_pw": 0.3622178734507502,
+      "comp": 0.5949367088607594,
+      "rate_median": 0.0,
+      "alarmed": 0.30434782608695654,
+      "tta_median": 30.0,
+      "tta_q75": 44.0,
+      "within10": 0.034782608695652174,
+      "within30": 0.15434782608695652,
+      "within30_of_alarmed": 0.5071428571428571,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.33260869565217394,
+      "se_pw": 0.4161382909328114,
+      "comp": 0.6962025316455697,
+      "rate_median": 0.36067777364965,
+      "alarmed": 0.33260869565217394,
+      "tta_median": 29.0,
+      "tta_q75": 42.0,
+      "within10": 0.04782608695652174,
+      "within30": 0.17391304347826086,
+      "within30_of_alarmed": 0.5228758169934641,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.3565217391304348,
+      "se_pw": 0.4397553816046967,
+      "comp": 0.759493670886076,
+      "rate_median": 0.5397773418464884,
+      "alarmed": 0.3565217391304348,
+      "tta_median": 27.5,
+      "tta_q75": 41.0,
+      "within10": 0.06304347826086956,
+      "within30": 0.1956521739130435,
+      "within30_of_alarmed": 0.5487804878048781,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.41304347826086957,
+      "se_pw": 0.5298140900195695,
+      "comp": 0.8481012658227848,
+      "rate_median": 1.8489588906246657,
+      "alarmed": 0.41304347826086957,
+      "tta_median": 23.0,
+      "tta_q75": 36.75,
+      "within10": 0.08260869565217391,
+      "within30": 0.26521739130434785,
+      "within30_of_alarmed": 0.6421052631578947,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.5434782608695652,
+      "se_pw": 0.7080789302022179,
+      "comp": 0.8354430379746836,
+      "rate_median": 12.249086958531738,
+      "alarmed": 0.5434782608695652,
+      "tta_median": 14.0,
+      "tta_q75": 26.0,
+      "within10": 0.23695652173913043,
+      "within30": 0.44130434782608696,
+      "within30_of_alarmed": 0.812,
+      "n_seizures": 460,
+      "n_patients": 79
+     }
+    },
+    "T_c 12 h": {
+     "0.29": {
+      "se_pooled": 0.294010889292196,
+      "se_pw": 0.38522252138105795,
+      "comp": 0.39285714285714285,
+      "rate_median": 0.6258681710273659,
+      "alarmed": 0.294010889292196,
+      "tta_median": 28.0,
+      "tta_q75": 43.5,
+      "within10": 0.039927404718693285,
+      "within30": 0.16152450090744103,
+      "within30_of_alarmed": 0.5493827160493827,
+      "n_seizures": 551,
+      "n_patients": 84
+     },
+     "1.0": {
+      "se_pooled": 0.3103448275862069,
+      "se_pw": 0.42833227747861896,
+      "comp": 0.5119047619047619,
+      "rate_median": 0.8916948516380074,
+      "alarmed": 0.3103448275862069,
+      "tta_median": 27.0,
+      "tta_q75": 40.5,
+      "within10": 0.04900181488203267,
+      "within30": 0.17785843920145192,
+      "within30_of_alarmed": 0.5730994152046783,
+      "n_seizures": 551,
+      "n_patients": 84
+     },
+     "2.0": {
+      "se_pooled": 0.3248638838475499,
+      "se_pw": 0.43909539647344525,
+      "comp": 0.6309523809523809,
+      "rate_median": 1.3863613226732379,
+      "alarmed": 0.3248638838475499,
+      "tta_median": 26.0,
+      "tta_q75": 40.0,
+      "within10": 0.06170598911070781,
+      "within30": 0.19419237749546278,
+      "within30_of_alarmed": 0.5977653631284916,
+      "n_seizures": 551,
+      "n_patients": 84
+     },
+     "6.0": {
+      "se_pooled": 0.39201451905626133,
+      "se_pw": 0.5732831802343997,
+      "comp": 0.7142857142857143,
+      "rate_median": 3.417316770073903,
+      "alarmed": 0.39201451905626133,
+      "tta_median": 23.0,
+      "tta_q75": 38.0,
+      "within10": 0.0925589836660617,
+      "within30": 0.24863883847549909,
+      "within30_of_alarmed": 0.6342592592592593,
+      "n_seizures": 551,
+      "n_patients": 84
+     },
+     "24.0": {
+      "se_pooled": 0.5136116152450091,
+      "se_pw": 0.7321718931475029,
+      "comp": 0.6547619047619048,
+      "rate_median": 17.980782026433197,
+      "alarmed": 0.5136116152450091,
+      "tta_median": 15.0,
+      "tta_q75": 30.0,
+      "within10": 0.21234119782214156,
+      "within30": 0.3956442831215971,
+      "within30_of_alarmed": 0.7703180212014135,
+      "n_seizures": 551,
+      "n_patients": 84
+     },
+     "xi": {
+      "0": -0.54,
+      "1": -0.54,
+      "2": -0.56,
+      "3": -0.56,
+      "4": -0.56
+     }
+    },
+    "T_c 48 h": {
+     "0.29": {
+      "se_pooled": 0.3764705882352941,
+      "se_pw": 0.3873863636363637,
+      "comp": 0.6349206349206349,
+      "rate_median": 0.0,
+      "alarmed": 0.3764705882352941,
+      "tta_median": 31.0,
+      "tta_q75": 47.0,
+      "within10": 0.043137254901960784,
+      "within30": 0.1843137254901961,
+      "within30_of_alarmed": 0.4895833333333333,
+      "n_seizures": 255,
+      "n_patients": 63
+     },
+     "1.0": {
+      "se_pooled": 0.40784313725490196,
+      "se_pw": 0.4058333333333334,
+      "comp": 0.746031746031746,
+      "rate_median": 0.0,
+      "alarmed": 0.40784313725490196,
+      "tta_median": 30.5,
+      "tta_q75": 43.25,
+      "within10": 0.058823529411764705,
+      "within30": 0.20392156862745098,
+      "within30_of_alarmed": 0.5,
+      "n_seizures": 255,
+      "n_patients": 63
+     },
+     "2.0": {
+      "se_pooled": 0.4470588235294118,
+      "se_pw": 0.4709090909090909,
+      "comp": 0.7936507936507936,
+      "rate_median": 0.4436684810516586,
+      "alarmed": 0.4470588235294118,
+      "tta_median": 30.0,
+      "tta_q75": 41.0,
+      "within10": 0.07058823529411765,
+      "within30": 0.23137254901960785,
+      "within30_of_alarmed": 0.5175438596491229,
+      "n_seizures": 255,
+      "n_patients": 63
+     },
+     "6.0": {
+      "se_pooled": 0.5254901960784314,
+      "se_pw": 0.5764393939393939,
+      "comp": 0.8888888888888888,
+      "rate_median": 1.6971570001178582,
+      "alarmed": 0.5254901960784314,
+      "tta_median": 26.5,
+      "tta_q75": 40.0,
+      "within10": 0.10196078431372549,
+      "within30": 0.29411764705882354,
+      "within30_of_alarmed": 0.5597014925373134,
+      "n_seizures": 255,
+      "n_patients": 63
+     },
+     "24.0": {
+      "se_pooled": 0.6470588235294118,
+      "se_pw": 0.7195454545454546,
+      "comp": 0.8888888888888888,
+      "rate_median": 10.887782748409048,
+      "alarmed": 0.6470588235294118,
+      "tta_median": 16.0,
+      "tta_q75": 28.0,
+      "within10": 0.2549019607843137,
+      "within30": 0.5176470588235295,
+      "within30_of_alarmed": 0.8,
+      "n_seizures": 255,
+      "n_patients": 63
+     },
+     "xi": {
+      "0": -0.54,
+      "1": -0.54,
+      "2": -0.56,
+      "3": -0.56,
+      "4": -0.56
+     }
+    },
+    "delta 0.2": {
+     "0.29": {
+      "se_pooled": 0.31521739130434784,
+      "se_pw": 0.3815786040443575,
+      "comp": 0.5569620253164557,
+      "rate_median": 0.2569501445344563,
+      "alarmed": 0.31521739130434784,
+      "tta_median": 30.0,
+      "tta_q75": 46.0,
+      "within10": 0.0391304347826087,
+      "within30": 0.15869565217391304,
+      "within30_of_alarmed": 0.503448275862069,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.34130434782608693,
+      "se_pw": 0.4219471624266145,
+      "comp": 0.6582278481012658,
+      "rate_median": 0.369507110018176,
+      "alarmed": 0.34130434782608693,
+      "tta_median": 28.0,
+      "tta_q75": 41.0,
+      "within10": 0.05434782608695652,
+      "within30": 0.18478260869565216,
+      "within30_of_alarmed": 0.5414012738853503,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.3652173913043478,
+      "se_pw": 0.4563763861709067,
+      "comp": 0.7468354430379747,
+      "rate_median": 0.5397773418464884,
+      "alarmed": 0.3652173913043478,
+      "tta_median": 28.0,
+      "tta_q75": 41.0,
+      "within10": 0.06304347826086956,
+      "within30": 0.2,
+      "within30_of_alarmed": 0.5476190476190477,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.4152173913043478,
+      "se_pw": 0.5435127201565558,
+      "comp": 0.8481012658227848,
+      "rate_median": 1.8687488219899333,
+      "alarmed": 0.4152173913043478,
+      "tta_median": 23.0,
+      "tta_q75": 35.0,
+      "within10": 0.08478260869565217,
+      "within30": 0.2717391304347826,
+      "within30_of_alarmed": 0.6544502617801047,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.5456521739130434,
+      "se_pw": 0.7217775603392043,
+      "comp": 0.810126582278481,
+      "rate_median": 13.537805040672088,
+      "alarmed": 0.5456521739130434,
+      "tta_median": 14.0,
+      "tta_q75": 26.0,
+      "within10": 0.24347826086956523,
+      "within30": 0.4434782608695652,
+      "within30_of_alarmed": 0.8127490039840638,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "xi": {
+      "0": -0.54,
+      "1": -0.54,
+      "2": -0.56,
+      "3": -0.56,
+      "4": -0.56
+     }
+    },
+    "base level 150": {
+     "0.29": {
+      "se_pooled": 0.3065217391304348,
+      "se_pw": 0.3560241356816699,
+      "comp": 0.6075949367088608,
+      "rate_median": 0.18445024646737215,
+      "alarmed": 0.3065217391304348,
+      "tta_median": 29.0,
+      "tta_q75": 44.0,
+      "within10": 0.043478260869565216,
+      "within30": 0.15869565217391304,
+      "within30_of_alarmed": 0.5177304964539007,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.3347826086956522,
+      "se_pw": 0.4115180659634385,
+      "comp": 0.7088607594936709,
+      "rate_median": 0.36979177812493313,
+      "alarmed": 0.3347826086956522,
+      "tta_median": 29.0,
+      "tta_q75": 42.0,
+      "within10": 0.05,
+      "within30": 0.1782608695652174,
+      "within30_of_alarmed": 0.5324675324675324,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.3630434782608696,
+      "se_pw": 0.43992967718326886,
+      "comp": 0.7848101265822784,
+      "rate_median": 0.6365062877096824,
+      "alarmed": 0.3630434782608696,
+      "tta_median": 27.0,
+      "tta_q75": 41.0,
+      "within10": 0.06086956521739131,
+      "within30": 0.2,
+      "within30_of_alarmed": 0.5508982035928144,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.4282608695652174,
+      "se_pw": 0.5393860277154631,
+      "comp": 0.8227848101265823,
+      "rate_median": 1.8489588906246657,
+      "alarmed": 0.4282608695652174,
+      "tta_median": 23.0,
+      "tta_q75": 38.0,
+      "within10": 0.0891304347826087,
+      "within30": 0.26956521739130435,
+      "within30_of_alarmed": 0.6294416243654822,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.5608695652173913,
+      "se_pw": 0.7336126358328163,
+      "comp": 0.7341772151898734,
+      "rate_median": 16.116507537341274,
+      "alarmed": 0.5608695652173913,
+      "tta_median": 13.5,
+      "tta_q75": 26.0,
+      "within10": 0.24130434782608695,
+      "within30": 0.45217391304347826,
+      "within30_of_alarmed": 0.8062015503875969,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "xi": {
+      "0": -0.56,
+      "1": -0.54,
+      "2": -0.56,
+      "3": -0.58,
+      "4": -0.56
+     }
+    },
+    "base level 300": {
+     "0.29": {
+      "se_pooled": 0.32608695652173914,
+      "se_pw": 0.3754859752120026,
+      "comp": 0.45569620253164556,
+      "rate_median": 0.5969076865681953,
+      "alarmed": 0.32608695652173914,
+      "tta_median": 27.0,
+      "tta_q75": 40.0,
+      "within10": 0.05434782608695652,
+      "within30": 0.1826086956521739,
+      "within30_of_alarmed": 0.56,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.3347826086956522,
+      "se_pw": 0.40699282452707114,
+      "comp": 0.5949367088607594,
+      "rate_median": 0.5969076865681953,
+      "alarmed": 0.3347826086956522,
+      "tta_median": 27.5,
+      "tta_q75": 40.75,
+      "within10": 0.06086956521739131,
+      "within30": 0.18695652173913044,
+      "within30_of_alarmed": 0.5584415584415584,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.3456521739130435,
+      "se_pw": 0.424116112198304,
+      "comp": 0.7341772151898734,
+      "rate_median": 0.7443399152279542,
+      "alarmed": 0.3456521739130435,
+      "tta_median": 27.0,
+      "tta_q75": 40.0,
+      "within10": 0.06521739130434782,
+      "within30": 0.19782608695652174,
+      "within30_of_alarmed": 0.5723270440251572,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.3717391304347826,
+      "se_pw": 0.462283105022831,
+      "comp": 0.8607594936708861,
+      "rate_median": 1.3147763206349883,
+      "alarmed": 0.3717391304347826,
+      "tta_median": 26.0,
+      "tta_q75": 40.0,
+      "within10": 0.06956521739130435,
+      "within30": 0.21956521739130436,
+      "within30_of_alarmed": 0.5906432748538012,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.5,
+      "se_pw": 0.6888617090671886,
+      "comp": 0.8987341772151899,
+      "rate_median": 5.469981576798162,
+      "alarmed": 0.5,
+      "tta_median": 18.0,
+      "tta_q75": 32.75,
+      "within10": 0.1608695652173913,
+      "within30": 0.3630434782608696,
+      "within30_of_alarmed": 0.7260869565217392,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "xi": {
+      "0": -0.84,
+      "1": -0.82,
+      "2": -0.82,
+      "3": -0.86,
+      "4": -0.82
+     }
+    },
+    "detector eeg": {
+     "0.29": {
+      "se_pooled": 0.11739130434782609,
+      "se_pw": 0.24809849967384215,
+      "comp": 0.6075949367088608,
+      "rate_median": 0.06432342772399294,
+      "alarmed": 0.11739130434782609,
+      "tta_median": 31.0,
+      "tta_q75": 44.75,
+      "within10": 0.006521739130434782,
+      "within30": 0.05652173913043478,
+      "within30_of_alarmed": 0.48148148148148145,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.1391304347826087,
+      "se_pw": 0.2673352902804958,
+      "comp": 0.759493670886076,
+      "rate_median": 0.4215004244275107,
+      "alarmed": 0.1391304347826087,
+      "tta_median": 31.0,
+      "tta_q75": 47.25,
+      "within10": 0.006521739130434782,
+      "within30": 0.06739130434782609,
+      "within30_of_alarmed": 0.484375,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.16521739130434782,
+      "se_pw": 0.29975538160469667,
+      "comp": 0.8481012658227848,
+      "rate_median": 0.5373000671625084,
+      "alarmed": 0.16521739130434782,
+      "tta_median": 27.0,
+      "tta_q75": 44.0,
+      "within10": 0.008695652173913044,
+      "within30": 0.0891304347826087,
+      "within30_of_alarmed": 0.5394736842105263,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.2565217391304348,
+      "se_pw": 0.4142498369210698,
+      "comp": 0.9113924050632911,
+      "rate_median": 1.5282784579953372,
+      "alarmed": 0.2565217391304348,
+      "tta_median": 27.0,
+      "tta_q75": 40.75,
+      "within10": 0.021739130434782608,
+      "within30": 0.13478260869565217,
+      "within30_of_alarmed": 0.5254237288135594,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.45217391304347826,
+      "se_pw": 0.6344178522945647,
+      "comp": 0.8860759493670886,
+      "rate_median": 10.498962442280009,
+      "alarmed": 0.45217391304347826,
+      "tta_median": 20.0,
+      "tta_q75": 36.0,
+      "within10": 0.12173913043478261,
+      "within30": 0.3065217391304348,
+      "within30_of_alarmed": 0.6778846153846154,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "xi": {
+      "0": -0.56,
+      "1": -0.52,
+      "2": -0.54,
+      "3": -0.54,
+      "4": -0.54
+     }
+    },
+    "detector ecg": {
+     "0.29": {
+      "se_pooled": 0.18478260869565216,
+      "se_pw": 0.20942270058708415,
+      "comp": 0.6962025316455697,
+      "rate_median": 0.0,
+      "alarmed": 0.18478260869565216,
+      "tta_median": 42.0,
+      "tta_q75": 63.0,
+      "within10": 0.017391304347826087,
+      "within30": 0.06086956521739131,
+      "within30_of_alarmed": 0.32941176470588235,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "1.0": {
+      "se_pooled": 0.2217391304347826,
+      "se_pw": 0.27214285714285713,
+      "comp": 0.6962025316455697,
+      "rate_median": 0.30732019634345875,
+      "alarmed": 0.2217391304347826,
+      "tta_median": 34.5,
+      "tta_q75": 55.0,
+      "within10": 0.02608695652173913,
+      "within30": 0.09347826086956522,
+      "within30_of_alarmed": 0.4215686274509804,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "2.0": {
+      "se_pooled": 0.24782608695652175,
+      "se_pw": 0.2872953558302706,
+      "comp": 0.7721518987341772,
+      "rate_median": 0.7919630417247194,
+      "alarmed": 0.24782608695652175,
+      "tta_median": 35.5,
+      "tta_q75": 58.75,
+      "within10": 0.03260869565217391,
+      "within30": 0.1,
+      "within30_of_alarmed": 0.40350877192982454,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "6.0": {
+      "se_pooled": 0.3108695652173913,
+      "se_pw": 0.3732249057324233,
+      "comp": 0.810126582278481,
+      "rate_median": 2.187507911993316,
+      "alarmed": 0.3108695652173913,
+      "tta_median": 30.0,
+      "tta_q75": 43.0,
+      "within10": 0.05217391304347826,
+      "within30": 0.1608695652173913,
+      "within30_of_alarmed": 0.5174825174825175,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "24.0": {
+      "se_pooled": 0.4956521739130435,
+      "se_pw": 0.5660292613266219,
+      "comp": 0.8227848101265823,
+      "rate_median": 13.731878710819986,
+      "alarmed": 0.4956521739130435,
+      "tta_median": 19.0,
+      "tta_q75": 35.25,
+      "within10": 0.1608695652173913,
+      "within30": 0.3456521739130435,
+      "within30_of_alarmed": 0.6973684210526315,
+      "n_seizures": 460,
+      "n_patients": 79
+     },
+     "xi": {
+      "0": -0.34,
+      "1": -0.32,
+      "2": -0.32,
+      "3": -0.38,
+      "4": -0.32
+     }
+    }
+   },
+   "minus_primary": {
+    "T_c 12 h": {
+     "0.29": {
+      "diff": {
+       "se_pooled": -0.009144874057436247,
+       "se_pw": 0.028538577890116767,
+       "comp": -0.20253164556962022,
+       "tta_paired_median": 0.0,
+       "within30": 0.008013797529279637,
+       "within30_of_alarmed": 0.04285714285714293,
+       "n_coalarmed": 131
+      },
+      "ci": {
+       "se_pooled": [
+        -0.04246527796298377,
+        0.043689440670231845
+       ],
+       "se_pw": [
+        -0.04532920228708779,
+        0.09931027986098404
+       ],
+       "comp": [
+        -0.31645569620253167,
+        -0.10126582278481006
+       ],
+       "tta_paired_median": [
+        -1.0,
+        0.0
+       ],
+       "within30": [
+        -0.01722754335007594,
+        0.04825941327317521
+       ],
+       "within30_of_alarmed": [
+        -0.032526165627676275,
+        0.13424140432391204
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": -0.02080057757099313,
+       "se_pw": 0.020527251317146333,
+       "comp": -0.189873417721519,
+       "tta_paired_median": 0.0,
+       "within30": 0.005053746189635805,
+       "within30_of_alarmed": 0.05108868004795608,
+       "n_coalarmed": 147
+      },
+      "ci": {
+       "se_pooled": [
+        -0.04911547028294904,
+        0.019787661824391213
+       ],
+       "se_pw": [
+        -0.02735426939828787,
+        0.07183371306318051
+       ],
+       "comp": [
+        -0.3037974683544304,
+        -0.07594936708860767
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.017288888320770898,
+        0.0400446786990563
+       ],
+       "within30_of_alarmed": [
+        -0.0045128660336710424,
+        0.12805715062471404
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": -0.029953473447777934,
+       "se_pw": 0.008372183470920336,
+       "comp": -0.139240506329114,
+       "tta_paired_median": 0.0,
+       "within30": -8.021819348630332e-05,
+       "within30_of_alarmed": 0.05008956869229708,
+       "n_coalarmed": 155
+      },
+      "ci": {
+       "se_pooled": [
+        -0.06117145446828206,
+        0.011978523235725277
+       ],
+       "se_pw": [
+        -0.039491762769908574,
+        0.06171426870748297
+       ],
+       "comp": [
+        -0.2405063291139241,
+        -0.03797468354430378
+       ],
+       "tta_paired_median": [
+        -1.0,
+        0.0
+       ],
+       "within30": [
+        -0.025190109809176242,
+        0.0418001780027791
+       ],
+       "within30_of_alarmed": [
+        -0.012215115014410752,
+        0.1554281802647016
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": -0.01820952992138619,
+       "se_pw": 0.0612147512690121,
+       "comp": -0.1392405063291139,
+       "tta_paired_median": 0.0,
+       "within30": -0.01429488207925561,
+       "within30_of_alarmed": -0.00659124446630599,
+       "n_coalarmed": 188
+      },
+      "ci": {
+       "se_pooled": [
+        -0.04773897940580917,
+        0.02553299023043726
+       ],
+       "se_pw": [
+        0.00550529596370586,
+        0.12249456826381654
+       ],
+       "comp": [
+        -0.22784810126582278,
+        -0.06329113924050633
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.043049640953739296,
+        0.026139906522806743
+       ],
+       "within30_of_alarmed": [
+        -0.07494987200282259,
+        0.06184738814049161
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": -0.02871811326808915,
+       "se_pw": 0.0348400555739109,
+       "comp": -0.189873417721519,
+       "tta_paired_median": 0.0,
+       "within30": -0.04278036258623458,
+       "within30_of_alarmed": -0.0378064516129033,
+       "n_coalarmed": 243
+      },
+      "ci": {
+       "se_pooled": [
+        -0.0581787106331616,
+        0.018240988896789403
+       ],
+       "se_pw": [
+        -0.012887155096570652,
+        0.08420650573940057
+       ],
+       "comp": [
+        -0.2911392405063291,
+        -0.10126582278481011
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.06742281379123485,
+        -0.0049746909066711855
+       ],
+       "within30_of_alarmed": [
+        -0.07961229230577715,
+        -0.004924991927228257
+       ]
+      }
+     }
+    },
+    "T_c 48 h": {
+     "0.29": {
+      "diff": {
+       "se_pooled": 0.022583188771487128,
+       "se_pw": -0.005414282045637875,
+       "comp": 0.04761904761904756,
+       "tta_paired_median": 0.0,
+       "within30": 0.004689060610839513,
+       "within30_of_alarmed": -0.017992424242424254,
+       "n_coalarmed": 95
+      },
+      "ci": {
+       "se_pooled": [
+        -0.08163328459665935,
+        0.06789747185027604
+       ],
+       "se_pw": [
+        -0.09263865272154743,
+        0.08245766910287813
+       ],
+       "comp": [
+        -0.031746031746031744,
+        0.1428571428571429
+       ],
+       "tta_paired_median": [
+        0.0,
+        4.0
+       ],
+       "within30": [
+        -0.04484823856081341,
+        0.02822622646971609
+       ],
+       "within30_of_alarmed": [
+        -0.10473885864085498,
+        0.1189386317907445
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": 0.029827051464017262,
+       "se_pw": -0.04012308313155766,
+       "comp": 0.06349206349206349,
+       "tta_paired_median": 0.0,
+       "within30": 0.002849182568469749,
+       "within30_of_alarmed": -0.03191489361702127,
+       "n_coalarmed": 104
+      },
+      "ci": {
+       "se_pooled": [
+        -0.08145616947980808,
+        0.07784058901291806
+       ],
+       "se_pw": [
+        -0.1206690401671421,
+        0.038534743480725615
+       ],
+       "comp": [
+        -0.031746031746031744,
+        0.15873015873015872
+       ],
+       "tta_paired_median": [
+        0.0,
+        3.0
+       ],
+       "within30": [
+        -0.06344570614152004,
+        0.03307784227650621
+       ],
+       "within30_of_alarmed": [
+        -0.13969047619047614,
+        0.06049498746867173
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": 0.042233086263996245,
+       "se_pw": -0.0025735563871156497,
+       "comp": 0.015873015873015817,
+       "tta_paired_median": 0.0,
+       "within30": 0.006171476633548861,
+       "within30_of_alarmed": -0.038747531079353914,
+       "n_coalarmed": 112
+      },
+      "ci": {
+       "se_pooled": [
+        -0.07262575352179315,
+        0.0891513899967086
+       ],
+       "se_pw": [
+        -0.09713285213496332,
+        0.09898428674500091
+       ],
+       "comp": [
+        -0.06349206349206349,
+        0.09523809523809523
+       ],
+       "tta_paired_median": [
+        0.0,
+        3.0
+       ],
+       "within30": [
+        -0.06998942967589251,
+        0.042491916771696156
+       ],
+       "within30_of_alarmed": [
+        -0.15630752849385368,
+        0.0596799644575174
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.06168322556904804,
+       "se_pw": 0.013562073519700624,
+       "comp": 0.031746031746031744,
+       "tta_paired_median": 0.0,
+       "within30": -0.006150449455921747,
+       "within30_of_alarmed": -0.08769735139332246,
+       "n_coalarmed": 133
+      },
+      "ci": {
+       "se_pooled": [
+        -0.03524661584642951,
+        0.100240555198084
+       ],
+       "se_pw": [
+        -0.07971738991295445,
+        0.10729928552954857
+       ],
+       "comp": [
+        -0.04761904761904767,
+        0.12698412698412698
+       ],
+       "tta_paired_median": [
+        0.0,
+        2.0
+       ],
+       "within30": [
+        -0.07351994892784702,
+        0.02479940052242383
+       ],
+       "within30_of_alarmed": [
+        -0.161734395879432,
+        -0.0410691430110542
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.041160700205015055,
+       "se_pw": -0.046382713331865943,
+       "comp": 0.04761904761904756,
+       "tta_paired_median": 0.0,
+       "within30": 0.016306576249802918,
+       "within30_of_alarmed": -0.02743362831858398,
+       "n_coalarmed": 165
+      },
+      "ci": {
+       "se_pooled": [
+        -0.06591027635190584,
+        0.0814328476019174
+       ],
+       "se_pw": [
+        -0.12947870792159322,
+        0.02746750192460872
+       ],
+       "comp": [
+        -0.04761904761904767,
+        0.15873015873015872
+       ],
+       "tta_paired_median": [
+        0.0,
+        1.0
+       ],
+       "within30": [
+        -0.07856381030799311,
+        0.05756997994690676
+       ],
+       "within30_of_alarmed": [
+        -0.10688441012228743,
+        0.05018955856507292
+       ]
+      }
+     }
+    },
+    "delta 0.2": {
+     "0.29": {
+      "diff": {
+       "se_pooled": 0.010869565217391297,
+       "se_pw": 0.019360730593607323,
+       "comp": -0.03797468354430378,
+       "tta_paired_median": 0.0,
+       "within30": 0.004347826086956524,
+       "within30_of_alarmed": -0.003694581280788145,
+       "n_coalarmed": 140
+      },
+      "ci": {
+       "se_pooled": [
+        0.002922613204460218,
+        0.02304147465437789
+       ],
+       "se_pw": [
+        0.0014084507042253502,
+        0.04999999999999999
+       ],
+       "comp": [
+        -0.08860759493670889,
+        0.0
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        0.0,
+        0.010464260913574133
+       ],
+       "within30_of_alarmed": [
+        -0.04380894182095549,
+        0.017707385578097732
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": 0.008695652173912993,
+       "se_pw": 0.005808871493803103,
+       "comp": -0.03797468354430389,
+       "tta_paired_median": 0.0,
+       "within30": 0.010869565217391297,
+       "within30_of_alarmed": 0.018525456891886227,
+       "n_coalarmed": 153
+      },
+      "ci": {
+       "se_pooled": [
+        0.0,
+        0.0205674689276196
+       ],
+       "se_pw": [
+        0.0,
+        0.015816874009877944
+       ],
+       "comp": [
+        -0.08860759493670889,
+        0.0
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        0.0,
+        0.023211956277270462
+       ],
+       "within30_of_alarmed": [
+        0.0,
+        0.034421378374282156
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": 0.008695652173913049,
+       "se_pw": 0.016621004566210018,
+       "comp": -0.012658227848101333,
+       "tta_paired_median": 0.0,
+       "within30": 0.004347826086956524,
+       "within30_of_alarmed": -0.0011614401858304202,
+       "n_coalarmed": 164
+      },
+      "ci": {
+       "se_pooled": [
+        0.0021047149122806865,
+        0.018980181993440457
+       ],
+       "se_pw": [
+        0.00018518518518512161,
+        0.048779572118702375
+       ],
+       "comp": [
+        -0.03797468354430389,
+        0.0
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        0.0,
+        0.01302210988562089
+       ],
+       "within30_of_alarmed": [
+        -0.02474145625940339,
+        0.024530030657748086
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.0021739130434782483,
+       "se_pw": 0.013698630136986356,
+       "comp": 0.0,
+       "tta_paired_median": 0.0,
+       "within30": 0.006521739130434745,
+       "within30_of_alarmed": 0.012344998622209946,
+       "n_coalarmed": 190
+      },
+      "ci": {
+       "se_pooled": [
+        0.0,
+        0.008300199956078976
+       ],
+       "se_pw": [
+        0.0,
+        0.04225352112676051
+       ],
+       "comp": [
+        0.0,
+        0.0
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        0.0,
+        0.017588123903977383
+       ],
+       "within30_of_alarmed": [
+        0.0,
+        0.036285696262031826
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.0021739130434782483,
+       "se_pw": 0.013698630136986356,
+       "comp": -0.025316455696202556,
+       "tta_paired_median": 0.0,
+       "within30": 0.0021739130434782483,
+       "within30_of_alarmed": 0.0007490039840637452,
+       "n_coalarmed": 250
+      },
+      "ci": {
+       "se_pooled": [
+        0.0,
+        0.008357129518681608
+       ],
+       "se_pw": [
+        0.0,
+        0.04225352112676062
+       ],
+       "comp": [
+        -0.06329113924050633,
+        0.0
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        0.0,
+        0.008310249307479256
+       ],
+       "within30_of_alarmed": [
+        -0.010478281814685214,
+        0.013347951794345824
+       ]
+      }
+     }
+    },
+    "base level 150": {
+     "0.29": {
+      "diff": {
+       "se_pooled": 0.0021739130434782483,
+       "se_pw": -0.006193737769080276,
+       "comp": 0.012658227848101333,
+       "tta_paired_median": 0.0,
+       "within30": 0.004347826086956524,
+       "within30_of_alarmed": 0.010587639311043562,
+       "n_coalarmed": 137
+      },
+      "ci": {
+       "se_pooled": [
+        -0.013379499766245901,
+        0.013973878086523553
+       ],
+       "se_pw": [
+        -0.024598115973116,
+        0.007891908212560387
+       ],
+       "comp": [
+        -0.03797468354430389,
+        0.06360759493670713
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.00864773542403384,
+        0.014766038943836053
+       ],
+       "within30_of_alarmed": [
+        -0.02031558713608988,
+        0.025269864303203673
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": 0.0021739130434782483,
+       "se_pw": -0.004620224969372921,
+       "comp": 0.012658227848101222,
+       "tta_paired_median": 0.0,
+       "within30": 0.004347826086956524,
+       "within30_of_alarmed": 0.00959171547406834,
+       "n_coalarmed": 151
+      },
+      "ci": {
+       "se_pooled": [
+        -0.012888407071764165,
+        0.010869565217391297
+       ],
+       "se_pw": [
+        -0.02094249644206709,
+        0.005178005490444572
+       ],
+       "comp": [
+        -0.05063291139240511,
+        0.07594936708860767
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.0062893081761006275,
+        0.013192985513018387
+       ],
+       "within30_of_alarmed": [
+        -0.012821428571428636,
+        0.020192640021269036
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": 0.0065217391304348005,
+       "se_pw": 0.00017429557857218114,
+       "comp": 0.025316455696202445,
+       "tta_paired_median": 0.0,
+       "within30": 0.004347826086956524,
+       "within30_of_alarmed": 0.0021177157879362918,
+       "n_coalarmed": 163
+      },
+      "ci": {
+       "se_pooled": [
+        -0.0030962156029459647,
+        0.015218054082714705
+       ],
+       "se_pw": [
+        -0.009625357064381446,
+        0.007056285354051674
+       ],
+       "comp": [
+        0.0,
+        0.06329113924050633
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.006473723089911361,
+        0.012931832694763723
+       ],
+       "within30_of_alarmed": [
+        -0.03764750267498443,
+        0.01801895192175331
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.01521739130434785,
+       "se_pw": 0.009571937695893595,
+       "comp": -0.025316455696202445,
+       "tta_paired_median": 0.0,
+       "within30": 0.004347826086956497,
+       "within30_of_alarmed": -0.012663638792412502,
+       "n_coalarmed": 190
+      },
+      "ci": {
+       "se_pooled": [
+        0.001838150971397727,
+        0.03543332004385532
+       ],
+       "se_pw": [
+        0.0013364517206816418,
+        0.02129923941770624
+       ],
+       "comp": [
+        -0.07594936708860756,
+        0.025316455696202556
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.009901604304351039,
+        0.018490326363103354
+       ],
+       "within30_of_alarmed": [
+        -0.05757978646805371,
+        0.017294268365968386
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.017391304347826098,
+       "se_pw": 0.025533705630598424,
+       "comp": -0.10126582278481011,
+       "tta_paired_median": 0.0,
+       "within30": 0.010869565217391297,
+       "within30_of_alarmed": -0.005798449612403167,
+       "n_coalarmed": 248
+      },
+      "ci": {
+       "se_pooled": [
+        -0.0031261143026940718,
+        0.04819519526799353
+       ],
+       "se_pw": [
+        0.0023939238770233073,
+        0.05981302748741769
+       ],
+       "comp": [
+        -0.17721518987341767,
+        -0.03797468354430378
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.00801971289517812,
+        0.03761079285377424
+       ],
+       "within30_of_alarmed": [
+        -0.025340242486981607,
+        0.009682090294869595
+       ]
+      }
+     }
+    },
+    "base level 300": {
+     "0.29": {
+      "diff": {
+       "se_pooled": 0.021739130434782594,
+       "se_pw": 0.013268101761252427,
+       "comp": -0.1392405063291139,
+       "tta_paired_median": 0.0,
+       "within30": 0.028260869565217395,
+       "within30_of_alarmed": 0.052857142857142936,
+       "n_coalarmed": 138
+      },
+      "ci": {
+       "se_pooled": [
+        0.0026661375661376054,
+        0.044085856185763966
+       ],
+       "se_pw": [
+        -0.03032965225563912,
+        0.05941153061224483
+       ],
+       "comp": [
+        -0.22784810126582278,
+        -0.06329113924050628
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        0.011080076867250672,
+        0.048388356854838714
+       ],
+       "within30_of_alarmed": [
+        0.007425364208659227,
+        0.105947009029661
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": 0.0021739130434782483,
+       "se_pw": -0.009145466405740266,
+       "comp": -0.10126582278481022,
+       "tta_paired_median": 0.0,
+       "within30": 0.013043478260869573,
+       "within30_of_alarmed": 0.035565741448094323,
+       "n_coalarmed": 146
+      },
+      "ci": {
+       "se_pooled": [
+        -0.02059957205266129,
+        0.024047256097560928
+       ],
+       "se_pw": [
+        -0.05868712355212363,
+        0.0378566216216216
+       ],
+       "comp": [
+        -0.17721518987341778,
+        -0.025316455696202556
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.0025392187725442436,
+        0.030391597817088164
+       ],
+       "within30_of_alarmed": [
+        0.0,
+        0.09220808525967347
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": -0.010869565217391297,
+       "se_pw": -0.01563926940639271,
+       "comp": -0.025316455696202556,
+       "tta_paired_median": 0.0,
+       "within30": 0.0021739130434782483,
+       "within30_of_alarmed": 0.023546556220279125,
+       "n_coalarmed": 157
+      },
+      "ci": {
+       "se_pooled": [
+        -0.027864857081143394,
+        0.0
+       ],
+       "se_pw": [
+        -0.05583047945205478,
+        0.025008333333333417
+       ],
+       "comp": [
+        -0.08860759493670889,
+        0.03797468354430378
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.008883688905741701,
+        0.015838001867413628
+       ],
+       "within30_of_alarmed": [
+        -0.0032495950082242764,
+        0.08333556149732613
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": -0.04130434782608694,
+       "se_pw": -0.06753098499673849,
+       "comp": 0.012658227848101333,
+       "tta_paired_median": 0.0,
+       "within30": -0.04565217391304349,
+       "within30_of_alarmed": -0.05146198830409354,
+       "n_coalarmed": 167
+      },
+      "ci": {
+       "se_pooled": [
+        -0.09044426291315824,
+        -0.01339136904761901
+       ],
+       "se_pw": [
+        -0.13186636260564835,
+        -0.011869139547710978
+       ],
+       "comp": [
+        -0.050632911392405,
+        0.06329113924050633
+       ],
+       "tta_paired_median": [
+        0.0,
+        1.0
+       ],
+       "within30": [
+        -0.08142635001413628,
+        -0.02078514441214673
+       ],
+       "within30_of_alarmed": [
+        -0.09639812278432064,
+        0.005839748041825841
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": -0.04347826086956519,
+       "se_pw": -0.019217221135029328,
+       "comp": 0.06329113924050633,
+       "tta_paired_median": 2.0,
+       "within30": -0.07826086956521738,
+       "within30_of_alarmed": -0.0859130434782609,
+       "n_coalarmed": 225
+      },
+      "ci": {
+       "se_pooled": [
+        -0.08031141905759764,
+        -0.011578174334438578
+       ],
+       "se_pw": [
+        -0.059418988156329934,
+        0.02123115079365062
+       ],
+       "comp": [
+        0.0,
+        0.12658227848101267
+       ],
+       "tta_paired_median": [
+        1.0,
+        3.512499999999932
+       ],
+       "within30": [
+        -0.1152574967405476,
+        -0.04105837839172411
+       ],
+       "within30_of_alarmed": [
+        -0.14109927035330266,
+        -0.023334892141736407
+       ]
+      }
+     }
+    },
+    "detector eeg": {
+     "0.29": {
+      "diff": {
+       "se_pooled": -0.18695652173913047,
+       "se_pw": -0.11411937377690803,
+       "comp": 0.012658227848101333,
+       "tta_paired_median": 3.0,
+       "within30": -0.09782608695652173,
+       "within30_of_alarmed": -0.025661375661375663,
+       "n_coalarmed": 41
+      },
+      "ci": {
+       "se_pooled": [
+        -0.3518623737373737,
+        -0.042164167624878464
+       ],
+       "se_pw": [
+        -0.20126716078323226,
+        -0.025226507936508012
+       ],
+       "comp": [
+        -0.12689873417721517,
+        0.16455696202531644
+       ],
+       "tta_paired_median": [
+        -1.0,
+        8.0
+       ],
+       "within30": [
+        -0.18470655951897705,
+        -0.017161926238452068
+       ],
+       "within30_of_alarmed": [
+        -0.13760931776556773,
+        0.10464117250673835
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": -0.19347826086956524,
+       "se_pw": -0.1488030006523156,
+       "comp": 0.06329113924050633,
+       "tta_paired_median": 5.0,
+       "within30": -0.10652173913043478,
+       "within30_of_alarmed": -0.03850081699346408,
+       "n_coalarmed": 51
+      },
+      "ci": {
+       "se_pooled": [
+        -0.3558212961625499,
+        -0.052367724867724945
+       ],
+       "se_pw": [
+        -0.23951357607607607,
+        -0.05836274790115298
+       ],
+       "comp": [
+        -0.06329113924050633,
+        0.189873417721519
+       ],
+       "tta_paired_median": [
+        0.0,
+        8.0
+       ],
+       "within30": [
+        -0.19100028498147623,
+        -0.02577153950123235
+       ],
+       "within30_of_alarmed": [
+        -0.15794007387143721,
+        0.06134562963657734
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": -0.19130434782608696,
+       "se_pw": -0.14,
+       "comp": 0.08860759493670878,
+       "tta_paired_median": 4.5,
+       "within30": -0.10652173913043479,
+       "within30_of_alarmed": -0.009306803594351765,
+       "n_coalarmed": 64
+      },
+      "ci": {
+       "se_pooled": [
+        -0.35941840277777776,
+        -0.04623342021314882
+       ],
+       "se_pw": [
+        -0.2319039054617061,
+        -0.05011614423382399
+       ],
+       "comp": [
+        -0.025316455696202556,
+        0.20253164556962022
+       ],
+       "tta_paired_median": [
+        0.0,
+        9.0
+       ],
+       "within30": [
+        -0.20000936329588012,
+        -0.016604891793709487
+       ],
+       "within30_of_alarmed": [
+        -0.13873953442822778,
+        0.10226763388516594
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": -0.15652173913043477,
+       "se_pw": -0.11556425309849966,
+       "comp": 0.06329113924050633,
+       "tta_paired_median": 5.0,
+       "within30": -0.13043478260869568,
+       "within30_of_alarmed": -0.11668153434433537,
+       "n_coalarmed": 101
+      },
+      "ci": {
+       "se_pooled": [
+        -0.2893303692949823,
+        -0.04017661340852131
+       ],
+       "se_pw": [
+        -0.22262147887323952,
+        -0.012803761687323457
+       ],
+       "comp": [
+        -0.012658227848101333,
+        0.15189873417721522
+       ],
+       "tta_paired_median": [
+        0.0,
+        8.0
+       ],
+       "within30": [
+        -0.22942495126705656,
+        -0.036910612772591604
+       ],
+       "within30_of_alarmed": [
+        -0.22978417767184828,
+        0.019995991262763656
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": -0.09130434782608693,
+       "se_pw": -0.0736610779076532,
+       "comp": 0.050632911392405,
+       "tta_paired_median": 6.0,
+       "within30": -0.13478260869565217,
+       "within30_of_alarmed": -0.13411538461538464,
+       "n_coalarmed": 185
+      },
+      "ci": {
+       "se_pooled": [
+        -0.17223355471220753,
+        -0.023006596671777742
+       ],
+       "se_pw": [
+        -0.1668773680823681,
+        0.010806349786079375
+       ],
+       "comp": [
+        -0.03797468354430378,
+        0.1518987341772151
+       ],
+       "tta_paired_median": [
+        3.0,
+        9.0
+       ],
+       "within30": [
+        -0.22867776377021368,
+        -0.05194731904664187
+       ],
+       "within30_of_alarmed": [
+        -0.20004278065577455,
+        -0.0365732057698466
+       ]
+      }
+     }
+    },
+    "detector ecg": {
+     "0.29": {
+      "diff": {
+       "se_pooled": -0.11956521739130438,
+       "se_pw": -0.15279517286366603,
+       "comp": 0.10126582278481022,
+       "tta_paired_median": 0.5,
+       "within30": -0.0934782608695652,
+       "within30_of_alarmed": -0.17773109243697477,
+       "n_coalarmed": 76
+      },
+      "ci": {
+       "se_pooled": [
+        -0.21119072350709092,
+        -0.06014086941491665
+       ],
+       "se_pw": [
+        -0.24720158790581326,
+        -0.0636880175983437
+       ],
+       "comp": [
+        -0.03797468354430378,
+        0.240506329113924
+       ],
+       "tta_paired_median": [
+        0.0,
+        31.5
+       ],
+       "within30": [
+        -0.15330593820317218,
+        -0.0431961761240919
+       ],
+       "within30_of_alarmed": [
+        -0.32877656434474617,
+        -0.05257002676182019
+       ]
+      }
+     },
+     "1.0": {
+      "diff": {
+       "se_pooled": -0.11086956521739133,
+       "se_pw": -0.14399543378995427,
+       "comp": 0.0,
+       "tta_paired_median": 4.0,
+       "within30": -0.08043478260869565,
+       "within30_of_alarmed": -0.10130718954248369,
+       "n_coalarmed": 91
+      },
+      "ci": {
+       "se_pooled": [
+        -0.1881508665770208,
+        -0.05525365732997244
+       ],
+       "se_pw": [
+        -0.23150293872639766,
+        -0.06497785696881099
+       ],
+       "comp": [
+        -0.12658227848101267,
+        0.12658227848101267
+       ],
+       "tta_paired_median": [
+        1.0,
+        34.0
+       ],
+       "within30": [
+        -0.14049805993379658,
+        -0.027932311290113032
+       ],
+       "within30_of_alarmed": [
+        -0.1990361889013156,
+        0.043195787056081125
+       ]
+      }
+     },
+     "2.0": {
+      "diff": {
+       "se_pooled": -0.10869565217391303,
+       "se_pw": -0.15246002577442608,
+       "comp": 0.012658227848101222,
+       "tta_paired_median": 5.5,
+       "within30": -0.09565217391304348,
+       "within30_of_alarmed": -0.14527171587505355,
+       "n_coalarmed": 102
+      },
+      "ci": {
+       "se_pooled": [
+        -0.19601901109038072,
+        -0.04417309840560582
+       ],
+       "se_pw": [
+        -0.24008955045432806,
+        -0.06987908843076523
+       ],
+       "comp": [
+        -0.11392405063291144,
+        0.12658227848101267
+       ],
+       "tta_paired_median": [
+        1.0,
+        29.0
+       ],
+       "within30": [
+        -0.1704258489530233,
+        -0.031607609050364416
+       ],
+       "within30_of_alarmed": [
+        -0.256214758453336,
+        -0.014962693133425008
+       ]
+      }
+     },
+     "6.0": {
+      "diff": {
+       "se_pooled": -0.10217391304347828,
+       "se_pw": -0.1565891842871462,
+       "comp": -0.03797468354430378,
+       "tta_paired_median": 5.0,
+       "within30": -0.10434782608695656,
+       "within30_of_alarmed": -0.12462274567537723,
+       "n_coalarmed": 128
+      },
+      "ci": {
+       "se_pooled": [
+        -0.18841701440301523,
+        -0.03916945445187857
+       ],
+       "se_pw": [
+        -0.26338209469387497,
+        -0.055522428351696684
+       ],
+       "comp": [
+        -0.1518987341772151,
+        0.06329113924050633
+       ],
+       "tta_paired_median": [
+        0.4875000000000007,
+        8.5
+       ],
+       "within30": [
+        -0.1815838023764853,
+        -0.048155547583408606
+       ],
+       "within30_of_alarmed": [
+        -0.24837561371857697,
+        -0.024404167432183824
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": -0.047826086956521685,
+       "se_pw": -0.142049668875596,
+       "comp": -0.012658227848101222,
+       "tta_paired_median": 3.0,
+       "within30": -0.09565217391304348,
+       "within30_of_alarmed": -0.11463157894736853,
+       "n_coalarmed": 190
+      },
+      "ci": {
+       "se_pooled": [
+        -0.16150747020312234,
+        0.057017569835159355
+       ],
+       "se_pw": [
+        -0.23062050266612005,
+        -0.05450099496865426
+       ],
+       "comp": [
+        -0.11392405063291133,
+        0.08860759493670878
+       ],
+       "tta_paired_median": [
+        0.0,
+        7.0
+       ],
+       "within30": [
+        -0.21671038485478014,
+        -0.008113350524792007
+       ],
+       "within30_of_alarmed": [
+        -0.24882389862970708,
+        -0.02863221588905069
+       ]
+      }
+     }
+    }
+   },
+   "decision": {
+    "decision": "descriptive (no rule)"
+   }
+  },
+  "T1": {
+   "rules": [
+    "Time-to-alarm = time of the alarm that the detection count uses (a true candidate event whose peak exceeds the applied threshold) minus onset: the first second at or after the event's rule time with score above the applied threshold; earliest such alarm per seizure, negative if before onset. Pairs eeg-ecg, all-eeg, all-ecg at B0 k = 6 and 24, on seizures both detectors alarm on.",
+    "PASS (modality latency is a result): some pair differs by >= 5 s in paired median with a 95 % interval excluding 0 at both k. Otherwise latency is descriptive only."
+   ],
+   "by_detector": {
+    "eeg": {
+     "6.0": {
+      "se_pooled": 0.3547008547008547,
+      "se_pw": 0.5014330721361971,
+      "comp": 0.6145833333333334,
+      "rate_median": 4.621946108708166,
+      "alarmed": 0.3547008547008547,
+      "tta_median": 23.0,
+      "tta_q75": 37.0,
+      "within10": 0.07407407407407407,
+      "within30": 0.22364672364672364,
+      "within30_of_alarmed": 0.6305220883534136,
+      "n_seizures": 702,
+      "n_patients": 96
+     },
+     "24.0": {
+      "se_pooled": 0.5299145299145299,
+      "se_pw": 0.6629697364267677,
+      "comp": 0.5520833333333334,
+      "rate_median": 21.664342283583817,
+      "alarmed": 0.5299145299145299,
+      "tta_median": 14.0,
+      "tta_q75": 30.25,
+      "within10": 0.21225071225071226,
+      "within30": 0.3974358974358974,
+      "within30_of_alarmed": 0.75,
+      "n_seizures": 702,
+      "n_patients": 96
+     }
+    },
+    "ecg": {
+     "6.0": {
+      "se_pooled": 0.37749287749287747,
+      "se_pw": 0.39846227990759236,
+      "comp": 0.7083333333333334,
+      "rate_median": 3.0233308798552585,
+      "alarmed": 0.37749287749287747,
+      "tta_median": 26.0,
+      "tta_q75": 45.0,
+      "within10": 0.09544159544159544,
+      "within30": 0.22364672364672364,
+      "within30_of_alarmed": 0.5924528301886792,
+      "n_seizures": 702,
+      "n_patients": 96
+     },
+     "24.0": {
+      "se_pooled": 0.5470085470085471,
+      "se_pw": 0.5473273471320347,
+      "comp": 0.625,
+      "rate_median": 15.378140714484964,
+      "alarmed": 0.5470085470085471,
+      "tta_median": 16.0,
+      "tta_q75": 32.25,
+      "within10": 0.20512820512820512,
+      "within30": 0.3974358974358974,
+      "within30_of_alarmed": 0.7265625,
+      "n_seizures": 702,
+      "n_patients": 96
+     }
+    },
+    "all": {
+     "6.0": {
+      "se_pooled": 0.4601139601139601,
+      "se_pw": 0.5631578621031746,
+      "comp": 0.6875,
+      "rate_median": 3.8734451236966123,
+      "alarmed": 0.4601139601139601,
+      "tta_median": 18.0,
+      "tta_q75": 34.0,
+      "within10": 0.1452991452991453,
+      "within30": 0.3262108262108262,
+      "within30_of_alarmed": 0.7089783281733746,
+      "n_seizures": 702,
+      "n_patients": 96
+     },
+     "24.0": {
+      "se_pooled": 0.6581196581196581,
+      "se_pw": 0.699752143834175,
+      "comp": 0.65625,
+      "rate_median": 17.937493328352417,
+      "alarmed": 0.6581196581196581,
+      "tta_median": 11.0,
+      "tta_q75": 24.0,
+      "within10": 0.31196581196581197,
+      "within30": 0.5227920227920227,
+      "within30_of_alarmed": 0.7943722943722944,
+      "n_seizures": 702,
+      "n_patients": 96
+     }
+    }
+   },
+   "pairs": {
+    "ecg-eeg": {
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.022792022792022748,
+       "se_pw": -0.10297079222860478,
+       "comp": 0.09375,
+       "tta_paired_median": 4.0,
+       "within30": 0.0,
+       "within30_of_alarmed": -0.03806925816473439,
+       "n_coalarmed": 145
+      },
+      "ci": {
+       "se_pooled": [
+        -0.10461372847011147,
+        0.13661507061557707
+       ],
+       "se_pw": [
+        -0.20408538622112848,
+        0.0015203363621331348
+       ],
+       "comp": [
+        -0.05208333333333337,
+        0.21875
+       ],
+       "tta_paired_median": [
+        -3.0,
+        11.0
+       ],
+       "within30": [
+        -0.10908508878969847,
+        0.0979818076444645
+       ],
+       "within30_of_alarmed": [
+        -0.15814984176755797,
+        0.07962930665845347
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.017094017094017144,
+       "se_pw": -0.11564238929473303,
+       "comp": 0.07291666666666663,
+       "tta_paired_median": 1.0,
+       "within30": 0.0,
+       "within30_of_alarmed": -0.0234375,
+       "n_coalarmed": 254
+      },
+      "ci": {
+       "se_pooled": [
+        -0.11810087241003266,
+        0.11549529657576112
+       ],
+       "se_pw": [
+        -0.21179202553811918,
+        -0.019139653134770326
+       ],
+       "comp": [
+        -0.0625,
+        0.19791666666666674
+       ],
+       "tta_paired_median": [
+        -6.0,
+        5.5
+       ],
+       "within30": [
+        -0.14148082263103093,
+        0.10314412474273174
+       ],
+       "within30_of_alarmed": [
+        -0.1271130020158731,
+        0.06580035053498036
+       ]
+      }
+     }
+    },
+    "all-eeg": {
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.10541310541310539,
+       "se_pw": 0.0617247899669775,
+       "comp": 0.07291666666666663,
+       "tta_paired_median": -2.0,
+       "within30": 0.10256410256410256,
+       "within30_of_alarmed": 0.07845623981996097,
+       "n_coalarmed": 214
+      },
+      "ci": {
+       "se_pooled": [
+        0.05564937294848006,
+        0.14695052980614376
+       ],
+       "se_pw": [
+        -0.0025014582856378834,
+        0.12722019488035116
+       ],
+       "comp": [
+        -0.04166666666666663,
+        0.17708333333333337
+       ],
+       "tta_paired_median": [
+        -4.0,
+        0.0
+       ],
+       "within30": [
+        0.05427593571406376,
+        0.14255129304981634
+       ],
+       "within30_of_alarmed": [
+        0.003942803424617232,
+        0.142571955904415
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.1282051282051282,
+       "se_pw": 0.03678240740740735,
+       "comp": 0.10416666666666663,
+       "tta_paired_median": -3.0,
+       "within30": 0.12535612535612534,
+       "within30_of_alarmed": 0.044372294372294396,
+       "n_coalarmed": 338
+      },
+      "ci": {
+       "se_pooled": [
+        0.062056187635288536,
+        0.18011514798802788
+       ],
+       "se_pw": [
+        -0.025413151229557677,
+        0.10245653897607022
+       ],
+       "comp": [
+        -0.01041666666666663,
+        0.2085937499999986
+       ],
+       "tta_paired_median": [
+        -5.0,
+        -1.0
+       ],
+       "within30": [
+        0.05759032452422505,
+        0.17790808816501308
+       ],
+       "within30_of_alarmed": [
+        -0.023571013130341257,
+        0.10502698247520814
+       ]
+      }
+     }
+    },
+    "all-ecg": {
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.08262108262108264,
+       "se_pw": 0.16469558219558228,
+       "comp": -0.02083333333333337,
+       "tta_paired_median": -4.0,
+       "within30": 0.10256410256410256,
+       "within30_of_alarmed": 0.11652549798469536,
+       "n_coalarmed": 206
+      },
+      "ci": {
+       "se_pooled": [
+        -0.01239506759463717,
+        0.18777502966391363
+       ],
+       "se_pw": [
+        0.08386554634601506,
+        0.2519900334040959
+       ],
+       "comp": [
+        -0.11458333333333337,
+        0.08333333333333337
+       ],
+       "tta_paired_median": [
+        -8.0,
+        0.0
+       ],
+       "within30": [
+        0.018475019944156366,
+        0.19844432233344222
+       ],
+       "within30_of_alarmed": [
+        0.013356965751833783,
+        0.21454548357802017
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.11111111111111105,
+       "se_pw": 0.15242479670214037,
+       "comp": 0.03125,
+       "tta_paired_median": -4.0,
+       "within30": 0.12535612535612534,
+       "within30_of_alarmed": 0.0678097943722944,
+       "n_coalarmed": 329
+      },
+      "ci": {
+       "se_pooled": [
+        0.029885540944256973,
+        0.21758335080729693
+       ],
+       "se_pw": [
+        0.06887143218832682,
+        0.24176487836888214
+       ],
+       "comp": [
+        -0.07291666666666663,
+        0.13541666666666663
+       ],
+       "tta_paired_median": [
+        -6.0,
+        0.0
+       ],
+       "within30": [
+        0.044756315258627624,
+        0.2178408853643451
+       ],
+       "within30_of_alarmed": [
+        -0.011440763891404212,
+        0.15037748291541017
+       ]
+      }
+     }
+    }
+   },
+   "stage6_bias": {
+    "6.0": {
+     "stage6_median": 5.0,
+     "corrected_median": 18.0,
+     "median_shift": 16.0,
+     "n": 323
+    },
+    "24.0": {
+     "stage6_median": 5.0,
+     "corrected_median": 11.0,
+     "median_shift": 8.0,
+     "n": 462
+    }
+   },
+   "decision": {
+    "decision": "FAIL",
+    "criteria": {
+     "any_pair_5s_both_k": false
+    }
+   }
+  },
+  "T3": {
+   "rules": [
+    "Post-processors PP0 8/10, PP1 5/10, PP2 15/30, PP3 cumulative mean, at matched budgets (B0, k = 6 and 24).",
+    "PASS (TTA adds information that sensitivity hides): at k = 6 or 24, the post-processor with the highest sensitivity is not PP0 and alarms >= 5 s later than PP0 in paired median, interval excluding 0."
+   ],
+   "by_pp": {
+    "PP0 8/10": {
+     "6.0": {
+      "se_pooled": 0.4601139601139601,
+      "se_pw": 0.5631578621031746,
+      "comp": 0.6875,
+      "rate_median": 3.8734451236966123,
+      "alarmed": 0.4601139601139601,
+      "tta_median": 18.0,
+      "tta_q75": 34.0,
+      "within10": 0.1452991452991453,
+      "within30": 0.3262108262108262,
+      "within30_of_alarmed": 0.7089783281733746,
+      "n_seizures": 702,
+      "n_patients": 96
+     },
+     "24.0": {
+      "se_pooled": 0.6581196581196581,
+      "se_pw": 0.699752143834175,
+      "comp": 0.65625,
+      "rate_median": 17.937493328352417,
+      "alarmed": 0.6581196581196581,
+      "tta_median": 11.0,
+      "tta_q75": 24.0,
+      "within10": 0.31196581196581197,
+      "within30": 0.5227920227920227,
+      "within30_of_alarmed": 0.7943722943722944,
+      "n_seizures": 702,
+      "n_patients": 96
+     }
+    },
+    "PP1 5/10": {
+     "6.0": {
+      "se_pooled": 0.45584045584045585,
+      "se_pw": 0.5614904720568783,
+      "comp": 0.6875,
+      "rate_median": 3.805911317531292,
+      "alarmed": 0.45584045584045585,
+      "tta_median": 18.0,
+      "tta_q75": 34.0,
+      "within10": 0.14814814814814814,
+      "within30": 0.32193732193732194,
+      "within30_of_alarmed": 0.70625,
+      "n_seizures": 702,
+      "n_patients": 96
+     },
+     "24.0": {
+      "se_pooled": 0.6552706552706553,
+      "se_pw": 0.6988307930495431,
+      "comp": 0.6458333333333334,
+      "rate_median": 17.60553086554325,
+      "alarmed": 0.6552706552706553,
+      "tta_median": 11.0,
+      "tta_q75": 24.0,
+      "within10": 0.3190883190883191,
+      "within30": 0.5270655270655271,
+      "within30_of_alarmed": 0.8043478260869565,
+      "n_seizures": 702,
+      "n_patients": 96
+     }
+    },
+    "PP2 15/30": {
+     "6.0": {
+      "se_pooled": 0.46153846153846156,
+      "se_pw": 0.5665665302579366,
+      "comp": 0.6875,
+      "rate_median": 3.95767120623496,
+      "alarmed": 0.46153846153846156,
+      "tta_median": 19.0,
+      "tta_q75": 34.0,
+      "within10": 0.1267806267806268,
+      "within30": 0.3262108262108262,
+      "within30_of_alarmed": 0.7067901234567902,
+      "n_seizures": 702,
+      "n_patients": 96
+     },
+     "24.0": {
+      "se_pooled": 0.6680911680911681,
+      "se_pw": 0.7076312981000482,
+      "comp": 0.6458333333333334,
+      "rate_median": 18.948143327667786,
+      "alarmed": 0.6680911680911681,
+      "tta_median": 14.0,
+      "tta_q75": 26.0,
+      "within10": 0.26353276353276356,
+      "within30": 0.5270655270655271,
+      "within30_of_alarmed": 0.7889125799573561,
+      "n_seizures": 702,
+      "n_patients": 96
+     }
+    },
+    "PP3 cumulative": {
+     "6.0": {
+      "se_pooled": 0.48717948717948717,
+      "se_pw": 0.6033813206469456,
+      "comp": 0.6875,
+      "rate_median": 3.1751008556354954,
+      "alarmed": 0.48717948717948717,
+      "tta_median": 22.0,
+      "tta_q75": 38.0,
+      "within10": 0.13105413105413105,
+      "within30": 0.3262108262108262,
+      "within30_of_alarmed": 0.6695906432748538,
+      "n_seizures": 702,
+      "n_patients": 96
+     },
+     "24.0": {
+      "se_pooled": 0.6709401709401709,
+      "se_pw": 0.7356062578914141,
+      "comp": 0.6458333333333334,
+      "rate_median": 19.089865702241212,
+      "alarmed": 0.6709401709401709,
+      "tta_median": 12.0,
+      "tta_q75": 23.0,
+      "within10": 0.31054131054131057,
+      "within30": 0.5441595441595442,
+      "within30_of_alarmed": 0.8110403397027601,
+      "n_seizures": 702,
+      "n_patients": 96
+     }
+    }
+   },
+   "vs_pp0": {
+    "PP1 5/10": {
+     "6.0": {
+      "diff": {
+       "se_pooled": -0.004273504273504258,
+       "se_pw": -0.0016673900462963465,
+       "comp": 0.0,
+       "tta_paired_median": 0.0,
+       "within30": -0.004273504273504258,
+       "within30_of_alarmed": -0.002728328173374539,
+       "n_coalarmed": 320
+      },
+      "ci": {
+       "se_pooled": [
+        -0.009259617035892082,
+        0.0
+       ],
+       "se_pw": [
+        -0.0043294270833332815,
+        0.0
+       ],
+       "comp": [
+        0.0,
+        0.0
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.009554393956828685,
+        0.0018055482357901083
+       ],
+       "within30_of_alarmed": [
+        -0.011463342098262466,
+        0.007067442670159623
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": -0.002849002849002802,
+       "se_pw": -0.000921350784631958,
+       "comp": -0.01041666666666663,
+       "tta_paired_median": 0.0,
+       "within30": 0.004273504273504369,
+       "within30_of_alarmed": 0.009975531714662145,
+       "n_coalarmed": 457
+      },
+      "ci": {
+       "se_pooled": [
+        -0.013072966891674767,
+        0.008651647359711164
+       ],
+       "se_pw": [
+        -0.003135452600784708,
+        0.0008376736111110894
+       ],
+       "comp": [
+        -0.05208333333333326,
+        0.02083333333333337
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.0031098695955066283,
+        0.014751818102164171
+       ],
+       "within30_of_alarmed": [
+        -0.0032950219169766704,
+        0.027743747571872576
+       ]
+      }
+     }
+    },
+    "PP2 15/30": {
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.0014245014245014564,
+       "se_pw": 0.003408668154761929,
+       "comp": 0.0,
+       "tta_paired_median": 0.0,
+       "within30": 0.0,
+       "within30_of_alarmed": -0.00218820471658443,
+       "n_coalarmed": 322
+      },
+      "ci": {
+       "se_pooled": [
+        -0.0030167051714945687,
+        0.0072592952275249
+       ],
+       "se_pw": [
+        -0.00032552083333337034,
+        0.009226190476190554
+       ],
+       "comp": [
+        -0.03125,
+        0.03125
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.004207647449619868,
+        0.004471105723246627
+       ],
+       "within30_of_alarmed": [
+        -0.012187385536252343,
+        0.006012152429136191
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.009971509971509973,
+       "se_pw": 0.007879154265873156,
+       "comp": -0.01041666666666663,
+       "tta_paired_median": 0.0,
+       "within30": 0.004273504273504369,
+       "within30_of_alarmed": -0.00545971441493831,
+       "n_coalarmed": 459
+      },
+      "ci": {
+       "se_pooled": [
+        0.0018242421253369862,
+        0.019609450337512085
+       ],
+       "se_pw": [
+        0.0008355034722222765,
+        0.01704043433779756
+       ],
+       "comp": [
+        -0.03125,
+        0.0
+       ],
+       "tta_paired_median": [
+        0.0,
+        0.0
+       ],
+       "within30": [
+        -0.0037206891621389872,
+        0.01265822784810128
+       ],
+       "within30_of_alarmed": [
+        -0.01695662240972385,
+        0.006653423745006124
+       ]
+      }
+     }
+    },
+    "PP3 cumulative": {
+     "6.0": {
+      "diff": {
+       "se_pooled": 0.027065527065527062,
+       "se_pw": 0.04022345854377096,
+       "comp": 0.0,
+       "tta_paired_median": 1.0,
+       "within30": 0.0,
+       "within30_of_alarmed": -0.039387684898520736,
+       "n_coalarmed": 298
+      },
+      "ci": {
+       "se_pooled": [
+        -0.0036809598518070872,
+        0.0582834867075664
+       ],
+       "se_pw": [
+        -0.005376355162487942,
+        0.08654925980414266
+       ],
+       "comp": [
+        -0.07291666666666663,
+        0.07291666666666663
+       ],
+       "tta_paired_median": [
+        1.0,
+        2.0
+       ],
+       "within30": [
+        -0.025876508888950066,
+        0.02861248392364271
+       ],
+       "within30_of_alarmed": [
+        -0.0810839371299755,
+        0.009158158088488385
+       ]
+      }
+     },
+     "24.0": {
+      "diff": {
+       "se_pooled": 0.012820512820512775,
+       "se_pw": 0.03585411405723904,
+       "comp": -0.01041666666666663,
+       "tta_paired_median": 0.0,
+       "within30": 0.021367521367521403,
+       "within30_of_alarmed": 0.01666804533046573,
+       "n_coalarmed": 445
+      },
+      "ci": {
+       "se_pooled": [
+        -0.013995178223961383,
+        0.04048829460013674
+       ],
+       "se_pw": [
+        0.010106038059162856,
+        0.06709434467442273
+       ],
+       "comp": [
+        -0.05208333333333337,
+        0.03125
+       ],
+       "tta_paired_median": [
+        0.0,
+        1.0
+       ],
+       "within30": [
+        0.0019777017024426306,
+        0.043182920481699645
+       ],
+       "within30_of_alarmed": [
+        -0.012614779536403503,
+        0.042169004278735114
+       ]
+      }
+     }
+    }
+   },
+   "decision": {
+    "decision": "FAIL",
+    "criteria": {
+     "best_by_sensitivity": {
+      "6.0": "PP3 cumulative",
+      "24.0": "PP3 cumulative"
+     },
+     "later_by_5s": false
+    }
+   }
+  }
+ },
+ "errors": {},
+ "integrity": {
+  "requested": 96,
+  "usable": 96,
+  "missing": [],
+  "log_lines": 2072,
+  "runs_in_index": 2072,
+  "runs_with_error": 0,
+  "error_examples": [],
+  "hours_index": 8714.738055555556,
+  "seizures_index": 702
+ },
+ "n_patients": 96,
+ "subjects": [
+  "sub-001",
+  "sub-002",
+  "sub-003",
+  "sub-004",
+  "sub-005",
+  "sub-006",
+  "sub-007",
+  "sub-008",
+  "sub-009",
+  "sub-010",
+  "sub-011",
+  "sub-012",
+  "sub-013",
+  "sub-014",
+  "sub-015",
+  "sub-016",
+  "sub-017",
+  "sub-018",
+  "sub-019",
+  "sub-020",
+  "sub-021",
+  "sub-022",
+  "sub-023",
+  "sub-024",
+  "sub-025",
+  "sub-026",
+  "sub-027",
+  "sub-028",
+  "sub-029",
+  "sub-030",
+  "sub-031",
+  "sub-032",
+  "sub-033",
+  "sub-034",
+  "sub-035",
+  "sub-036",
+  "sub-037",
+  "sub-038",
+  "sub-039",
+  "sub-040",
+  "sub-041",
+  "sub-042",
+  "sub-043",
+  "sub-044",
+  "sub-045",
+  "sub-046",
+  "sub-047",
+  "sub-048",
+  "sub-049",
+  "sub-050",
+  "sub-051",
+  "sub-052",
+  "sub-053",
+  "sub-054",
+  "sub-055",
+  "sub-056",
+  "sub-057",
+  "sub-058",
+  "sub-059",
+  "sub-060",
+  "sub-061",
+  "sub-062",
+  "sub-063",
+  "sub-064",
+  "sub-065",
+  "sub-066",
+  "sub-067",
+  "sub-068",
+  "sub-069",
+  "sub-070",
+  "sub-071",
+  "sub-072",
+  "sub-073",
+  "sub-074",
+  "sub-075",
+  "sub-076",
+  "sub-077",
+  "sub-078",
+  "sub-079",
+  "sub-080",
+  "sub-081",
+  "sub-082",
+  "sub-083",
+  "sub-084",
+  "sub-085",
+  "sub-086",
+  "sub-087",
+  "sub-088",
+  "sub-089",
+  "sub-090",
+  "sub-091",
+  "sub-092",
+  "sub-093",
+  "sub-094",
+  "sub-095",
+  "sub-096"
+ ],
+ "fold_map_sha": "970d67125d49a413",
+ "baseline_check": {
+  "fingerprint_all": "0e6abc5f8523c7ae",
+  "per_second_auc_all": 0.9039040325999803,
+  "b0_k24_se_pooled_all": 0.6709401709401709,
+  "n_training_rows": 1287943,
+  "n_positive_rows": 41798
+ },
+ "timing_min": {
+  "fetch_and_build": 31.87,
+  "sample_and_cache": 3.17,
+  "fit_all": 3.17,
+  "fit_eeg": 2.42,
+  "fit_ecg": 0.97,
+  "fit_base": 6.57,
+  "predict_all": 3.79,
+  "predict_eeg": 3.35,
+  "predict_ecg": 2.93,
+  "score_base": 10.27,
+  "u_all": 7.18,
+  "part_V": 2.82,
+  "part_M": 4.75,
+  "u_eeg": 2.39,
+  "u_ecg": 2.22,
+  "part_SENS": 16.01,
+  "part_T1": 3.32,
+  "u_pp_cum": 1.01,
+  "part_T3": 4.59
+ },
+ "runtime_min": 53.325168041388196,
+ "peak_rss_gb": 2.875716,
+ "decisions": {
+  "V": {
+   "decision": "v2 did not help (still used: it removes the grid-edge defect)",
+   "criteria": {
+    "comp24_v1": 0.5822784810126582,
+    "comp24_v2": 0.8354430379746836,
+    "xi_v2": {
+     "0": -0.54,
+     "1": -0.54,
+     "2": -0.56,
+     "3": -0.56,
+     "4": -0.56
+    }
+   }
+  },
+  "M": {
+   "M": "FAIL",
+   "M-B2": "FAIL (B2 does as well)",
+   "criteria": {
+    "compliance_gain": false,
+    "sensitivity_noninferior": false,
+    "beats_b2": false,
+    "matched_k_b0": [
+     1.0,
+     2.0,
+     6.0
+    ],
+    "matched_k_b2": [
+     2.0
+    ]
+   },
+   "decision": "M: FAIL; M-B2: FAIL (B2 does as well)"
+  },
+  "SENS": {
+   "decision": "descriptive (no rule)"
+  },
+  "T1": {
+   "decision": "FAIL",
+   "criteria": {
+    "any_pair_5s_both_k": false
+   }
+  },
+  "T3": {
+   "decision": "FAIL",
+   "criteria": {
+    "best_by_sensitivity": {
+     "6.0": "PP3 cumulative",
+     "24.0": "PP3 cumulative"
+    },
+    "later_by_5s": false
+   }
+  }
+ }
+}

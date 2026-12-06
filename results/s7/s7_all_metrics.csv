@@ -1,0 +1,3205 @@
+path,metric,value,session,source
+V/v1/0.29,se_pooled,0.1673913043478261,S1,s7_S1_results
+V/v1/0.29,se_pw,0.1718851924331376,S1,s7_S1_results
+V/v1/0.29,comp,0.8860759493670886,S1,s7_S1_results
+V/v1/0.29,rate_median,0.0,S1,s7_S1_results
+V/v1/0.29,alarmed,0.1673913043478261,S1,s7_S1_results
+V/v1/0.29,tta_median,38.0,S1,s7_S1_results
+V/v1/0.29,tta_q75,49.0,S1,s7_S1_results
+V/v1/0.29,within10,0.008695652173913,S1,s7_S1_results
+V/v1/0.29,within30,0.0565217391304347,S1,s7_S1_results
+V/v1/0.29,within30_of_alarmed,0.3376623376623376,S1,s7_S1_results
+V/v1/0.29,n_seizures,460.0,S1,s7_S1_results
+V/v1/0.29,n_patients,79.0,S1,s7_S1_results
+V/v1/1.0,se_pooled,0.2543478260869565,S1,s7_S1_results
+V/v1/1.0,se_pw,0.2954337899543379,S1,s7_S1_results
+V/v1/1.0,comp,0.9493670886075948,S1,s7_S1_results
+V/v1/1.0,rate_median,0.0,S1,s7_S1_results
+V/v1/1.0,alarmed,0.2543478260869565,S1,s7_S1_results
+V/v1/1.0,tta_median,34.0,S1,s7_S1_results
+V/v1/1.0,tta_q75,48.0,S1,s7_S1_results
+V/v1/1.0,within10,0.0217391304347826,S1,s7_S1_results
+V/v1/1.0,within30,0.1065217391304347,S1,s7_S1_results
+V/v1/1.0,within30_of_alarmed,0.4188034188034188,S1,s7_S1_results
+V/v1/1.0,n_seizures,460.0,S1,s7_S1_results
+V/v1/1.0,n_patients,79.0,S1,s7_S1_results
+V/v1/2.0,se_pooled,0.3152173913043478,S1,s7_S1_results
+V/v1/2.0,se_pw,0.3992335290280496,S1,s7_S1_results
+V/v1/2.0,comp,0.9620253164556962,S1,s7_S1_results
+V/v1/2.0,rate_median,0.2686692476328187,S1,s7_S1_results
+V/v1/2.0,alarmed,0.3152173913043478,S1,s7_S1_results
+V/v1/2.0,tta_median,31.0,S1,s7_S1_results
+V/v1/2.0,tta_q75,42.0,S1,s7_S1_results
+V/v1/2.0,within10,0.0326086956521739,S1,s7_S1_results
+V/v1/2.0,within30,0.1521739130434782,S1,s7_S1_results
+V/v1/2.0,within30_of_alarmed,0.4827586206896552,S1,s7_S1_results
+V/v1/2.0,n_seizures,460.0,S1,s7_S1_results
+V/v1/2.0,n_patients,79.0,S1,s7_S1_results
+V/v1/6.0,se_pooled,0.4304347826086956,S1,s7_S1_results
+V/v1/6.0,se_pw,0.5694339172354541,S1,s7_S1_results
+V/v1/6.0,comp,0.8354430379746836,S1,s7_S1_results
+V/v1/6.0,rate_median,1.8445024646737211,S1,s7_S1_results
+V/v1/6.0,alarmed,0.4304347826086956,S1,s7_S1_results
+V/v1/6.0,tta_median,23.0,S1,s7_S1_results
+V/v1/6.0,tta_q75,39.0,S1,s7_S1_results
+V/v1/6.0,within10,0.0891304347826087,S1,s7_S1_results
+V/v1/6.0,within30,0.2717391304347826,S1,s7_S1_results
+V/v1/6.0,within30_of_alarmed,0.6313131313131313,S1,s7_S1_results
+V/v1/6.0,n_seizures,460.0,S1,s7_S1_results
+V/v1/6.0,n_patients,79.0,S1,s7_S1_results
+V/v1/24.0,se_pooled,0.5891304347826087,S1,s7_S1_results
+V/v1/24.0,se_pw,0.759273325877068,S1,s7_S1_results
+V/v1/24.0,comp,0.5822784810126582,S1,s7_S1_results
+V/v1/24.0,rate_median,21.66702086963914,S1,s7_S1_results
+V/v1/24.0,alarmed,0.5891304347826087,S1,s7_S1_results
+V/v1/24.0,tta_median,11.0,S1,s7_S1_results
+V/v1/24.0,tta_q75,23.5,S1,s7_S1_results
+V/v1/24.0,within10,0.2934782608695652,S1,s7_S1_results
+V/v1/24.0,within30,0.4913043478260869,S1,s7_S1_results
+V/v1/24.0,within30_of_alarmed,0.8339483394833949,S1,s7_S1_results
+V/v1/24.0,n_seizures,460.0,S1,s7_S1_results
+V/v1/24.0,n_patients,79.0,S1,s7_S1_results
+V/v2/0.29,se_pooled,0.3043478260869565,S1,s7_S1_results
+V/v2/0.29,se_pw,0.3622178734507502,S1,s7_S1_results
+V/v2/0.29,comp,0.5949367088607594,S1,s7_S1_results
+V/v2/0.29,rate_median,0.0,S1,s7_S1_results
+V/v2/0.29,alarmed,0.3043478260869565,S1,s7_S1_results
+V/v2/0.29,tta_median,30.0,S1,s7_S1_results
+V/v2/0.29,tta_q75,44.0,S1,s7_S1_results
+V/v2/0.29,within10,0.0347826086956521,S1,s7_S1_results
+V/v2/0.29,within30,0.1543478260869565,S1,s7_S1_results
+V/v2/0.29,within30_of_alarmed,0.5071428571428571,S1,s7_S1_results
+V/v2/0.29,n_seizures,460.0,S1,s7_S1_results
+V/v2/0.29,n_patients,79.0,S1,s7_S1_results
+V/v2/1.0,se_pooled,0.3326086956521739,S1,s7_S1_results
+V/v2/1.0,se_pw,0.4161382909328114,S1,s7_S1_results
+V/v2/1.0,comp,0.6962025316455697,S1,s7_S1_results
+V/v2/1.0,rate_median,0.36067777364965,S1,s7_S1_results
+V/v2/1.0,alarmed,0.3326086956521739,S1,s7_S1_results
+V/v2/1.0,tta_median,29.0,S1,s7_S1_results
+V/v2/1.0,tta_q75,42.0,S1,s7_S1_results
+V/v2/1.0,within10,0.0478260869565217,S1,s7_S1_results
+V/v2/1.0,within30,0.1739130434782608,S1,s7_S1_results
+V/v2/1.0,within30_of_alarmed,0.5228758169934641,S1,s7_S1_results
+V/v2/1.0,n_seizures,460.0,S1,s7_S1_results
+V/v2/1.0,n_patients,79.0,S1,s7_S1_results
+V/v2/2.0,se_pooled,0.3565217391304348,S1,s7_S1_results
+V/v2/2.0,se_pw,0.4397553816046967,S1,s7_S1_results
+V/v2/2.0,comp,0.759493670886076,S1,s7_S1_results
+V/v2/2.0,rate_median,0.5397773418464884,S1,s7_S1_results
+V/v2/2.0,alarmed,0.3565217391304348,S1,s7_S1_results
+V/v2/2.0,tta_median,27.5,S1,s7_S1_results
+V/v2/2.0,tta_q75,41.0,S1,s7_S1_results
+V/v2/2.0,within10,0.0630434782608695,S1,s7_S1_results
+V/v2/2.0,within30,0.1956521739130435,S1,s7_S1_results
+V/v2/2.0,within30_of_alarmed,0.5487804878048781,S1,s7_S1_results
+V/v2/2.0,n_seizures,460.0,S1,s7_S1_results
+V/v2/2.0,n_patients,79.0,S1,s7_S1_results
+V/v2/6.0,se_pooled,0.4130434782608695,S1,s7_S1_results
+V/v2/6.0,se_pw,0.5298140900195695,S1,s7_S1_results
+V/v2/6.0,comp,0.8481012658227848,S1,s7_S1_results
+V/v2/6.0,rate_median,1.8489588906246657,S1,s7_S1_results
+V/v2/6.0,alarmed,0.4130434782608695,S1,s7_S1_results
+V/v2/6.0,tta_median,23.0,S1,s7_S1_results
+V/v2/6.0,tta_q75,36.75,S1,s7_S1_results
+V/v2/6.0,within10,0.0826086956521739,S1,s7_S1_results
+V/v2/6.0,within30,0.2652173913043478,S1,s7_S1_results
+V/v2/6.0,within30_of_alarmed,0.6421052631578947,S1,s7_S1_results
+V/v2/6.0,n_seizures,460.0,S1,s7_S1_results
+V/v2/6.0,n_patients,79.0,S1,s7_S1_results
+V/v2/24.0,se_pooled,0.5434782608695652,S1,s7_S1_results
+V/v2/24.0,se_pw,0.7080789302022179,S1,s7_S1_results
+V/v2/24.0,comp,0.8354430379746836,S1,s7_S1_results
+V/v2/24.0,rate_median,12.249086958531738,S1,s7_S1_results
+V/v2/24.0,alarmed,0.5434782608695652,S1,s7_S1_results
+V/v2/24.0,tta_median,14.0,S1,s7_S1_results
+V/v2/24.0,tta_q75,26.0,S1,s7_S1_results
+V/v2/24.0,within10,0.2369565217391304,S1,s7_S1_results
+V/v2/24.0,within30,0.4413043478260869,S1,s7_S1_results
+V/v2/24.0,within30_of_alarmed,0.812,S1,s7_S1_results
+V/v2/24.0,n_seizures,460.0,S1,s7_S1_results
+V/v2/24.0,n_patients,79.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,se_pooled,0.1976744186046511,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,se_pw,0.2646299349384793,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,comp,0.7974683544303798,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,rate_median,0.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,alarmed,0.1976744186046511,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,tta_median,34.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,tta_q75,47.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,within10,0.0083056478405315,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,within30,0.074750830564784,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,within30_of_alarmed,0.3781512605042016,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,n_seizures,602.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/0.29,n_patients,79.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,se_pooled,0.292358803986711,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,se_pw,0.3655403343140684,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,comp,0.759493670886076,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,rate_median,0.5399240731772095,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,alarmed,0.292358803986711,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,tta_median,28.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,tta_q75,40.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,within10,0.0448504983388704,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,within30,0.1710963455149501,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,within30_of_alarmed,0.5852272727272727,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,n_seizures,602.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/1.0,n_patients,79.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,se_pooled,0.3488372093023256,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,se_pw,0.4454797408990447,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,comp,0.6962025316455697,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,rate_median,1.1350747739265616,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,alarmed,0.3488372093023256,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,tta_median,24.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,tta_q75,36.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,within10,0.0764119601328903,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,within30,0.2242524916943521,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,within30_of_alarmed,0.6428571428571429,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,n_seizures,602.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/2.0,n_patients,79.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,se_pooled,0.4717607973421927,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,se_pw,0.5887491209563995,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,comp,0.7215189873417721,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,rate_median,3.9812488096188936,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,alarmed,0.4717607973421927,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,tta_median,19.5,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,tta_q75,35.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,within10,0.1478405315614618,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,within30,0.3322259136212624,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,within30_of_alarmed,0.704225352112676,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,n_seizures,602.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/6.0,n_patients,79.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,se_pooled,0.6843853820598007,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,se_pw,0.7187588246844576,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,comp,0.6708860759493671,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,rate_median,17.950862354630523,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,alarmed,0.6843853820598007,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,tta_median,11.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,tta_q75,24.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,within10,0.3388704318936877,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,within30,0.5431893687707641,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,within30_of_alarmed,0.7936893203883495,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,n_seizures,602.0,S1,s7_S1_results
+V/b0_same_patients_whole_record/24.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/v2/0.29,se_pooled,0.3043478260869565,S1,s7_S1_results
+M/nominal/v2/0.29,se_pw,0.3622178734507502,S1,s7_S1_results
+M/nominal/v2/0.29,comp,0.5949367088607594,S1,s7_S1_results
+M/nominal/v2/0.29,rate_median,0.0,S1,s7_S1_results
+M/nominal/v2/0.29,alarmed,0.3043478260869565,S1,s7_S1_results
+M/nominal/v2/0.29,tta_median,30.0,S1,s7_S1_results
+M/nominal/v2/0.29,tta_q75,44.0,S1,s7_S1_results
+M/nominal/v2/0.29,within10,0.0347826086956521,S1,s7_S1_results
+M/nominal/v2/0.29,within30,0.1543478260869565,S1,s7_S1_results
+M/nominal/v2/0.29,within30_of_alarmed,0.5071428571428571,S1,s7_S1_results
+M/nominal/v2/0.29,n_seizures,460.0,S1,s7_S1_results
+M/nominal/v2/0.29,n_patients,79.0,S1,s7_S1_results
+M/nominal/v2/1.0,se_pooled,0.3326086956521739,S1,s7_S1_results
+M/nominal/v2/1.0,se_pw,0.4161382909328114,S1,s7_S1_results
+M/nominal/v2/1.0,comp,0.6962025316455697,S1,s7_S1_results
+M/nominal/v2/1.0,rate_median,0.36067777364965,S1,s7_S1_results
+M/nominal/v2/1.0,alarmed,0.3326086956521739,S1,s7_S1_results
+M/nominal/v2/1.0,tta_median,29.0,S1,s7_S1_results
+M/nominal/v2/1.0,tta_q75,42.0,S1,s7_S1_results
+M/nominal/v2/1.0,within10,0.0478260869565217,S1,s7_S1_results
+M/nominal/v2/1.0,within30,0.1739130434782608,S1,s7_S1_results
+M/nominal/v2/1.0,within30_of_alarmed,0.5228758169934641,S1,s7_S1_results
+M/nominal/v2/1.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/v2/1.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/v2/2.0,se_pooled,0.3565217391304348,S1,s7_S1_results
+M/nominal/v2/2.0,se_pw,0.4397553816046967,S1,s7_S1_results
+M/nominal/v2/2.0,comp,0.759493670886076,S1,s7_S1_results
+M/nominal/v2/2.0,rate_median,0.5397773418464884,S1,s7_S1_results
+M/nominal/v2/2.0,alarmed,0.3565217391304348,S1,s7_S1_results
+M/nominal/v2/2.0,tta_median,27.5,S1,s7_S1_results
+M/nominal/v2/2.0,tta_q75,41.0,S1,s7_S1_results
+M/nominal/v2/2.0,within10,0.0630434782608695,S1,s7_S1_results
+M/nominal/v2/2.0,within30,0.1956521739130435,S1,s7_S1_results
+M/nominal/v2/2.0,within30_of_alarmed,0.5487804878048781,S1,s7_S1_results
+M/nominal/v2/2.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/v2/2.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/v2/6.0,se_pooled,0.4130434782608695,S1,s7_S1_results
+M/nominal/v2/6.0,se_pw,0.5298140900195695,S1,s7_S1_results
+M/nominal/v2/6.0,comp,0.8481012658227848,S1,s7_S1_results
+M/nominal/v2/6.0,rate_median,1.8489588906246657,S1,s7_S1_results
+M/nominal/v2/6.0,alarmed,0.4130434782608695,S1,s7_S1_results
+M/nominal/v2/6.0,tta_median,23.0,S1,s7_S1_results
+M/nominal/v2/6.0,tta_q75,36.75,S1,s7_S1_results
+M/nominal/v2/6.0,within10,0.0826086956521739,S1,s7_S1_results
+M/nominal/v2/6.0,within30,0.2652173913043478,S1,s7_S1_results
+M/nominal/v2/6.0,within30_of_alarmed,0.6421052631578947,S1,s7_S1_results
+M/nominal/v2/6.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/v2/6.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/v2/24.0,se_pooled,0.5434782608695652,S1,s7_S1_results
+M/nominal/v2/24.0,se_pw,0.7080789302022179,S1,s7_S1_results
+M/nominal/v2/24.0,comp,0.8354430379746836,S1,s7_S1_results
+M/nominal/v2/24.0,rate_median,12.249086958531738,S1,s7_S1_results
+M/nominal/v2/24.0,alarmed,0.5434782608695652,S1,s7_S1_results
+M/nominal/v2/24.0,tta_median,14.0,S1,s7_S1_results
+M/nominal/v2/24.0,tta_q75,26.0,S1,s7_S1_results
+M/nominal/v2/24.0,within10,0.2369565217391304,S1,s7_S1_results
+M/nominal/v2/24.0,within30,0.4413043478260869,S1,s7_S1_results
+M/nominal/v2/24.0,within30_of_alarmed,0.812,S1,s7_S1_results
+M/nominal/v2/24.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/v2/24.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B0/0.29,se_pooled,0.2282608695652173,S1,s7_S1_results
+M/nominal/B0/0.29,se_pw,0.2838761872941625,S1,s7_S1_results
+M/nominal/B0/0.29,comp,0.7974683544303798,S1,s7_S1_results
+M/nominal/B0/0.29,rate_median,0.0,S1,s7_S1_results
+M/nominal/B0/0.29,alarmed,0.2282608695652173,S1,s7_S1_results
+M/nominal/B0/0.29,tta_median,35.0,S1,s7_S1_results
+M/nominal/B0/0.29,tta_q75,48.0,S1,s7_S1_results
+M/nominal/B0/0.29,within10,0.008695652173913,S1,s7_S1_results
+M/nominal/B0/0.29,within30,0.0804347826086956,S1,s7_S1_results
+M/nominal/B0/0.29,within30_of_alarmed,0.3523809523809524,S1,s7_S1_results
+M/nominal/B0/0.29,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B0/0.29,n_patients,79.0,S1,s7_S1_results
+M/nominal/B0/1.0,se_pooled,0.3304347826086956,S1,s7_S1_results
+M/nominal/B0/1.0,se_pw,0.3925395764720856,S1,s7_S1_results
+M/nominal/B0/1.0,comp,0.7088607594936709,S1,s7_S1_results
+M/nominal/B0/1.0,rate_median,0.4937566077092322,S1,s7_S1_results
+M/nominal/B0/1.0,alarmed,0.3304347826086956,S1,s7_S1_results
+M/nominal/B0/1.0,tta_median,28.5,S1,s7_S1_results
+M/nominal/B0/1.0,tta_q75,41.0,S1,s7_S1_results
+M/nominal/B0/1.0,within10,0.0434782608695652,S1,s7_S1_results
+M/nominal/B0/1.0,within30,0.1869565217391304,S1,s7_S1_results
+M/nominal/B0/1.0,within30_of_alarmed,0.5657894736842105,S1,s7_S1_results
+M/nominal/B0/1.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B0/1.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B0/2.0,se_pooled,0.3934782608695652,S1,s7_S1_results
+M/nominal/B0/2.0,se_pw,0.464992283582327,S1,s7_S1_results
+M/nominal/B0/2.0,comp,0.6962025316455697,S1,s7_S1_results
+M/nominal/B0/2.0,rate_median,1.0839473750240458,S1,s7_S1_results
+M/nominal/B0/2.0,alarmed,0.3934782608695652,S1,s7_S1_results
+M/nominal/B0/2.0,tta_median,24.0,S1,s7_S1_results
+M/nominal/B0/2.0,tta_q75,39.0,S1,s7_S1_results
+M/nominal/B0/2.0,within10,0.0847826086956521,S1,s7_S1_results
+M/nominal/B0/2.0,within30,0.2478260869565217,S1,s7_S1_results
+M/nominal/B0/2.0,within30_of_alarmed,0.6298342541436464,S1,s7_S1_results
+M/nominal/B0/2.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B0/2.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B0/6.0,se_pooled,0.5043478260869565,S1,s7_S1_results
+M/nominal/B0/6.0,se_pw,0.6258663866482109,S1,s7_S1_results
+M/nominal/B0/6.0,comp,0.6962025316455697,S1,s7_S1_results
+M/nominal/B0/6.0,rate_median,3.9918851828984008,S1,s7_S1_results
+M/nominal/B0/6.0,alarmed,0.5043478260869565,S1,s7_S1_results
+M/nominal/B0/6.0,tta_median,18.5,S1,s7_S1_results
+M/nominal/B0/6.0,tta_q75,34.0,S1,s7_S1_results
+M/nominal/B0/6.0,within10,0.1565217391304348,S1,s7_S1_results
+M/nominal/B0/6.0,within30,0.3630434782608696,S1,s7_S1_results
+M/nominal/B0/6.0,within30_of_alarmed,0.7198275862068966,S1,s7_S1_results
+M/nominal/B0/6.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B0/6.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B0/24.0,se_pooled,0.7152173913043478,S1,s7_S1_results
+M/nominal/B0/24.0,se_pw,0.7530936814815866,S1,s7_S1_results
+M/nominal/B0/24.0,comp,0.6455696202531646,S1,s7_S1_results
+M/nominal/B0/24.0,rate_median,19.47378104875805,S1,s7_S1_results
+M/nominal/B0/24.0,alarmed,0.7152173913043478,S1,s7_S1_results
+M/nominal/B0/24.0,tta_median,11.0,S1,s7_S1_results
+M/nominal/B0/24.0,tta_q75,24.0,S1,s7_S1_results
+M/nominal/B0/24.0,within10,0.3565217391304348,S1,s7_S1_results
+M/nominal/B0/24.0,within30,0.5695652173913044,S1,s7_S1_results
+M/nominal/B0/24.0,within30_of_alarmed,0.7963525835866262,S1,s7_S1_results
+M/nominal/B0/24.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B0/24.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B2/0.29,se_pooled,0.3956521739130434,S1,s7_S1_results
+M/nominal/B2/0.29,se_pw,0.5356947162426614,S1,s7_S1_results
+M/nominal/B2/0.29,comp,0.1645569620253164,S1,s7_S1_results
+M/nominal/B2/0.29,rate_median,1.6095629899868042,S1,s7_S1_results
+M/nominal/B2/0.29,alarmed,0.3956521739130434,S1,s7_S1_results
+M/nominal/B2/0.29,tta_median,24.0,S1,s7_S1_results
+M/nominal/B2/0.29,tta_q75,37.75,S1,s7_S1_results
+M/nominal/B2/0.29,within10,0.0739130434782608,S1,s7_S1_results
+M/nominal/B2/0.29,within30,0.2478260869565217,S1,s7_S1_results
+M/nominal/B2/0.29,within30_of_alarmed,0.6263736263736264,S1,s7_S1_results
+M/nominal/B2/0.29,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B2/0.29,n_patients,79.0,S1,s7_S1_results
+M/nominal/B2/1.0,se_pooled,0.3956521739130434,S1,s7_S1_results
+M/nominal/B2/1.0,se_pw,0.5356947162426614,S1,s7_S1_results
+M/nominal/B2/1.0,comp,0.3544303797468354,S1,s7_S1_results
+M/nominal/B2/1.0,rate_median,1.6095629899868042,S1,s7_S1_results
+M/nominal/B2/1.0,alarmed,0.3956521739130434,S1,s7_S1_results
+M/nominal/B2/1.0,tta_median,24.0,S1,s7_S1_results
+M/nominal/B2/1.0,tta_q75,37.75,S1,s7_S1_results
+M/nominal/B2/1.0,within10,0.0739130434782608,S1,s7_S1_results
+M/nominal/B2/1.0,within30,0.2478260869565217,S1,s7_S1_results
+M/nominal/B2/1.0,within30_of_alarmed,0.6263736263736264,S1,s7_S1_results
+M/nominal/B2/1.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B2/1.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B2/2.0,se_pooled,0.4391304347826087,S1,s7_S1_results
+M/nominal/B2/2.0,se_pw,0.5928269931427299,S1,s7_S1_results
+M/nominal/B2/2.0,comp,0.3670886075949367,S1,s7_S1_results
+M/nominal/B2/2.0,rate_median,3.083282530147354,S1,s7_S1_results
+M/nominal/B2/2.0,alarmed,0.4391304347826087,S1,s7_S1_results
+M/nominal/B2/2.0,tta_median,20.5,S1,s7_S1_results
+M/nominal/B2/2.0,tta_q75,33.75,S1,s7_S1_results
+M/nominal/B2/2.0,within10,0.1108695652173913,S1,s7_S1_results
+M/nominal/B2/2.0,within30,0.3,S1,s7_S1_results
+M/nominal/B2/2.0,within30_of_alarmed,0.6831683168316832,S1,s7_S1_results
+M/nominal/B2/2.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B2/2.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B2/6.0,se_pooled,0.5152173913043478,S1,s7_S1_results
+M/nominal/B2/6.0,se_pw,0.6748668450322309,S1,s7_S1_results
+M/nominal/B2/6.0,comp,0.379746835443038,S1,s7_S1_results
+M/nominal/B2/6.0,rate_median,8.291131786597575,S1,s7_S1_results
+M/nominal/B2/6.0,alarmed,0.5152173913043478,S1,s7_S1_results
+M/nominal/B2/6.0,tta_median,16.0,S1,s7_S1_results
+M/nominal/B2/6.0,tta_q75,30.0,S1,s7_S1_results
+M/nominal/B2/6.0,within10,0.1978260869565217,S1,s7_S1_results
+M/nominal/B2/6.0,within30,0.3934782608695652,S1,s7_S1_results
+M/nominal/B2/6.0,within30_of_alarmed,0.7637130801687764,S1,s7_S1_results
+M/nominal/B2/6.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B2/6.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B2/24.0,se_pooled,0.6347826086956522,S1,s7_S1_results
+M/nominal/B2/24.0,se_pw,0.7838331890670681,S1,s7_S1_results
+M/nominal/B2/24.0,comp,0.3544303797468354,S1,s7_S1_results
+M/nominal/B2/24.0,rate_median,28.581377533254408,S1,s7_S1_results
+M/nominal/B2/24.0,alarmed,0.6347826086956522,S1,s7_S1_results
+M/nominal/B2/24.0,tta_median,10.0,S1,s7_S1_results
+M/nominal/B2/24.0,tta_q75,20.25,S1,s7_S1_results
+M/nominal/B2/24.0,within10,0.3369565217391304,S1,s7_S1_results
+M/nominal/B2/24.0,within30,0.5456521739130434,S1,s7_S1_results
+M/nominal/B2/24.0,within30_of_alarmed,0.8595890410958904,S1,s7_S1_results
+M/nominal/B2/24.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B2/24.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B3/0.29,se_pooled,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/0.29,se_pw,0.362941943900848,S1,s7_S1_results
+M/nominal/B3/0.29,comp,0.5063291139240507,S1,s7_S1_results
+M/nominal/B3/0.29,rate_median,0.2686692476328187,S1,s7_S1_results
+M/nominal/B3/0.29,alarmed,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/0.29,tta_median,29.0,S1,s7_S1_results
+M/nominal/B3/0.29,tta_q75,41.25,S1,s7_S1_results
+M/nominal/B3/0.29,within10,0.0456521739130434,S1,s7_S1_results
+M/nominal/B3/0.29,within30,0.1673913043478261,S1,s7_S1_results
+M/nominal/B3/0.29,within30_of_alarmed,0.5347222222222222,S1,s7_S1_results
+M/nominal/B3/0.29,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B3/0.29,n_patients,79.0,S1,s7_S1_results
+M/nominal/B3/1.0,se_pooled,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/1.0,se_pw,0.362941943900848,S1,s7_S1_results
+M/nominal/B3/1.0,comp,0.6582278481012658,S1,s7_S1_results
+M/nominal/B3/1.0,rate_median,0.2686692476328187,S1,s7_S1_results
+M/nominal/B3/1.0,alarmed,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/1.0,tta_median,29.0,S1,s7_S1_results
+M/nominal/B3/1.0,tta_q75,41.25,S1,s7_S1_results
+M/nominal/B3/1.0,within10,0.0456521739130434,S1,s7_S1_results
+M/nominal/B3/1.0,within30,0.1673913043478261,S1,s7_S1_results
+M/nominal/B3/1.0,within30_of_alarmed,0.5347222222222222,S1,s7_S1_results
+M/nominal/B3/1.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B3/1.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B3/2.0,se_pooled,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/2.0,se_pw,0.362941943900848,S1,s7_S1_results
+M/nominal/B3/2.0,comp,0.759493670886076,S1,s7_S1_results
+M/nominal/B3/2.0,rate_median,0.2686692476328187,S1,s7_S1_results
+M/nominal/B3/2.0,alarmed,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/2.0,tta_median,29.0,S1,s7_S1_results
+M/nominal/B3/2.0,tta_q75,41.25,S1,s7_S1_results
+M/nominal/B3/2.0,within10,0.0456521739130434,S1,s7_S1_results
+M/nominal/B3/2.0,within30,0.1673913043478261,S1,s7_S1_results
+M/nominal/B3/2.0,within30_of_alarmed,0.5347222222222222,S1,s7_S1_results
+M/nominal/B3/2.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B3/2.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B3/6.0,se_pooled,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/6.0,se_pw,0.362941943900848,S1,s7_S1_results
+M/nominal/B3/6.0,comp,0.9493670886075948,S1,s7_S1_results
+M/nominal/B3/6.0,rate_median,0.2686692476328187,S1,s7_S1_results
+M/nominal/B3/6.0,alarmed,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/6.0,tta_median,29.0,S1,s7_S1_results
+M/nominal/B3/6.0,tta_q75,41.25,S1,s7_S1_results
+M/nominal/B3/6.0,within10,0.0456521739130434,S1,s7_S1_results
+M/nominal/B3/6.0,within30,0.1673913043478261,S1,s7_S1_results
+M/nominal/B3/6.0,within30_of_alarmed,0.5347222222222222,S1,s7_S1_results
+M/nominal/B3/6.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B3/6.0,n_patients,79.0,S1,s7_S1_results
+M/nominal/B3/24.0,se_pooled,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/24.0,se_pw,0.362941943900848,S1,s7_S1_results
+M/nominal/B3/24.0,comp,1.0,S1,s7_S1_results
+M/nominal/B3/24.0,rate_median,0.2686692476328187,S1,s7_S1_results
+M/nominal/B3/24.0,alarmed,0.3130434782608696,S1,s7_S1_results
+M/nominal/B3/24.0,tta_median,29.0,S1,s7_S1_results
+M/nominal/B3/24.0,tta_q75,41.25,S1,s7_S1_results
+M/nominal/B3/24.0,within10,0.0456521739130434,S1,s7_S1_results
+M/nominal/B3/24.0,within30,0.1673913043478261,S1,s7_S1_results
+M/nominal/B3/24.0,within30_of_alarmed,0.5347222222222222,S1,s7_S1_results
+M/nominal/B3/24.0,n_seizures,460.0,S1,s7_S1_results
+M/nominal/B3/24.0,n_patients,79.0,S1,s7_S1_results
+M/matched/0.29/B0/metrics,se_pooled,0.308695652173913,S1,s7_S1_results
+M/matched/0.29/B0/metrics,se_pw,0.367990072072932,S1,s7_S1_results
+M/matched/0.29/B0/metrics,comp,0.5063291139240507,S1,s7_S1_results
+M/matched/0.29/B0/metrics,rate_median,0.2809947996448538,S1,s7_S1_results
+M/matched/0.29/B0/metrics,alarmed,0.308695652173913,S1,s7_S1_results
+M/matched/0.29/B0/metrics,tta_median,30.0,S1,s7_S1_results
+M/matched/0.29/B0/metrics,tta_q75,44.5,S1,s7_S1_results
+M/matched/0.29/B0/metrics,within10,0.0369565217391304,S1,s7_S1_results
+M/matched/0.29/B0/metrics,within30,0.1630434782608695,S1,s7_S1_results
+M/matched/0.29/B0/metrics,within30_of_alarmed,0.528169014084507,S1,s7_S1_results
+M/matched/0.29/B0/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/0.29/B0/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/0.29/B2/metrics,se_pooled,0.3282608695652174,S1,s7_S1_results
+M/matched/0.29/B2/metrics,se_pw,0.3898695368558382,S1,s7_S1_results
+M/matched/0.29/B2/metrics,comp,0.4430379746835443,S1,s7_S1_results
+M/matched/0.29/B2/metrics,rate_median,0.5969076865681953,S1,s7_S1_results
+M/matched/0.29/B2/metrics,alarmed,0.3282608695652174,S1,s7_S1_results
+M/matched/0.29/B2/metrics,tta_median,28.0,S1,s7_S1_results
+M/matched/0.29/B2/metrics,tta_q75,40.5,S1,s7_S1_results
+M/matched/0.29/B2/metrics,within10,0.0543478260869565,S1,s7_S1_results
+M/matched/0.29/B2/metrics,within30,0.1804347826086956,S1,s7_S1_results
+M/matched/0.29/B2/metrics,within30_of_alarmed,0.5496688741721855,S1,s7_S1_results
+M/matched/0.29/B2/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/0.29/B2/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/1.0/B0/metrics,se_pooled,0.3391304347826087,S1,s7_S1_results
+M/matched/1.0/B0/metrics,se_pw,0.4032245079789349,S1,s7_S1_results
+M/matched/1.0/B0/metrics,comp,0.6455696202531646,S1,s7_S1_results
+M/matched/1.0/B0/metrics,rate_median,0.5259105282539953,S1,s7_S1_results
+M/matched/1.0/B0/metrics,alarmed,0.3391304347826087,S1,s7_S1_results
+M/matched/1.0/B0/metrics,tta_median,28.0,S1,s7_S1_results
+M/matched/1.0/B0/metrics,tta_q75,40.25,S1,s7_S1_results
+M/matched/1.0/B0/metrics,within10,0.0478260869565217,S1,s7_S1_results
+M/matched/1.0/B0/metrics,within30,0.2,S1,s7_S1_results
+M/matched/1.0/B0/metrics,within30_of_alarmed,0.5897435897435898,S1,s7_S1_results
+M/matched/1.0/B0/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/1.0/B0/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/1.0/B2/metrics,se_pooled,0.3282608695652174,S1,s7_S1_results
+M/matched/1.0/B2/metrics,se_pw,0.3898695368558382,S1,s7_S1_results
+M/matched/1.0/B2/metrics,comp,0.620253164556962,S1,s7_S1_results
+M/matched/1.0/B2/metrics,rate_median,0.5969076865681953,S1,s7_S1_results
+M/matched/1.0/B2/metrics,alarmed,0.3282608695652174,S1,s7_S1_results
+M/matched/1.0/B2/metrics,tta_median,28.0,S1,s7_S1_results
+M/matched/1.0/B2/metrics,tta_q75,40.5,S1,s7_S1_results
+M/matched/1.0/B2/metrics,within10,0.0543478260869565,S1,s7_S1_results
+M/matched/1.0/B2/metrics,within30,0.1804347826086956,S1,s7_S1_results
+M/matched/1.0/B2/metrics,within30_of_alarmed,0.5496688741721855,S1,s7_S1_results
+M/matched/1.0/B2/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/1.0/B2/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/2.0/B0/metrics,se_pooled,0.3652173913043478,S1,s7_S1_results
+M/matched/2.0/B0/metrics,se_pw,0.4441703657741078,S1,s7_S1_results
+M/matched/2.0/B0/metrics,comp,0.7848101265822784,S1,s7_S1_results
+M/matched/2.0/B0/metrics,rate_median,0.8235277297227743,S1,s7_S1_results
+M/matched/2.0/B0/metrics,alarmed,0.3652173913043478,S1,s7_S1_results
+M/matched/2.0/B0/metrics,tta_median,27.0,S1,s7_S1_results
+M/matched/2.0/B0/metrics,tta_q75,40.0,S1,s7_S1_results
+M/matched/2.0/B0/metrics,within10,0.067391304347826,S1,s7_S1_results
+M/matched/2.0/B0/metrics,within30,0.2239130434782608,S1,s7_S1_results
+M/matched/2.0/B0/metrics,within30_of_alarmed,0.6130952380952381,S1,s7_S1_results
+M/matched/2.0/B0/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/2.0/B0/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/2.0/B2/metrics,se_pooled,0.3282608695652174,S1,s7_S1_results
+M/matched/2.0/B2/metrics,se_pw,0.3898695368558382,S1,s7_S1_results
+M/matched/2.0/B2/metrics,comp,0.759493670886076,S1,s7_S1_results
+M/matched/2.0/B2/metrics,rate_median,0.5969076865681953,S1,s7_S1_results
+M/matched/2.0/B2/metrics,alarmed,0.3282608695652174,S1,s7_S1_results
+M/matched/2.0/B2/metrics,tta_median,28.0,S1,s7_S1_results
+M/matched/2.0/B2/metrics,tta_q75,40.5,S1,s7_S1_results
+M/matched/2.0/B2/metrics,within10,0.0543478260869565,S1,s7_S1_results
+M/matched/2.0/B2/metrics,within30,0.1804347826086956,S1,s7_S1_results
+M/matched/2.0/B2/metrics,within30_of_alarmed,0.5496688741721855,S1,s7_S1_results
+M/matched/2.0/B2/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/2.0/B2/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/6.0/B0/metrics,se_pooled,0.4369565217391304,S1,s7_S1_results
+M/matched/6.0/B0/metrics,se_pw,0.5429668432692154,S1,s7_S1_results
+M/matched/6.0/B0/metrics,comp,0.8734177215189873,S1,s7_S1_results
+M/matched/6.0/B0/metrics,rate_median,1.908935245705448,S1,s7_S1_results
+M/matched/6.0/B0/metrics,alarmed,0.4369565217391304,S1,s7_S1_results
+M/matched/6.0/B0/metrics,tta_median,22.0,S1,s7_S1_results
+M/matched/6.0/B0/metrics,tta_q75,39.0,S1,s7_S1_results
+M/matched/6.0/B0/metrics,within10,0.1217391304347826,S1,s7_S1_results
+M/matched/6.0/B0/metrics,within30,0.2847826086956522,S1,s7_S1_results
+M/matched/6.0/B0/metrics,within30_of_alarmed,0.6517412935323383,S1,s7_S1_results
+M/matched/6.0/B0/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/6.0/B0/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/6.0/B2/metrics,se_pooled,0.3956521739130434,S1,s7_S1_results
+M/matched/6.0/B2/metrics,se_pw,0.5356947162426614,S1,s7_S1_results
+M/matched/6.0/B2/metrics,comp,0.8354430379746836,S1,s7_S1_results
+M/matched/6.0/B2/metrics,rate_median,1.6095629899868042,S1,s7_S1_results
+M/matched/6.0/B2/metrics,alarmed,0.3956521739130434,S1,s7_S1_results
+M/matched/6.0/B2/metrics,tta_median,24.0,S1,s7_S1_results
+M/matched/6.0/B2/metrics,tta_q75,37.75,S1,s7_S1_results
+M/matched/6.0/B2/metrics,within10,0.0739130434782608,S1,s7_S1_results
+M/matched/6.0/B2/metrics,within30,0.2478260869565217,S1,s7_S1_results
+M/matched/6.0/B2/metrics,within30_of_alarmed,0.6263736263736264,S1,s7_S1_results
+M/matched/6.0/B2/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/6.0/B2/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/24.0/B0/metrics,se_pooled,0.6565217391304348,S1,s7_S1_results
+M/matched/24.0/B0/metrics,se_pw,0.7280941458856595,S1,s7_S1_results
+M/matched/24.0/B0/metrics,comp,0.8481012658227848,S1,s7_S1_results
+M/matched/24.0/B0/metrics,rate_median,12.349662058685398,S1,s7_S1_results
+M/matched/24.0/B0/metrics,alarmed,0.6565217391304348,S1,s7_S1_results
+M/matched/24.0/B0/metrics,tta_median,13.0,S1,s7_S1_results
+M/matched/24.0/B0/metrics,tta_q75,28.0,S1,s7_S1_results
+M/matched/24.0/B0/metrics,within10,0.2934782608695652,S1,s7_S1_results
+M/matched/24.0/B0/metrics,within30,0.5065217391304347,S1,s7_S1_results
+M/matched/24.0/B0/metrics,within30_of_alarmed,0.7715231788079471,S1,s7_S1_results
+M/matched/24.0/B0/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/24.0/B0/metrics,n_patients,79.0,S1,s7_S1_results
+M/matched/24.0/B2/metrics,se_pooled,0.5521739130434783,S1,s7_S1_results
+M/matched/24.0/B2/metrics,se_pw,0.7109171614935063,S1,s7_S1_results
+M/matched/24.0/B2/metrics,comp,0.7974683544303798,S1,s7_S1_results
+M/matched/24.0/B2/metrics,rate_median,11.513347843468216,S1,s7_S1_results
+M/matched/24.0/B2/metrics,alarmed,0.5521739130434783,S1,s7_S1_results
+M/matched/24.0/B2/metrics,tta_median,15.0,S1,s7_S1_results
+M/matched/24.0/B2/metrics,tta_q75,28.75,S1,s7_S1_results
+M/matched/24.0/B2/metrics,within10,0.2260869565217391,S1,s7_S1_results
+M/matched/24.0/B2/metrics,within30,0.4282608695652174,S1,s7_S1_results
+M/matched/24.0/B2/metrics,within30_of_alarmed,0.7755905511811023,S1,s7_S1_results
+M/matched/24.0/B2/metrics,n_seizures,460.0,S1,s7_S1_results
+M/matched/24.0/B2/metrics,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,se_pooled,0.3043478260869565,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,se_pw,0.3622178734507502,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,comp,0.5949367088607594,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,rate_median,0.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,alarmed,0.3043478260869565,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,tta_median,30.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,tta_q75,44.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,within10,0.0347826086956521,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,within30,0.1543478260869565,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,within30_of_alarmed,0.5071428571428571,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/0.29,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,se_pooled,0.3326086956521739,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,se_pw,0.4161382909328114,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,comp,0.6962025316455697,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,rate_median,0.36067777364965,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,alarmed,0.3326086956521739,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,tta_median,29.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,tta_q75,42.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,within10,0.0478260869565217,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,within30,0.1739130434782608,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,within30_of_alarmed,0.5228758169934641,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/1.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,se_pooled,0.3565217391304348,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,se_pw,0.4397553816046967,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,comp,0.759493670886076,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,rate_median,0.5397773418464884,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,alarmed,0.3565217391304348,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,tta_median,27.5,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,tta_q75,41.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,within10,0.0630434782608695,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,within30,0.1956521739130435,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,within30_of_alarmed,0.5487804878048781,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/2.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,se_pooled,0.4130434782608695,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,se_pw,0.5298140900195695,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,comp,0.8481012658227848,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,rate_median,1.8489588906246657,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,alarmed,0.4130434782608695,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,tta_median,23.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,tta_q75,36.75,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,within10,0.0826086956521739,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,within30,0.2652173913043478,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,within30_of_alarmed,0.6421052631578947,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/6.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,se_pooled,0.5434782608695652,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,se_pw,0.7080789302022179,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,comp,0.8354430379746836,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,rate_median,12.249086958531738,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,alarmed,0.5434782608695652,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,tta_median,14.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,tta_q75,26.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,within10,0.2369565217391304,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,within30,0.4413043478260869,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,within30_of_alarmed,0.812,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/v2 (primary)/24.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,se_pooled,0.294010889292196,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,se_pw,0.3852225213810579,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,comp,0.3928571428571428,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,rate_median,0.6258681710273659,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,alarmed,0.294010889292196,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,tta_median,28.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,tta_q75,43.5,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,within10,0.0399274047186932,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,within30,0.161524500907441,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,within30_of_alarmed,0.5493827160493827,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,n_seizures,551.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/0.29,n_patients,84.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,se_pooled,0.3103448275862069,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,se_pw,0.4283322774786189,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,comp,0.5119047619047619,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,rate_median,0.8916948516380074,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,alarmed,0.3103448275862069,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,tta_median,27.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,tta_q75,40.5,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,within10,0.0490018148820326,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,within30,0.1778584392014519,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,within30_of_alarmed,0.5730994152046783,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,n_seizures,551.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/1.0,n_patients,84.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,se_pooled,0.3248638838475499,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,se_pw,0.4390953964734452,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,comp,0.6309523809523809,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,rate_median,1.386361322673238,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,alarmed,0.3248638838475499,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,tta_median,26.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,tta_q75,40.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,within10,0.0617059891107078,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,within30,0.1941923774954627,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,within30_of_alarmed,0.5977653631284916,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,n_seizures,551.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/2.0,n_patients,84.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,se_pooled,0.3920145190562613,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,se_pw,0.5732831802343997,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,comp,0.7142857142857143,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,rate_median,3.417316770073903,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,alarmed,0.3920145190562613,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,tta_median,23.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,tta_q75,38.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,within10,0.0925589836660617,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,within30,0.248638838475499,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,within30_of_alarmed,0.6342592592592593,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,n_seizures,551.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/6.0,n_patients,84.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,se_pooled,0.5136116152450091,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,se_pw,0.7321718931475029,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,comp,0.6547619047619048,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,rate_median,17.980782026433197,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,alarmed,0.5136116152450091,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,tta_median,15.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,tta_q75,30.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,within10,0.2123411978221415,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,within30,0.3956442831215971,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,within30_of_alarmed,0.7703180212014135,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,n_seizures,551.0,S1,s7_S1_results
+SENS/by_variant/T_c 12 h/24.0,n_patients,84.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,se_pooled,0.3764705882352941,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,se_pw,0.3873863636363637,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,comp,0.6349206349206349,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,rate_median,0.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,alarmed,0.3764705882352941,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,tta_median,31.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,tta_q75,47.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,within10,0.0431372549019607,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,within30,0.1843137254901961,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,within30_of_alarmed,0.4895833333333333,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,n_seizures,255.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/0.29,n_patients,63.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,se_pooled,0.4078431372549019,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,se_pw,0.4058333333333334,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,comp,0.746031746031746,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,rate_median,0.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,alarmed,0.4078431372549019,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,tta_median,30.5,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,tta_q75,43.25,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,within10,0.0588235294117647,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,within30,0.2039215686274509,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,within30_of_alarmed,0.5,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,n_seizures,255.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/1.0,n_patients,63.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,se_pooled,0.4470588235294118,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,se_pw,0.4709090909090909,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,comp,0.7936507936507936,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,rate_median,0.4436684810516586,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,alarmed,0.4470588235294118,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,tta_median,30.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,tta_q75,41.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,within10,0.0705882352941176,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,within30,0.2313725490196078,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,within30_of_alarmed,0.5175438596491229,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,n_seizures,255.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/2.0,n_patients,63.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,se_pooled,0.5254901960784314,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,se_pw,0.5764393939393939,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,comp,0.8888888888888888,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,rate_median,1.6971570001178582,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,alarmed,0.5254901960784314,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,tta_median,26.5,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,tta_q75,40.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,within10,0.1019607843137254,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,within30,0.2941176470588235,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,within30_of_alarmed,0.5597014925373134,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,n_seizures,255.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/6.0,n_patients,63.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,se_pooled,0.6470588235294118,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,se_pw,0.7195454545454546,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,comp,0.8888888888888888,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,rate_median,10.887782748409048,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,alarmed,0.6470588235294118,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,tta_median,16.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,tta_q75,28.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,within10,0.2549019607843137,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,within30,0.5176470588235295,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,within30_of_alarmed,0.8,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,n_seizures,255.0,S1,s7_S1_results
+SENS/by_variant/T_c 48 h/24.0,n_patients,63.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,se_pooled,0.3152173913043478,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,se_pw,0.3815786040443575,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,comp,0.5569620253164557,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,rate_median,0.2569501445344563,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,alarmed,0.3152173913043478,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,tta_median,30.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,tta_q75,46.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,within10,0.0391304347826087,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,within30,0.158695652173913,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,within30_of_alarmed,0.503448275862069,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/0.29,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,se_pooled,0.3413043478260869,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,se_pw,0.4219471624266145,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,comp,0.6582278481012658,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,rate_median,0.369507110018176,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,alarmed,0.3413043478260869,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,tta_median,28.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,tta_q75,41.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,within10,0.0543478260869565,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,within30,0.1847826086956521,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,within30_of_alarmed,0.5414012738853503,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/1.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,se_pooled,0.3652173913043478,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,se_pw,0.4563763861709067,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,comp,0.7468354430379747,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,rate_median,0.5397773418464884,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,alarmed,0.3652173913043478,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,tta_median,28.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,tta_q75,41.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,within10,0.0630434782608695,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,within30,0.2,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,within30_of_alarmed,0.5476190476190477,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/2.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,se_pooled,0.4152173913043478,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,se_pw,0.5435127201565558,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,comp,0.8481012658227848,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,rate_median,1.8687488219899333,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,alarmed,0.4152173913043478,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,tta_median,23.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,tta_q75,35.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,within10,0.0847826086956521,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,within30,0.2717391304347826,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,within30_of_alarmed,0.6544502617801047,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/6.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,se_pooled,0.5456521739130434,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,se_pw,0.7217775603392043,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,comp,0.810126582278481,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,rate_median,13.537805040672088,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,alarmed,0.5456521739130434,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,tta_median,14.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,tta_q75,26.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,within10,0.2434782608695652,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,within30,0.4434782608695652,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,within30_of_alarmed,0.8127490039840638,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/delta 0.2/24.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,se_pooled,0.3065217391304348,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,se_pw,0.3560241356816699,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,comp,0.6075949367088608,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,rate_median,0.1844502464673721,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,alarmed,0.3065217391304348,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,tta_median,29.0,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,tta_q75,44.0,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,within10,0.0434782608695652,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,within30,0.158695652173913,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,within30_of_alarmed,0.5177304964539007,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 150/0.29,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,se_pooled,0.3347826086956522,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,se_pw,0.4115180659634385,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,comp,0.7088607594936709,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,rate_median,0.3697917781249331,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,alarmed,0.3347826086956522,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,tta_median,29.0,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,tta_q75,42.0,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,within10,0.05,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,within30,0.1782608695652174,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,within30_of_alarmed,0.5324675324675324,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 150/1.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,se_pooled,0.3630434782608696,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,se_pw,0.4399296771832688,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,comp,0.7848101265822784,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,rate_median,0.6365062877096824,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,alarmed,0.3630434782608696,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,tta_median,27.0,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,tta_q75,41.0,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,within10,0.0608695652173913,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,within30,0.2,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,within30_of_alarmed,0.5508982035928144,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 150/2.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,se_pooled,0.4282608695652174,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,se_pw,0.5393860277154631,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,comp,0.8227848101265823,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,rate_median,1.8489588906246657,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,alarmed,0.4282608695652174,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,tta_median,23.0,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,tta_q75,38.0,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,within10,0.0891304347826087,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,within30,0.2695652173913043,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,within30_of_alarmed,0.6294416243654822,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 150/6.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,se_pooled,0.5608695652173913,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,se_pw,0.7336126358328163,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,comp,0.7341772151898734,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,rate_median,16.116507537341274,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,alarmed,0.5608695652173913,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,tta_median,13.5,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,tta_q75,26.0,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,within10,0.2413043478260869,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,within30,0.4521739130434782,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,within30_of_alarmed,0.8062015503875969,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 150/24.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,se_pooled,0.3260869565217391,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,se_pw,0.3754859752120026,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,comp,0.4556962025316455,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,rate_median,0.5969076865681953,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,alarmed,0.3260869565217391,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,tta_median,27.0,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,tta_q75,40.0,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,within10,0.0543478260869565,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,within30,0.1826086956521739,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,within30_of_alarmed,0.56,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 300/0.29,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,se_pooled,0.3347826086956522,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,se_pw,0.4069928245270711,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,comp,0.5949367088607594,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,rate_median,0.5969076865681953,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,alarmed,0.3347826086956522,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,tta_median,27.5,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,tta_q75,40.75,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,within10,0.0608695652173913,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,within30,0.1869565217391304,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,within30_of_alarmed,0.5584415584415584,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 300/1.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,se_pooled,0.3456521739130435,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,se_pw,0.424116112198304,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,comp,0.7341772151898734,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,rate_median,0.7443399152279542,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,alarmed,0.3456521739130435,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,tta_median,27.0,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,tta_q75,40.0,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,within10,0.0652173913043478,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,within30,0.1978260869565217,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,within30_of_alarmed,0.5723270440251572,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 300/2.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,se_pooled,0.3717391304347826,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,se_pw,0.462283105022831,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,comp,0.8607594936708861,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,rate_median,1.3147763206349885,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,alarmed,0.3717391304347826,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,tta_median,26.0,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,tta_q75,40.0,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,within10,0.0695652173913043,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,within30,0.2195652173913043,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,within30_of_alarmed,0.5906432748538012,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 300/6.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,se_pooled,0.5,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,se_pw,0.6888617090671886,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,comp,0.8987341772151899,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,rate_median,5.469981576798162,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,alarmed,0.5,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,tta_median,18.0,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,tta_q75,32.75,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,within10,0.1608695652173913,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,within30,0.3630434782608696,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,within30_of_alarmed,0.7260869565217392,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/base level 300/24.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,se_pooled,0.117391304347826,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,se_pw,0.2480984996738421,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,comp,0.6075949367088608,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,rate_median,0.0643234277239929,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,alarmed,0.117391304347826,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,tta_median,31.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,tta_q75,44.75,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,within10,0.0065217391304347,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,within30,0.0565217391304347,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,within30_of_alarmed,0.4814814814814814,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/0.29,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,se_pooled,0.1391304347826087,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,se_pw,0.2673352902804958,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,comp,0.759493670886076,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,rate_median,0.4215004244275107,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,alarmed,0.1391304347826087,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,tta_median,31.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,tta_q75,47.25,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,within10,0.0065217391304347,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,within30,0.067391304347826,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,within30_of_alarmed,0.484375,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/1.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,se_pooled,0.1652173913043478,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,se_pw,0.2997553816046966,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,comp,0.8481012658227848,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,rate_median,0.5373000671625084,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,alarmed,0.1652173913043478,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,tta_median,27.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,tta_q75,44.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,within10,0.008695652173913,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,within30,0.0891304347826087,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,within30_of_alarmed,0.5394736842105263,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/2.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,se_pooled,0.2565217391304348,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,se_pw,0.4142498369210698,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,comp,0.9113924050632912,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,rate_median,1.5282784579953372,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,alarmed,0.2565217391304348,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,tta_median,27.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,tta_q75,40.75,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,within10,0.0217391304347826,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,within30,0.1347826086956521,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,within30_of_alarmed,0.5254237288135594,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/6.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,se_pooled,0.4521739130434782,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,se_pw,0.6344178522945647,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,comp,0.8860759493670886,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,rate_median,10.498962442280009,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,alarmed,0.4521739130434782,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,tta_median,20.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,tta_q75,36.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,within10,0.1217391304347826,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,within30,0.3065217391304348,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,within30_of_alarmed,0.6778846153846154,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector eeg/24.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,se_pooled,0.1847826086956521,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,se_pw,0.2094227005870841,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,comp,0.6962025316455697,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,rate_median,0.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,alarmed,0.1847826086956521,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,tta_median,42.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,tta_q75,63.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,within10,0.017391304347826,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,within30,0.0608695652173913,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,within30_of_alarmed,0.3294117647058823,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/0.29,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,se_pooled,0.2217391304347826,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,se_pw,0.2721428571428571,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,comp,0.6962025316455697,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,rate_median,0.3073201963434587,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,alarmed,0.2217391304347826,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,tta_median,34.5,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,tta_q75,55.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,within10,0.0260869565217391,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,within30,0.0934782608695652,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,within30_of_alarmed,0.4215686274509804,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/1.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,se_pooled,0.2478260869565217,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,se_pw,0.2872953558302706,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,comp,0.7721518987341772,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,rate_median,0.7919630417247194,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,alarmed,0.2478260869565217,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,tta_median,35.5,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,tta_q75,58.75,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,within10,0.0326086956521739,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,within30,0.1,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,within30_of_alarmed,0.4035087719298245,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/2.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,se_pooled,0.3108695652173913,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,se_pw,0.3732249057324233,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,comp,0.810126582278481,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,rate_median,2.187507911993316,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,alarmed,0.3108695652173913,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,tta_median,30.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,tta_q75,43.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,within10,0.0521739130434782,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,within30,0.1608695652173913,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,within30_of_alarmed,0.5174825174825175,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/6.0,n_patients,79.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,se_pooled,0.4956521739130435,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,se_pw,0.5660292613266219,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,comp,0.8227848101265823,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,rate_median,13.731878710819986,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,alarmed,0.4956521739130435,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,tta_median,19.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,tta_q75,35.25,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,within10,0.1608695652173913,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,within30,0.3456521739130435,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,within30_of_alarmed,0.6973684210526315,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,n_seizures,460.0,S1,s7_S1_results
+SENS/by_variant/detector ecg/24.0,n_patients,79.0,S1,s7_S1_results
+T1/by_detector/eeg/6.0,se_pooled,0.3547008547008547,S1,s7_S1_results
+T1/by_detector/eeg/6.0,se_pw,0.5014330721361971,S1,s7_S1_results
+T1/by_detector/eeg/6.0,comp,0.6145833333333334,S1,s7_S1_results
+T1/by_detector/eeg/6.0,rate_median,4.621946108708166,S1,s7_S1_results
+T1/by_detector/eeg/6.0,alarmed,0.3547008547008547,S1,s7_S1_results
+T1/by_detector/eeg/6.0,tta_median,23.0,S1,s7_S1_results
+T1/by_detector/eeg/6.0,tta_q75,37.0,S1,s7_S1_results
+T1/by_detector/eeg/6.0,within10,0.074074074074074,S1,s7_S1_results
+T1/by_detector/eeg/6.0,within30,0.2236467236467236,S1,s7_S1_results
+T1/by_detector/eeg/6.0,within30_of_alarmed,0.6305220883534136,S1,s7_S1_results
+T1/by_detector/eeg/6.0,n_seizures,702.0,S1,s7_S1_results
+T1/by_detector/eeg/6.0,n_patients,96.0,S1,s7_S1_results
+T1/by_detector/eeg/24.0,se_pooled,0.5299145299145299,S1,s7_S1_results
+T1/by_detector/eeg/24.0,se_pw,0.6629697364267677,S1,s7_S1_results
+T1/by_detector/eeg/24.0,comp,0.5520833333333334,S1,s7_S1_results
+T1/by_detector/eeg/24.0,rate_median,21.664342283583817,S1,s7_S1_results
+T1/by_detector/eeg/24.0,alarmed,0.5299145299145299,S1,s7_S1_results
+T1/by_detector/eeg/24.0,tta_median,14.0,S1,s7_S1_results
+T1/by_detector/eeg/24.0,tta_q75,30.25,S1,s7_S1_results
+T1/by_detector/eeg/24.0,within10,0.2122507122507122,S1,s7_S1_results
+T1/by_detector/eeg/24.0,within30,0.3974358974358974,S1,s7_S1_results
+T1/by_detector/eeg/24.0,within30_of_alarmed,0.75,S1,s7_S1_results
+T1/by_detector/eeg/24.0,n_seizures,702.0,S1,s7_S1_results
+T1/by_detector/eeg/24.0,n_patients,96.0,S1,s7_S1_results
+T1/by_detector/ecg/6.0,se_pooled,0.3774928774928774,S1,s7_S1_results
+T1/by_detector/ecg/6.0,se_pw,0.3984622799075923,S1,s7_S1_results
+T1/by_detector/ecg/6.0,comp,0.7083333333333334,S1,s7_S1_results
+T1/by_detector/ecg/6.0,rate_median,3.0233308798552585,S1,s7_S1_results
+T1/by_detector/ecg/6.0,alarmed,0.3774928774928774,S1,s7_S1_results
+T1/by_detector/ecg/6.0,tta_median,26.0,S1,s7_S1_results
+T1/by_detector/ecg/6.0,tta_q75,45.0,S1,s7_S1_results
+T1/by_detector/ecg/6.0,within10,0.0954415954415954,S1,s7_S1_results
+T1/by_detector/ecg/6.0,within30,0.2236467236467236,S1,s7_S1_results
+T1/by_detector/ecg/6.0,within30_of_alarmed,0.5924528301886792,S1,s7_S1_results
+T1/by_detector/ecg/6.0,n_seizures,702.0,S1,s7_S1_results
+T1/by_detector/ecg/6.0,n_patients,96.0,S1,s7_S1_results
+T1/by_detector/ecg/24.0,se_pooled,0.5470085470085471,S1,s7_S1_results
+T1/by_detector/ecg/24.0,se_pw,0.5473273471320347,S1,s7_S1_results
+T1/by_detector/ecg/24.0,comp,0.625,S1,s7_S1_results
+T1/by_detector/ecg/24.0,rate_median,15.378140714484964,S1,s7_S1_results
+T1/by_detector/ecg/24.0,alarmed,0.5470085470085471,S1,s7_S1_results
+T1/by_detector/ecg/24.0,tta_median,16.0,S1,s7_S1_results
+T1/by_detector/ecg/24.0,tta_q75,32.25,S1,s7_S1_results
+T1/by_detector/ecg/24.0,within10,0.2051282051282051,S1,s7_S1_results
+T1/by_detector/ecg/24.0,within30,0.3974358974358974,S1,s7_S1_results
+T1/by_detector/ecg/24.0,within30_of_alarmed,0.7265625,S1,s7_S1_results
+T1/by_detector/ecg/24.0,n_seizures,702.0,S1,s7_S1_results
+T1/by_detector/ecg/24.0,n_patients,96.0,S1,s7_S1_results
+T1/by_detector/all/6.0,se_pooled,0.4601139601139601,S1,s7_S1_results
+T1/by_detector/all/6.0,se_pw,0.5631578621031746,S1,s7_S1_results
+T1/by_detector/all/6.0,comp,0.6875,S1,s7_S1_results
+T1/by_detector/all/6.0,rate_median,3.873445123696612,S1,s7_S1_results
+T1/by_detector/all/6.0,alarmed,0.4601139601139601,S1,s7_S1_results
+T1/by_detector/all/6.0,tta_median,18.0,S1,s7_S1_results
+T1/by_detector/all/6.0,tta_q75,34.0,S1,s7_S1_results
+T1/by_detector/all/6.0,within10,0.1452991452991453,S1,s7_S1_results
+T1/by_detector/all/6.0,within30,0.3262108262108262,S1,s7_S1_results
+T1/by_detector/all/6.0,within30_of_alarmed,0.7089783281733746,S1,s7_S1_results
+T1/by_detector/all/6.0,n_seizures,702.0,S1,s7_S1_results
+T1/by_detector/all/6.0,n_patients,96.0,S1,s7_S1_results
+T1/by_detector/all/24.0,se_pooled,0.6581196581196581,S1,s7_S1_results
+T1/by_detector/all/24.0,se_pw,0.699752143834175,S1,s7_S1_results
+T1/by_detector/all/24.0,comp,0.65625,S1,s7_S1_results
+T1/by_detector/all/24.0,rate_median,17.937493328352417,S1,s7_S1_results
+T1/by_detector/all/24.0,alarmed,0.6581196581196581,S1,s7_S1_results
+T1/by_detector/all/24.0,tta_median,11.0,S1,s7_S1_results
+T1/by_detector/all/24.0,tta_q75,24.0,S1,s7_S1_results
+T1/by_detector/all/24.0,within10,0.3119658119658119,S1,s7_S1_results
+T1/by_detector/all/24.0,within30,0.5227920227920227,S1,s7_S1_results
+T1/by_detector/all/24.0,within30_of_alarmed,0.7943722943722944,S1,s7_S1_results
+T1/by_detector/all/24.0,n_seizures,702.0,S1,s7_S1_results
+T1/by_detector/all/24.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,se_pooled,0.4601139601139601,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,se_pw,0.5631578621031746,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,comp,0.6875,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,rate_median,3.873445123696612,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,alarmed,0.4601139601139601,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,tta_median,18.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,tta_q75,34.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,within10,0.1452991452991453,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,within30,0.3262108262108262,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,within30_of_alarmed,0.7089783281733746,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/6.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,se_pooled,0.6581196581196581,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,se_pw,0.699752143834175,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,comp,0.65625,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,rate_median,17.937493328352417,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,alarmed,0.6581196581196581,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,tta_median,11.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,tta_q75,24.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,within10,0.3119658119658119,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,within30,0.5227920227920227,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,within30_of_alarmed,0.7943722943722944,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP0 8/10/24.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,se_pooled,0.4558404558404558,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,se_pw,0.5614904720568783,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,comp,0.6875,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,rate_median,3.805911317531292,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,alarmed,0.4558404558404558,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,tta_median,18.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,tta_q75,34.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,within10,0.1481481481481481,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,within30,0.3219373219373219,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,within30_of_alarmed,0.70625,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/6.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,se_pooled,0.6552706552706553,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,se_pw,0.6988307930495431,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,comp,0.6458333333333334,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,rate_median,17.60553086554325,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,alarmed,0.6552706552706553,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,tta_median,11.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,tta_q75,24.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,within10,0.3190883190883191,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,within30,0.5270655270655271,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,within30_of_alarmed,0.8043478260869565,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP1 5/10/24.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,se_pooled,0.4615384615384615,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,se_pw,0.5665665302579366,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,comp,0.6875,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,rate_median,3.95767120623496,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,alarmed,0.4615384615384615,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,tta_median,19.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,tta_q75,34.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,within10,0.1267806267806268,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,within30,0.3262108262108262,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,within30_of_alarmed,0.7067901234567902,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/6.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,se_pooled,0.6680911680911681,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,se_pw,0.7076312981000482,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,comp,0.6458333333333334,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,rate_median,18.948143327667783,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,alarmed,0.6680911680911681,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,tta_median,14.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,tta_q75,26.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,within10,0.2635327635327635,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,within30,0.5270655270655271,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,within30_of_alarmed,0.7889125799573561,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP2 15/30/24.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,se_pooled,0.4871794871794871,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,se_pw,0.6033813206469456,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,comp,0.6875,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,rate_median,3.1751008556354954,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,alarmed,0.4871794871794871,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,tta_median,22.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,tta_q75,38.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,within10,0.131054131054131,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,within30,0.3262108262108262,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,within30_of_alarmed,0.6695906432748538,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/6.0,n_patients,96.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,se_pooled,0.6709401709401709,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,se_pw,0.7356062578914141,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,comp,0.6458333333333334,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,rate_median,19.08986570224121,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,alarmed,0.6709401709401709,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,tta_median,12.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,tta_q75,23.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,within10,0.3105413105413105,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,within30,0.5441595441595442,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,within30_of_alarmed,0.8110403397027601,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,n_seizures,702.0,S1,s7_S1_results
+T3/by_pp/PP3 cumulative/24.0,n_patients,96.0,S1,s7_S1_results
+A/b0/all/2.0,se_pooled,0.3247863247863248,S2,s7_S2_results
+A/b0/all/2.0,se_pw,0.4168779217021404,S2,s7_S2_results
+A/b0/all/2.0,comp,0.6770833333333334,S2,s7_S2_results
+A/b0/all/2.0,rate_median,1.178014020310789,S2,s7_S2_results
+A/b0/all/2.0,alarmed,0.3247863247863248,S2,s7_S2_results
+A/b0/all/2.0,tta_median,24.0,S2,s7_S2_results
+A/b0/all/2.0,tta_q75,37.5,S2,s7_S2_results
+A/b0/all/2.0,within10,0.0698005698005698,S2,s7_S2_results
+A/b0/all/2.0,within30,0.2065527065527065,S2,s7_S2_results
+A/b0/all/2.0,within30_of_alarmed,0.6359649122807017,S2,s7_S2_results
+A/b0/all/2.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/all/2.0,n_patients,96.0,S2,s7_S2_results
+A/b0/all/6.0,se_pooled,0.4472934472934473,S2,s7_S2_results
+A/b0/all/6.0,se_pw,0.5513689442791005,S2,s7_S2_results
+A/b0/all/6.0,comp,0.6875,S2,s7_S2_results
+A/b0/all/6.0,rate_median,4.0023496650984605,S2,s7_S2_results
+A/b0/all/6.0,alarmed,0.4472934472934473,S2,s7_S2_results
+A/b0/all/6.0,tta_median,18.0,S2,s7_S2_results
+A/b0/all/6.0,tta_q75,34.0,S2,s7_S2_results
+A/b0/all/6.0,within10,0.1467236467236467,S2,s7_S2_results
+A/b0/all/6.0,within30,0.3176638176638177,S2,s7_S2_results
+A/b0/all/6.0,within30_of_alarmed,0.7101910828025477,S2,s7_S2_results
+A/b0/all/6.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/all/6.0,n_patients,96.0,S2,s7_S2_results
+A/b0/all/24.0,se_pooled,0.6709401709401709,S2,s7_S2_results
+A/b0/all/24.0,se_pw,0.7022673066227755,S2,s7_S2_results
+A/b0/all/24.0,comp,0.6458333333333334,S2,s7_S2_results
+A/b0/all/24.0,rate_median,18.02200797973683,S2,s7_S2_results
+A/b0/all/24.0,alarmed,0.6709401709401709,S2,s7_S2_results
+A/b0/all/24.0,tta_median,11.0,S2,s7_S2_results
+A/b0/all/24.0,tta_q75,25.0,S2,s7_S2_results
+A/b0/all/24.0,within10,0.3319088319088319,S2,s7_S2_results
+A/b0/all/24.0,within30,0.5299145299145299,S2,s7_S2_results
+A/b0/all/24.0,within30_of_alarmed,0.7898089171974523,S2,s7_S2_results
+A/b0/all/24.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/all/24.0,n_patients,96.0,S2,s7_S2_results
+A/b0/onset/2.0,se_pooled,0.3176638176638177,S2,s7_S2_results
+A/b0/onset/2.0,se_pw,0.4186309776739463,S2,s7_S2_results
+A/b0/onset/2.0,comp,0.7291666666666666,S2,s7_S2_results
+A/b0/onset/2.0,rate_median,0.9980824385942976,S2,s7_S2_results
+A/b0/onset/2.0,alarmed,0.3176638176638177,S2,s7_S2_results
+A/b0/onset/2.0,tta_median,24.0,S2,s7_S2_results
+A/b0/onset/2.0,tta_q75,42.0,S2,s7_S2_results
+A/b0/onset/2.0,within10,0.0683760683760683,S2,s7_S2_results
+A/b0/onset/2.0,within30,0.1951566951566951,S2,s7_S2_results
+A/b0/onset/2.0,within30_of_alarmed,0.6143497757847534,S2,s7_S2_results
+A/b0/onset/2.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/onset/2.0,n_patients,96.0,S2,s7_S2_results
+A/b0/onset/6.0,se_pooled,0.443019943019943,S2,s7_S2_results
+A/b0/onset/6.0,se_pw,0.5487602024711399,S2,s7_S2_results
+A/b0/onset/6.0,comp,0.6875,S2,s7_S2_results
+A/b0/onset/6.0,rate_median,3.6757249571940176,S2,s7_S2_results
+A/b0/onset/6.0,alarmed,0.443019943019943,S2,s7_S2_results
+A/b0/onset/6.0,tta_median,20.0,S2,s7_S2_results
+A/b0/onset/6.0,tta_q75,35.5,S2,s7_S2_results
+A/b0/onset/6.0,within10,0.141025641025641,S2,s7_S2_results
+A/b0/onset/6.0,within30,0.3091168091168091,S2,s7_S2_results
+A/b0/onset/6.0,within30_of_alarmed,0.6977491961414791,S2,s7_S2_results
+A/b0/onset/6.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/onset/6.0,n_patients,96.0,S2,s7_S2_results
+A/b0/onset/24.0,se_pooled,0.6253561253561254,S2,s7_S2_results
+A/b0/onset/24.0,se_pw,0.6883912318873255,S2,s7_S2_results
+A/b0/onset/24.0,comp,0.6041666666666666,S2,s7_S2_results
+A/b0/onset/24.0,rate_median,20.245947808018613,S2,s7_S2_results
+A/b0/onset/24.0,alarmed,0.6253561253561254,S2,s7_S2_results
+A/b0/onset/24.0,tta_median,11.0,S2,s7_S2_results
+A/b0/onset/24.0,tta_q75,23.5,S2,s7_S2_results
+A/b0/onset/24.0,within10,0.2962962962962963,S2,s7_S2_results
+A/b0/onset/24.0,within30,0.5028490028490028,S2,s7_S2_results
+A/b0/onset/24.0,within30_of_alarmed,0.8041002277904328,S2,s7_S2_results
+A/b0/onset/24.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/onset/24.0,n_patients,96.0,S2,s7_S2_results
+A/b0/hn1/2.0,se_pooled,0.2877492877492877,S2,s7_S2_results
+A/b0/hn1/2.0,se_pw,0.4227137539832852,S2,s7_S2_results
+A/b0/hn1/2.0,comp,0.6875,S2,s7_S2_results
+A/b0/hn1/2.0,rate_median,1.3037797506944169,S2,s7_S2_results
+A/b0/hn1/2.0,alarmed,0.2877492877492877,S2,s7_S2_results
+A/b0/hn1/2.0,tta_median,27.0,S2,s7_S2_results
+A/b0/hn1/2.0,tta_q75,42.0,S2,s7_S2_results
+A/b0/hn1/2.0,within10,0.0455840455840455,S2,s7_S2_results
+A/b0/hn1/2.0,within30,0.1638176638176638,S2,s7_S2_results
+A/b0/hn1/2.0,within30_of_alarmed,0.5693069306930693,S2,s7_S2_results
+A/b0/hn1/2.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/hn1/2.0,n_patients,96.0,S2,s7_S2_results
+A/b0/hn1/6.0,se_pooled,0.3945868945868946,S2,s7_S2_results
+A/b0/hn1/6.0,se_pw,0.5284876668470418,S2,s7_S2_results
+A/b0/hn1/6.0,comp,0.6666666666666666,S2,s7_S2_results
+A/b0/hn1/6.0,rate_median,3.367753950905968,S2,s7_S2_results
+A/b0/hn1/6.0,alarmed,0.3945868945868946,S2,s7_S2_results
+A/b0/hn1/6.0,tta_median,21.0,S2,s7_S2_results
+A/b0/hn1/6.0,tta_q75,36.0,S2,s7_S2_results
+A/b0/hn1/6.0,within10,0.1082621082621082,S2,s7_S2_results
+A/b0/hn1/6.0,within30,0.2621082621082621,S2,s7_S2_results
+A/b0/hn1/6.0,within30_of_alarmed,0.6642599277978339,S2,s7_S2_results
+A/b0/hn1/6.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/hn1/6.0,n_patients,96.0,S2,s7_S2_results
+A/b0/hn1/24.0,se_pooled,0.5740740740740741,S2,s7_S2_results
+A/b0/hn1/24.0,se_pw,0.6735990485209236,S2,s7_S2_results
+A/b0/hn1/24.0,comp,0.65625,S2,s7_S2_results
+A/b0/hn1/24.0,rate_median,16.24629404057176,S2,s7_S2_results
+A/b0/hn1/24.0,alarmed,0.5740740740740741,S2,s7_S2_results
+A/b0/hn1/24.0,tta_median,14.0,S2,s7_S2_results
+A/b0/hn1/24.0,tta_q75,30.0,S2,s7_S2_results
+A/b0/hn1/24.0,within10,0.2464387464387464,S2,s7_S2_results
+A/b0/hn1/24.0,within30,0.4316239316239316,S2,s7_S2_results
+A/b0/hn1/24.0,within30_of_alarmed,0.7518610421836228,S2,s7_S2_results
+A/b0/hn1/24.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/hn1/24.0,n_patients,96.0,S2,s7_S2_results
+A/b0/hn3/2.0,se_pooled,0.2478632478632478,S2,s7_S2_results
+A/b0/hn3/2.0,se_pw,0.3576368076368076,S2,s7_S2_results
+A/b0/hn3/2.0,comp,0.7604166666666666,S2,s7_S2_results
+A/b0/hn3/2.0,rate_median,0.8511696144117235,S2,s7_S2_results
+A/b0/hn3/2.0,alarmed,0.2478632478632478,S2,s7_S2_results
+A/b0/hn3/2.0,tta_median,29.0,S2,s7_S2_results
+A/b0/hn3/2.0,tta_q75,43.75,S2,s7_S2_results
+A/b0/hn3/2.0,within10,0.0341880341880341,S2,s7_S2_results
+A/b0/hn3/2.0,within30,0.1324786324786324,S2,s7_S2_results
+A/b0/hn3/2.0,within30_of_alarmed,0.5344827586206896,S2,s7_S2_results
+A/b0/hn3/2.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/hn3/2.0,n_patients,96.0,S2,s7_S2_results
+A/b0/hn3/6.0,se_pooled,0.3461538461538461,S2,s7_S2_results
+A/b0/hn3/6.0,se_pw,0.4627596903964091,S2,s7_S2_results
+A/b0/hn3/6.0,comp,0.7395833333333334,S2,s7_S2_results
+A/b0/hn3/6.0,rate_median,3.0265145596720053,S2,s7_S2_results
+A/b0/hn3/6.0,alarmed,0.3461538461538461,S2,s7_S2_results
+A/b0/hn3/6.0,tta_median,27.0,S2,s7_S2_results
+A/b0/hn3/6.0,tta_q75,42.5,S2,s7_S2_results
+A/b0/hn3/6.0,within10,0.0698005698005698,S2,s7_S2_results
+A/b0/hn3/6.0,within30,0.2022792022792023,S2,s7_S2_results
+A/b0/hn3/6.0,within30_of_alarmed,0.5843621399176955,S2,s7_S2_results
+A/b0/hn3/6.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/hn3/6.0,n_patients,96.0,S2,s7_S2_results
+A/b0/hn3/24.0,se_pooled,0.584045584045584,S2,s7_S2_results
+A/b0/hn3/24.0,se_pw,0.6752738320707071,S2,s7_S2_results
+A/b0/hn3/24.0,comp,0.6875,S2,s7_S2_results
+A/b0/hn3/24.0,rate_median,15.199105726915054,S2,s7_S2_results
+A/b0/hn3/24.0,alarmed,0.584045584045584,S2,s7_S2_results
+A/b0/hn3/24.0,tta_median,16.0,S2,s7_S2_results
+A/b0/hn3/24.0,tta_q75,34.0,S2,s7_S2_results
+A/b0/hn3/24.0,within10,0.2336182336182336,S2,s7_S2_results
+A/b0/hn3/24.0,within30,0.405982905982906,S2,s7_S2_results
+A/b0/hn3/24.0,within30_of_alarmed,0.6951219512195121,S2,s7_S2_results
+A/b0/hn3/24.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/hn3/24.0,n_patients,96.0,S2,s7_S2_results
+A/b0/full/2.0,se_pooled,0.2307692307692307,S2,s7_S2_results
+A/b0/full/2.0,se_pw,0.3498669928162116,S2,s7_S2_results
+A/b0/full/2.0,comp,0.7708333333333334,S2,s7_S2_results
+A/b0/full/2.0,rate_median,0.4559294727136908,S2,s7_S2_results
+A/b0/full/2.0,alarmed,0.2307692307692307,S2,s7_S2_results
+A/b0/full/2.0,tta_median,30.0,S2,s7_S2_results
+A/b0/full/2.0,tta_q75,45.0,S2,s7_S2_results
+A/b0/full/2.0,within10,0.017094017094017,S2,s7_S2_results
+A/b0/full/2.0,within30,0.121082621082621,S2,s7_S2_results
+A/b0/full/2.0,within30_of_alarmed,0.5246913580246914,S2,s7_S2_results
+A/b0/full/2.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/full/2.0,n_patients,96.0,S2,s7_S2_results
+A/b0/full/6.0,se_pooled,0.3233618233618233,S2,s7_S2_results
+A/b0/full/6.0,se_pw,0.4862771256521256,S2,s7_S2_results
+A/b0/full/6.0,comp,0.7395833333333334,S2,s7_S2_results
+A/b0/full/6.0,rate_median,2.076867182906029,S2,s7_S2_results
+A/b0/full/6.0,alarmed,0.3233618233618233,S2,s7_S2_results
+A/b0/full/6.0,tta_median,24.0,S2,s7_S2_results
+A/b0/full/6.0,tta_q75,42.0,S2,s7_S2_results
+A/b0/full/6.0,within10,0.0683760683760683,S2,s7_S2_results
+A/b0/full/6.0,within30,0.1965811965811965,S2,s7_S2_results
+A/b0/full/6.0,within30_of_alarmed,0.6079295154185022,S2,s7_S2_results
+A/b0/full/6.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/full/6.0,n_patients,96.0,S2,s7_S2_results
+A/b0/full/24.0,se_pooled,0.5270655270655271,S2,s7_S2_results
+A/b0/full/24.0,se_pw,0.6689870994167869,S2,s7_S2_results
+A/b0/full/24.0,comp,0.7083333333333334,S2,s7_S2_results
+A/b0/full/24.0,rate_median,14.90506028050962,S2,s7_S2_results
+A/b0/full/24.0,alarmed,0.5270655270655271,S2,s7_S2_results
+A/b0/full/24.0,tta_median,15.0,S2,s7_S2_results
+A/b0/full/24.0,tta_q75,33.0,S2,s7_S2_results
+A/b0/full/24.0,within10,0.2165242165242165,S2,s7_S2_results
+A/b0/full/24.0,within30,0.3846153846153846,S2,s7_S2_results
+A/b0/full/24.0,within30_of_alarmed,0.7297297297297297,S2,s7_S2_results
+A/b0/full/24.0,n_seizures,702.0,S2,s7_S2_results
+A/b0/full/24.0,n_patients,96.0,S2,s7_S2_results
+A/evt/all/1.0,se_pooled,0.3326086956521739,S2,s7_S2_results
+A/evt/all/1.0,se_pw,0.4161382909328114,S2,s7_S2_results
+A/evt/all/1.0,comp,0.6962025316455697,S2,s7_S2_results
+A/evt/all/1.0,rate_median,0.36067777364965,S2,s7_S2_results
+A/evt/all/1.0,alarmed,0.3326086956521739,S2,s7_S2_results
+A/evt/all/1.0,tta_median,29.0,S2,s7_S2_results
+A/evt/all/1.0,tta_q75,42.0,S2,s7_S2_results
+A/evt/all/1.0,within10,0.0478260869565217,S2,s7_S2_results
+A/evt/all/1.0,within30,0.1739130434782608,S2,s7_S2_results
+A/evt/all/1.0,within30_of_alarmed,0.5228758169934641,S2,s7_S2_results
+A/evt/all/1.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/all/1.0,n_patients,79.0,S2,s7_S2_results
+A/evt/all/2.0,se_pooled,0.3565217391304348,S2,s7_S2_results
+A/evt/all/2.0,se_pw,0.4397553816046967,S2,s7_S2_results
+A/evt/all/2.0,comp,0.759493670886076,S2,s7_S2_results
+A/evt/all/2.0,rate_median,0.5397773418464884,S2,s7_S2_results
+A/evt/all/2.0,alarmed,0.3565217391304348,S2,s7_S2_results
+A/evt/all/2.0,tta_median,27.5,S2,s7_S2_results
+A/evt/all/2.0,tta_q75,41.0,S2,s7_S2_results
+A/evt/all/2.0,within10,0.0630434782608695,S2,s7_S2_results
+A/evt/all/2.0,within30,0.1956521739130435,S2,s7_S2_results
+A/evt/all/2.0,within30_of_alarmed,0.5487804878048781,S2,s7_S2_results
+A/evt/all/2.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/all/2.0,n_patients,79.0,S2,s7_S2_results
+A/evt/all/6.0,se_pooled,0.4130434782608695,S2,s7_S2_results
+A/evt/all/6.0,se_pw,0.5298140900195695,S2,s7_S2_results
+A/evt/all/6.0,comp,0.8481012658227848,S2,s7_S2_results
+A/evt/all/6.0,rate_median,1.8489588906246657,S2,s7_S2_results
+A/evt/all/6.0,alarmed,0.4130434782608695,S2,s7_S2_results
+A/evt/all/6.0,tta_median,23.0,S2,s7_S2_results
+A/evt/all/6.0,tta_q75,36.75,S2,s7_S2_results
+A/evt/all/6.0,within10,0.0826086956521739,S2,s7_S2_results
+A/evt/all/6.0,within30,0.2652173913043478,S2,s7_S2_results
+A/evt/all/6.0,within30_of_alarmed,0.6421052631578947,S2,s7_S2_results
+A/evt/all/6.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/all/6.0,n_patients,79.0,S2,s7_S2_results
+A/evt/onset/1.0,se_pooled,0.35,S2,s7_S2_results
+A/evt/onset/1.0,se_pw,0.4591291585127201,S2,s7_S2_results
+A/evt/onset/1.0,comp,0.6329113924050633,S2,s7_S2_results
+A/evt/onset/1.0,rate_median,0.5139002890689126,S2,s7_S2_results
+A/evt/onset/1.0,alarmed,0.35,S2,s7_S2_results
+A/evt/onset/1.0,tta_median,28.0,S2,s7_S2_results
+A/evt/onset/1.0,tta_q75,41.0,S2,s7_S2_results
+A/evt/onset/1.0,within10,0.067391304347826,S2,s7_S2_results
+A/evt/onset/1.0,within30,0.1934782608695652,S2,s7_S2_results
+A/evt/onset/1.0,within30_of_alarmed,0.5527950310559007,S2,s7_S2_results
+A/evt/onset/1.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/onset/1.0,n_patients,79.0,S2,s7_S2_results
+A/evt/onset/2.0,se_pooled,0.3717391304347826,S2,s7_S2_results
+A/evt/onset/2.0,se_pw,0.4985369831193419,S2,s7_S2_results
+A/evt/onset/2.0,comp,0.7215189873417721,S2,s7_S2_results
+A/evt/onset/2.0,rate_median,0.7708504336033689,S2,s7_S2_results
+A/evt/onset/2.0,alarmed,0.3717391304347826,S2,s7_S2_results
+A/evt/onset/2.0,tta_median,29.0,S2,s7_S2_results
+A/evt/onset/2.0,tta_q75,40.5,S2,s7_S2_results
+A/evt/onset/2.0,within10,0.067391304347826,S2,s7_S2_results
+A/evt/onset/2.0,within30,0.2021739130434782,S2,s7_S2_results
+A/evt/onset/2.0,within30_of_alarmed,0.543859649122807,S2,s7_S2_results
+A/evt/onset/2.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/onset/2.0,n_patients,79.0,S2,s7_S2_results
+A/evt/onset/6.0,se_pooled,0.4195652173913043,S2,s7_S2_results
+A/evt/onset/6.0,se_pw,0.5462310470462827,S2,s7_S2_results
+A/evt/onset/6.0,comp,0.810126582278481,S2,s7_S2_results
+A/evt/onset/6.0,rate_median,1.768035393449265,S2,s7_S2_results
+A/evt/onset/6.0,alarmed,0.4195652173913043,S2,s7_S2_results
+A/evt/onset/6.0,tta_median,23.0,S2,s7_S2_results
+A/evt/onset/6.0,tta_q75,37.0,S2,s7_S2_results
+A/evt/onset/6.0,within10,0.0847826086956521,S2,s7_S2_results
+A/evt/onset/6.0,within30,0.2630434782608695,S2,s7_S2_results
+A/evt/onset/6.0,within30_of_alarmed,0.6269430051813472,S2,s7_S2_results
+A/evt/onset/6.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/onset/6.0,n_patients,79.0,S2,s7_S2_results
+A/evt/hn1/1.0,se_pooled,0.2869565217391304,S2,s7_S2_results
+A/evt/hn1/1.0,se_pw,0.410601562375702,S2,s7_S2_results
+A/evt/hn1/1.0,comp,0.7341772151898734,S2,s7_S2_results
+A/evt/hn1/1.0,rate_median,0.3441792281462124,S2,s7_S2_results
+A/evt/hn1/1.0,alarmed,0.2869565217391304,S2,s7_S2_results
+A/evt/hn1/1.0,tta_median,31.0,S2,s7_S2_results
+A/evt/hn1/1.0,tta_q75,47.25,S2,s7_S2_results
+A/evt/hn1/1.0,within10,0.0260869565217391,S2,s7_S2_results
+A/evt/hn1/1.0,within30,0.1369565217391304,S2,s7_S2_results
+A/evt/hn1/1.0,within30_of_alarmed,0.4772727272727273,S2,s7_S2_results
+A/evt/hn1/1.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/hn1/1.0,n_patients,79.0,S2,s7_S2_results
+A/evt/hn1/2.0,se_pooled,0.3043478260869565,S2,s7_S2_results
+A/evt/hn1/2.0,se_pw,0.4202949739869219,S2,s7_S2_results
+A/evt/hn1/2.0,comp,0.8227848101265823,S2,s7_S2_results
+A/evt/hn1/2.0,rate_median,0.5812721382943296,S2,s7_S2_results
+A/evt/hn1/2.0,alarmed,0.3043478260869565,S2,s7_S2_results
+A/evt/hn1/2.0,tta_median,30.0,S2,s7_S2_results
+A/evt/hn1/2.0,tta_q75,47.0,S2,s7_S2_results
+A/evt/hn1/2.0,within10,0.0413043478260869,S2,s7_S2_results
+A/evt/hn1/2.0,within30,0.1565217391304348,S2,s7_S2_results
+A/evt/hn1/2.0,within30_of_alarmed,0.5142857142857142,S2,s7_S2_results
+A/evt/hn1/2.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/hn1/2.0,n_patients,79.0,S2,s7_S2_results
+A/evt/hn1/6.0,se_pooled,0.3695652173913043,S2,s7_S2_results
+A/evt/hn1/6.0,se_pw,0.5061132324630486,S2,s7_S2_results
+A/evt/hn1/6.0,comp,0.8860759493670886,S2,s7_S2_results
+A/evt/hn1/6.0,rate_median,1.478028440072704,S2,s7_S2_results
+A/evt/hn1/6.0,alarmed,0.3695652173913043,S2,s7_S2_results
+A/evt/hn1/6.0,tta_median,28.0,S2,s7_S2_results
+A/evt/hn1/6.0,tta_q75,42.0,S2,s7_S2_results
+A/evt/hn1/6.0,within10,0.0652173913043478,S2,s7_S2_results
+A/evt/hn1/6.0,within30,0.208695652173913,S2,s7_S2_results
+A/evt/hn1/6.0,within30_of_alarmed,0.5647058823529412,S2,s7_S2_results
+A/evt/hn1/6.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/hn1/6.0,n_patients,79.0,S2,s7_S2_results
+A/evt/hn3/1.0,se_pooled,0.2152173913043478,S2,s7_S2_results
+A/evt/hn3/1.0,se_pw,0.3082010405231253,S2,s7_S2_results
+A/evt/hn3/1.0,comp,0.7974683544303798,S2,s7_S2_results
+A/evt/hn3/1.0,rate_median,0.2734384889991645,S2,s7_S2_results
+A/evt/hn3/1.0,alarmed,0.2152173913043478,S2,s7_S2_results
+A/evt/hn3/1.0,tta_median,34.0,S2,s7_S2_results
+A/evt/hn3/1.0,tta_q75,47.0,S2,s7_S2_results
+A/evt/hn3/1.0,within10,0.0043478260869565,S2,s7_S2_results
+A/evt/hn3/1.0,within30,0.0913043478260869,S2,s7_S2_results
+A/evt/hn3/1.0,within30_of_alarmed,0.4242424242424242,S2,s7_S2_results
+A/evt/hn3/1.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/hn3/1.0,n_patients,79.0,S2,s7_S2_results
+A/evt/hn3/2.0,se_pooled,0.2478260869565217,S2,s7_S2_results
+A/evt/hn3/2.0,se_pw,0.3607124560482395,S2,s7_S2_results
+A/evt/hn3/2.0,comp,0.8481012658227848,S2,s7_S2_results
+A/evt/hn3/2.0,rate_median,0.4697209400942704,S2,s7_S2_results
+A/evt/hn3/2.0,alarmed,0.2478260869565217,S2,s7_S2_results
+A/evt/hn3/2.0,tta_median,34.0,S2,s7_S2_results
+A/evt/hn3/2.0,tta_q75,46.0,S2,s7_S2_results
+A/evt/hn3/2.0,within10,0.0152173913043478,S2,s7_S2_results
+A/evt/hn3/2.0,within30,0.1065217391304347,S2,s7_S2_results
+A/evt/hn3/2.0,within30_of_alarmed,0.4298245614035088,S2,s7_S2_results
+A/evt/hn3/2.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/hn3/2.0,n_patients,79.0,S2,s7_S2_results
+A/evt/hn3/6.0,se_pooled,0.3282608695652174,S2,s7_S2_results
+A/evt/hn3/6.0,se_pw,0.474058835695989,S2,s7_S2_results
+A/evt/hn3/6.0,comp,0.8734177215189873,S2,s7_S2_results
+A/evt/hn3/6.0,rate_median,1.2343915192730806,S2,s7_S2_results
+A/evt/hn3/6.0,alarmed,0.3282608695652174,S2,s7_S2_results
+A/evt/hn3/6.0,tta_median,31.0,S2,s7_S2_results
+A/evt/hn3/6.0,tta_q75,43.5,S2,s7_S2_results
+A/evt/hn3/6.0,within10,0.0391304347826087,S2,s7_S2_results
+A/evt/hn3/6.0,within30,0.1608695652173913,S2,s7_S2_results
+A/evt/hn3/6.0,within30_of_alarmed,0.4900662251655629,S2,s7_S2_results
+A/evt/hn3/6.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/hn3/6.0,n_patients,79.0,S2,s7_S2_results
+A/evt/full/1.0,se_pooled,0.258695652173913,S2,s7_S2_results
+A/evt/full/1.0,se_pw,0.3564039107122969,S2,s7_S2_results
+A/evt/full/1.0,comp,0.7468354430379747,S2,s7_S2_results
+A/evt/full/1.0,rate_median,0.2569501445344563,S2,s7_S2_results
+A/evt/full/1.0,alarmed,0.258695652173913,S2,s7_S2_results
+A/evt/full/1.0,tta_median,32.0,S2,s7_S2_results
+A/evt/full/1.0,tta_q75,44.0,S2,s7_S2_results
+A/evt/full/1.0,within10,0.0217391304347826,S2,s7_S2_results
+A/evt/full/1.0,within30,0.1217391304347826,S2,s7_S2_results
+A/evt/full/1.0,within30_of_alarmed,0.4705882352941176,S2,s7_S2_results
+A/evt/full/1.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/full/1.0,n_patients,79.0,S2,s7_S2_results
+A/evt/full/2.0,se_pooled,0.2804347826086956,S2,s7_S2_results
+A/evt/full/2.0,se_pw,0.394130590425278,S2,s7_S2_results
+A/evt/full/2.0,comp,0.759493670886076,S2,s7_S2_results
+A/evt/full/2.0,rate_median,0.4937566077092322,S2,s7_S2_results
+A/evt/full/2.0,alarmed,0.2804347826086956,S2,s7_S2_results
+A/evt/full/2.0,tta_median,31.0,S2,s7_S2_results
+A/evt/full/2.0,tta_q75,45.0,S2,s7_S2_results
+A/evt/full/2.0,within10,0.0326086956521739,S2,s7_S2_results
+A/evt/full/2.0,within30,0.1391304347826087,S2,s7_S2_results
+A/evt/full/2.0,within30_of_alarmed,0.4961240310077519,S2,s7_S2_results
+A/evt/full/2.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/full/2.0,n_patients,79.0,S2,s7_S2_results
+A/evt/full/6.0,se_pooled,0.3413043478260869,S2,s7_S2_results
+A/evt/full/6.0,se_pw,0.5005913798864016,S2,s7_S2_results
+A/evt/full/6.0,comp,0.8481012658227848,S2,s7_S2_results
+A/evt/full/6.0,rate_median,1.8439211780607527,S2,s7_S2_results
+A/evt/full/6.0,alarmed,0.3413043478260869,S2,s7_S2_results
+A/evt/full/6.0,tta_median,29.0,S2,s7_S2_results
+A/evt/full/6.0,tta_q75,42.0,S2,s7_S2_results
+A/evt/full/6.0,within10,0.0543478260869565,S2,s7_S2_results
+A/evt/full/6.0,within30,0.1782608695652174,S2,s7_S2_results
+A/evt/full/6.0,within30_of_alarmed,0.5222929936305732,S2,s7_S2_results
+A/evt/full/6.0,n_seizures,460.0,S2,s7_S2_results
+A/evt/full/6.0,n_patients,79.0,S2,s7_S2_results
+VAR/b0/base/2.0,se_pooled,0.3247863247863248,S3,s7_S3_results
+VAR/b0/base/2.0,se_pw,0.4168779217021404,S3,s7_S3_results
+VAR/b0/base/2.0,comp,0.6770833333333334,S3,s7_S3_results
+VAR/b0/base/2.0,rate_median,1.178014020310789,S3,s7_S3_results
+VAR/b0/base/2.0,alarmed,0.3247863247863248,S3,s7_S3_results
+VAR/b0/base/2.0,tta_median,24.0,S3,s7_S3_results
+VAR/b0/base/2.0,tta_q75,37.5,S3,s7_S3_results
+VAR/b0/base/2.0,within10,0.0698005698005698,S3,s7_S3_results
+VAR/b0/base/2.0,within30,0.2065527065527065,S3,s7_S3_results
+VAR/b0/base/2.0,within30_of_alarmed,0.6359649122807017,S3,s7_S3_results
+VAR/b0/base/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/base/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/base/6.0,se_pooled,0.4472934472934473,S3,s7_S3_results
+VAR/b0/base/6.0,se_pw,0.5513689442791005,S3,s7_S3_results
+VAR/b0/base/6.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/base/6.0,rate_median,4.0023496650984605,S3,s7_S3_results
+VAR/b0/base/6.0,alarmed,0.4472934472934473,S3,s7_S3_results
+VAR/b0/base/6.0,tta_median,18.0,S3,s7_S3_results
+VAR/b0/base/6.0,tta_q75,34.0,S3,s7_S3_results
+VAR/b0/base/6.0,within10,0.1467236467236467,S3,s7_S3_results
+VAR/b0/base/6.0,within30,0.3176638176638177,S3,s7_S3_results
+VAR/b0/base/6.0,within30_of_alarmed,0.7101910828025477,S3,s7_S3_results
+VAR/b0/base/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/base/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/base/24.0,se_pooled,0.6709401709401709,S3,s7_S3_results
+VAR/b0/base/24.0,se_pw,0.7022673066227755,S3,s7_S3_results
+VAR/b0/base/24.0,comp,0.6458333333333334,S3,s7_S3_results
+VAR/b0/base/24.0,rate_median,18.02200797973683,S3,s7_S3_results
+VAR/b0/base/24.0,alarmed,0.6709401709401709,S3,s7_S3_results
+VAR/b0/base/24.0,tta_median,11.0,S3,s7_S3_results
+VAR/b0/base/24.0,tta_q75,25.0,S3,s7_S3_results
+VAR/b0/base/24.0,within10,0.3319088319088319,S3,s7_S3_results
+VAR/b0/base/24.0,within30,0.5299145299145299,S3,s7_S3_results
+VAR/b0/base/24.0,within30_of_alarmed,0.7898089171974523,S3,s7_S3_results
+VAR/b0/base/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/base/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset/2.0,se_pooled,0.3176638176638177,S3,s7_S3_results
+VAR/b0/onset/2.0,se_pw,0.4186309776739463,S3,s7_S3_results
+VAR/b0/onset/2.0,comp,0.7291666666666666,S3,s7_S3_results
+VAR/b0/onset/2.0,rate_median,0.9980824385942976,S3,s7_S3_results
+VAR/b0/onset/2.0,alarmed,0.3176638176638177,S3,s7_S3_results
+VAR/b0/onset/2.0,tta_median,24.0,S3,s7_S3_results
+VAR/b0/onset/2.0,tta_q75,42.0,S3,s7_S3_results
+VAR/b0/onset/2.0,within10,0.0683760683760683,S3,s7_S3_results
+VAR/b0/onset/2.0,within30,0.1951566951566951,S3,s7_S3_results
+VAR/b0/onset/2.0,within30_of_alarmed,0.6143497757847534,S3,s7_S3_results
+VAR/b0/onset/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset/6.0,se_pooled,0.443019943019943,S3,s7_S3_results
+VAR/b0/onset/6.0,se_pw,0.5487602024711399,S3,s7_S3_results
+VAR/b0/onset/6.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/onset/6.0,rate_median,3.6757249571940176,S3,s7_S3_results
+VAR/b0/onset/6.0,alarmed,0.443019943019943,S3,s7_S3_results
+VAR/b0/onset/6.0,tta_median,20.0,S3,s7_S3_results
+VAR/b0/onset/6.0,tta_q75,35.5,S3,s7_S3_results
+VAR/b0/onset/6.0,within10,0.141025641025641,S3,s7_S3_results
+VAR/b0/onset/6.0,within30,0.3091168091168091,S3,s7_S3_results
+VAR/b0/onset/6.0,within30_of_alarmed,0.6977491961414791,S3,s7_S3_results
+VAR/b0/onset/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset/24.0,se_pooled,0.6253561253561254,S3,s7_S3_results
+VAR/b0/onset/24.0,se_pw,0.6883912318873255,S3,s7_S3_results
+VAR/b0/onset/24.0,comp,0.6041666666666666,S3,s7_S3_results
+VAR/b0/onset/24.0,rate_median,20.245947808018613,S3,s7_S3_results
+VAR/b0/onset/24.0,alarmed,0.6253561253561254,S3,s7_S3_results
+VAR/b0/onset/24.0,tta_median,11.0,S3,s7_S3_results
+VAR/b0/onset/24.0,tta_q75,23.5,S3,s7_S3_results
+VAR/b0/onset/24.0,within10,0.2962962962962963,S3,s7_S3_results
+VAR/b0/onset/24.0,within30,0.5028490028490028,S3,s7_S3_results
+VAR/b0/onset/24.0,within30_of_alarmed,0.8041002277904328,S3,s7_S3_results
+VAR/b0/onset/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3/2.0,se_pooled,0.2478632478632478,S3,s7_S3_results
+VAR/b0/hn3/2.0,se_pw,0.3576368076368076,S3,s7_S3_results
+VAR/b0/hn3/2.0,comp,0.7604166666666666,S3,s7_S3_results
+VAR/b0/hn3/2.0,rate_median,0.8511696144117235,S3,s7_S3_results
+VAR/b0/hn3/2.0,alarmed,0.2478632478632478,S3,s7_S3_results
+VAR/b0/hn3/2.0,tta_median,29.0,S3,s7_S3_results
+VAR/b0/hn3/2.0,tta_q75,43.75,S3,s7_S3_results
+VAR/b0/hn3/2.0,within10,0.0341880341880341,S3,s7_S3_results
+VAR/b0/hn3/2.0,within30,0.1324786324786324,S3,s7_S3_results
+VAR/b0/hn3/2.0,within30_of_alarmed,0.5344827586206896,S3,s7_S3_results
+VAR/b0/hn3/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3/6.0,se_pooled,0.3461538461538461,S3,s7_S3_results
+VAR/b0/hn3/6.0,se_pw,0.4627596903964091,S3,s7_S3_results
+VAR/b0/hn3/6.0,comp,0.7395833333333334,S3,s7_S3_results
+VAR/b0/hn3/6.0,rate_median,3.0265145596720053,S3,s7_S3_results
+VAR/b0/hn3/6.0,alarmed,0.3461538461538461,S3,s7_S3_results
+VAR/b0/hn3/6.0,tta_median,27.0,S3,s7_S3_results
+VAR/b0/hn3/6.0,tta_q75,42.5,S3,s7_S3_results
+VAR/b0/hn3/6.0,within10,0.0698005698005698,S3,s7_S3_results
+VAR/b0/hn3/6.0,within30,0.2022792022792023,S3,s7_S3_results
+VAR/b0/hn3/6.0,within30_of_alarmed,0.5843621399176955,S3,s7_S3_results
+VAR/b0/hn3/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3/24.0,se_pooled,0.584045584045584,S3,s7_S3_results
+VAR/b0/hn3/24.0,se_pw,0.6752738320707071,S3,s7_S3_results
+VAR/b0/hn3/24.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/hn3/24.0,rate_median,15.199105726915054,S3,s7_S3_results
+VAR/b0/hn3/24.0,alarmed,0.584045584045584,S3,s7_S3_results
+VAR/b0/hn3/24.0,tta_median,16.0,S3,s7_S3_results
+VAR/b0/hn3/24.0,tta_q75,34.0,S3,s7_S3_results
+VAR/b0/hn3/24.0,within10,0.2336182336182336,S3,s7_S3_results
+VAR/b0/hn3/24.0,within30,0.405982905982906,S3,s7_S3_results
+VAR/b0/hn3/24.0,within30_of_alarmed,0.6951219512195121,S3,s7_S3_results
+VAR/b0/hn3/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset10/2.0,se_pooled,0.3347578347578347,S3,s7_S3_results
+VAR/b0/onset10/2.0,se_pw,0.4066906697180134,S3,s7_S3_results
+VAR/b0/onset10/2.0,comp,0.6770833333333334,S3,s7_S3_results
+VAR/b0/onset10/2.0,rate_median,1.0112005659866476,S3,s7_S3_results
+VAR/b0/onset10/2.0,alarmed,0.3347578347578347,S3,s7_S3_results
+VAR/b0/onset10/2.0,tta_median,25.0,S3,s7_S3_results
+VAR/b0/onset10/2.0,tta_q75,42.0,S3,s7_S3_results
+VAR/b0/onset10/2.0,within10,0.0712250712250712,S3,s7_S3_results
+VAR/b0/onset10/2.0,within30,0.2065527065527065,S3,s7_S3_results
+VAR/b0/onset10/2.0,within30_of_alarmed,0.6170212765957447,S3,s7_S3_results
+VAR/b0/onset10/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset10/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset10/6.0,se_pooled,0.4444444444444444,S3,s7_S3_results
+VAR/b0/onset10/6.0,se_pw,0.5271818632756132,S3,s7_S3_results
+VAR/b0/onset10/6.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/onset10/6.0,rate_median,3.597364833370583,S3,s7_S3_results
+VAR/b0/onset10/6.0,alarmed,0.4444444444444444,S3,s7_S3_results
+VAR/b0/onset10/6.0,tta_median,18.0,S3,s7_S3_results
+VAR/b0/onset10/6.0,tta_q75,36.0,S3,s7_S3_results
+VAR/b0/onset10/6.0,within10,0.1552706552706552,S3,s7_S3_results
+VAR/b0/onset10/6.0,within30,0.3133903133903133,S3,s7_S3_results
+VAR/b0/onset10/6.0,within30_of_alarmed,0.7051282051282052,S3,s7_S3_results
+VAR/b0/onset10/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset10/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset10/24.0,se_pooled,0.6111111111111112,S3,s7_S3_results
+VAR/b0/onset10/24.0,se_pw,0.673304482699014,S3,s7_S3_results
+VAR/b0/onset10/24.0,comp,0.6041666666666666,S3,s7_S3_results
+VAR/b0/onset10/24.0,rate_median,19.31374701022535,S3,s7_S3_results
+VAR/b0/onset10/24.0,alarmed,0.6111111111111112,S3,s7_S3_results
+VAR/b0/onset10/24.0,tta_median,11.0,S3,s7_S3_results
+VAR/b0/onset10/24.0,tta_q75,24.0,S3,s7_S3_results
+VAR/b0/onset10/24.0,within10,0.2948717948717949,S3,s7_S3_results
+VAR/b0/onset10/24.0,within30,0.4871794871794871,S3,s7_S3_results
+VAR/b0/onset10/24.0,within30_of_alarmed,0.7972027972027972,S3,s7_S3_results
+VAR/b0/onset10/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset10/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset40/2.0,se_pooled,0.3333333333333333,S3,s7_S3_results
+VAR/b0/onset40/2.0,se_pw,0.422043488195832,S3,s7_S3_results
+VAR/b0/onset40/2.0,comp,0.6770833333333334,S3,s7_S3_results
+VAR/b0/onset40/2.0,rate_median,1.1132372811311575,S3,s7_S3_results
+VAR/b0/onset40/2.0,alarmed,0.3333333333333333,S3,s7_S3_results
+VAR/b0/onset40/2.0,tta_median,23.5,S3,s7_S3_results
+VAR/b0/onset40/2.0,tta_q75,39.75,S3,s7_S3_results
+VAR/b0/onset40/2.0,within10,0.0811965811965812,S3,s7_S3_results
+VAR/b0/onset40/2.0,within30,0.2094017094017094,S3,s7_S3_results
+VAR/b0/onset40/2.0,within30_of_alarmed,0.6282051282051282,S3,s7_S3_results
+VAR/b0/onset40/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset40/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset40/6.0,se_pooled,0.443019943019943,S3,s7_S3_results
+VAR/b0/onset40/6.0,se_pw,0.5180325577200576,S3,s7_S3_results
+VAR/b0/onset40/6.0,comp,0.65625,S3,s7_S3_results
+VAR/b0/onset40/6.0,rate_median,4.065388063955258,S3,s7_S3_results
+VAR/b0/onset40/6.0,alarmed,0.443019943019943,S3,s7_S3_results
+VAR/b0/onset40/6.0,tta_median,18.0,S3,s7_S3_results
+VAR/b0/onset40/6.0,tta_q75,37.5,S3,s7_S3_results
+VAR/b0/onset40/6.0,within10,0.1481481481481481,S3,s7_S3_results
+VAR/b0/onset40/6.0,within30,0.3048433048433048,S3,s7_S3_results
+VAR/b0/onset40/6.0,within30_of_alarmed,0.6881028938906752,S3,s7_S3_results
+VAR/b0/onset40/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset40/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset40/24.0,se_pooled,0.6296296296296297,S3,s7_S3_results
+VAR/b0/onset40/24.0,se_pw,0.6967294034090908,S3,s7_S3_results
+VAR/b0/onset40/24.0,comp,0.59375,S3,s7_S3_results
+VAR/b0/onset40/24.0,rate_median,19.90505421873153,S3,s7_S3_results
+VAR/b0/onset40/24.0,alarmed,0.6296296296296297,S3,s7_S3_results
+VAR/b0/onset40/24.0,tta_median,11.0,S3,s7_S3_results
+VAR/b0/onset40/24.0,tta_q75,23.0,S3,s7_S3_results
+VAR/b0/onset40/24.0,within10,0.2991452991452991,S3,s7_S3_results
+VAR/b0/onset40/24.0,within30,0.5128205128205128,S3,s7_S3_results
+VAR/b0/onset40/24.0,within30_of_alarmed,0.8144796380090498,S3,s7_S3_results
+VAR/b0/onset40/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset40/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,se_pooled,0.3034188034188034,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,se_pw,0.3668340369121619,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,comp,0.6979166666666666,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,rate_median,0.6673988618327458,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,alarmed,0.3034188034188034,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,tta_median,24.0,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,tta_q75,43.0,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,within10,0.0797720797720797,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,within30,0.178062678062678,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,within30_of_alarmed,0.5868544600938967,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset20x10/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,se_pooled,0.405982905982906,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,se_pw,0.4678637002465127,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,comp,0.65625,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,rate_median,3.2171906200882336,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,alarmed,0.405982905982906,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,tta_median,19.0,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,tta_q75,35.0,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,within10,0.1324786324786324,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,within30,0.2792022792022792,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,within30_of_alarmed,0.6877192982456141,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset20x10/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,se_pooled,0.6068376068376068,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,se_pw,0.6663265842953342,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,comp,0.5520833333333334,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,rate_median,20.151894523814452,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,alarmed,0.6068376068376068,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,tta_median,11.0,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,tta_q75,24.0,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,within10,0.2977207977207977,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,within30,0.4857549857549857,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,within30_of_alarmed,0.8004694835680751,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/onset20x10/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,se_pooled,0.2891737891737891,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,se_pw,0.4125587382813946,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,comp,0.7395833333333334,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,rate_median,0.7101224808884559,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,alarmed,0.2891737891737891,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,tta_median,29.0,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,tta_q75,45.0,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,within10,0.0356125356125356,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,within30,0.1652421652421652,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,within30_of_alarmed,0.5714285714285714,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn1_f002/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,se_pooled,0.4116809116809117,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,se_pw,0.5553028330176767,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,comp,0.7291666666666666,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,rate_median,2.742843296100033,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,alarmed,0.4116809116809117,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,tta_median,23.0,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,tta_q75,39.0,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,within10,0.1096866096866096,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,within30,0.2735042735042735,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,within30_of_alarmed,0.6643598615916955,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn1_f002/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,se_pooled,0.6310541310541311,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,se_pw,0.7298362343674843,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,rate_median,15.522173568225991,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,alarmed,0.6310541310541311,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,tta_median,14.0,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,tta_q75,30.0,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,within10,0.2806267806267806,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,within30,0.4757834757834758,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,within30_of_alarmed,0.7539503386004515,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn1_f002/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,se_pooled,0.3076923076923077,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,se_pw,0.4400438414305602,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,comp,0.6979166666666666,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,rate_median,1.216122466886147,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,alarmed,0.3076923076923077,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,tta_median,28.5,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,tta_q75,43.25,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,within10,0.047008547008547,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,within30,0.1666666666666666,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,within30_of_alarmed,0.5416666666666666,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn1_f01/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,se_pooled,0.3903133903133903,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,se_pw,0.5270878304276742,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,comp,0.6979166666666666,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,rate_median,3.2746136944873454,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,alarmed,0.3903133903133903,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,tta_median,23.0,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,tta_q75,38.0,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,within10,0.1011396011396011,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,within30,0.2564102564102564,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,within30_of_alarmed,0.656934306569343,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn1_f01/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,se_pooled,0.6025641025641025,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,se_pw,0.6911027405753968,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,rate_median,15.957531544979176,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,alarmed,0.6025641025641025,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,tta_median,15.0,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,tta_q75,33.0,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,within10,0.2421652421652421,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,within30,0.4373219373219373,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,within30_of_alarmed,0.7257683215130024,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn1_f01/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,se_pooled,0.2635327635327635,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,se_pw,0.3970231909294409,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,comp,0.7395833333333334,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,rate_median,1.036181275576229,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,alarmed,0.2635327635327635,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,tta_median,31.0,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,tta_q75,45.0,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,within10,0.0413105413105413,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,within30,0.131054131054131,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,within30_of_alarmed,0.4972972972972973,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3_f002/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,se_pooled,0.3660968660968661,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,se_pw,0.5151861405377031,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,comp,0.75,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,rate_median,2.9445151309784388,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,alarmed,0.3660968660968661,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,tta_median,23.0,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,tta_q75,41.0,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,within10,0.0954415954415954,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,within30,0.2236467236467236,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,within30_of_alarmed,0.6108949416342413,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3_f002/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,se_pooled,0.5683760683760684,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,se_pw,0.6860163577741702,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,rate_median,15.510010983564172,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,alarmed,0.5683760683760684,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,tta_median,16.0,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,tta_q75,34.5,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,within10,0.2193732193732193,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,within30,0.4002849002849002,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,within30_of_alarmed,0.7042606516290727,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3_f002/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,se_pooled,0.2507122507122507,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,se_pw,0.3844197259626947,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,comp,0.75,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,rate_median,0.8602751754597782,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,alarmed,0.2507122507122507,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,tta_median,29.0,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,tta_q75,47.0,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,within10,0.0341880341880341,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,within30,0.1396011396011396,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,within30_of_alarmed,0.5568181818181818,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3_f01/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,se_pooled,0.3632478632478632,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,se_pw,0.4829383933485496,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,comp,0.6875,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,rate_median,3.380138754264173,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,alarmed,0.3632478632478632,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,tta_median,24.0,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,tta_q75,45.5,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,within10,0.0783475783475783,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,within30,0.225071225071225,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,within30_of_alarmed,0.6196078431372549,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3_f01/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,se_pooled,0.5598290598290598,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,se_pw,0.6619357544943482,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,comp,0.6770833333333334,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,rate_median,15.785895766856406,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,alarmed,0.5598290598290598,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,tta_median,16.0,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,tta_q75,34.0,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,within10,0.2321937321937321,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,within30,0.4017094017094017,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,within30_of_alarmed,0.7175572519083969,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn3_f01/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn10/2.0,se_pooled,0.2094017094017094,S3,s7_S3_results
+VAR/b0/hn10/2.0,se_pw,0.3141866445186758,S3,s7_S3_results
+VAR/b0/hn10/2.0,comp,0.7291666666666666,S3,s7_S3_results
+VAR/b0/hn10/2.0,rate_median,0.810355517341405,S3,s7_S3_results
+VAR/b0/hn10/2.0,alarmed,0.2094017094017094,S3,s7_S3_results
+VAR/b0/hn10/2.0,tta_median,33.0,S3,s7_S3_results
+VAR/b0/hn10/2.0,tta_q75,50.5,S3,s7_S3_results
+VAR/b0/hn10/2.0,within10,0.0227920227920227,S3,s7_S3_results
+VAR/b0/hn10/2.0,within30,0.0954415954415954,S3,s7_S3_results
+VAR/b0/hn10/2.0,within30_of_alarmed,0.4557823129251701,S3,s7_S3_results
+VAR/b0/hn10/2.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn10/2.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn10/6.0,se_pooled,0.2991452991452991,S3,s7_S3_results
+VAR/b0/hn10/6.0,se_pw,0.3992090714551652,S3,s7_S3_results
+VAR/b0/hn10/6.0,comp,0.6979166666666666,S3,s7_S3_results
+VAR/b0/hn10/6.0,rate_median,2.4305639828670538,S3,s7_S3_results
+VAR/b0/hn10/6.0,alarmed,0.2991452991452991,S3,s7_S3_results
+VAR/b0/hn10/6.0,tta_median,27.0,S3,s7_S3_results
+VAR/b0/hn10/6.0,tta_q75,48.5,S3,s7_S3_results
+VAR/b0/hn10/6.0,within10,0.0612535612535612,S3,s7_S3_results
+VAR/b0/hn10/6.0,within30,0.1666666666666666,S3,s7_S3_results
+VAR/b0/hn10/6.0,within30_of_alarmed,0.5571428571428572,S3,s7_S3_results
+VAR/b0/hn10/6.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn10/6.0,n_patients,96.0,S3,s7_S3_results
+VAR/b0/hn10/24.0,se_pooled,0.4558404558404558,S3,s7_S3_results
+VAR/b0/hn10/24.0,se_pw,0.5970473898208273,S3,s7_S3_results
+VAR/b0/hn10/24.0,comp,0.7083333333333334,S3,s7_S3_results
+VAR/b0/hn10/24.0,rate_median,14.120604554258442,S3,s7_S3_results
+VAR/b0/hn10/24.0,alarmed,0.4558404558404558,S3,s7_S3_results
+VAR/b0/hn10/24.0,tta_median,20.0,S3,s7_S3_results
+VAR/b0/hn10/24.0,tta_q75,38.25,S3,s7_S3_results
+VAR/b0/hn10/24.0,within10,0.1566951566951566,S3,s7_S3_results
+VAR/b0/hn10/24.0,within30,0.3005698005698006,S3,s7_S3_results
+VAR/b0/hn10/24.0,within30_of_alarmed,0.659375,S3,s7_S3_results
+VAR/b0/hn10/24.0,n_seizures,702.0,S3,s7_S3_results
+VAR/b0/hn10/24.0,n_patients,96.0,S3,s7_S3_results
+VAR/evt/base/1.0,se_pooled,0.3326086956521739,S3,s7_S3_results
+VAR/evt/base/1.0,se_pw,0.4161382909328114,S3,s7_S3_results
+VAR/evt/base/1.0,comp,0.6962025316455697,S3,s7_S3_results
+VAR/evt/base/1.0,rate_median,0.36067777364965,S3,s7_S3_results
+VAR/evt/base/1.0,alarmed,0.3326086956521739,S3,s7_S3_results
+VAR/evt/base/1.0,tta_median,29.0,S3,s7_S3_results
+VAR/evt/base/1.0,tta_q75,42.0,S3,s7_S3_results
+VAR/evt/base/1.0,within10,0.0478260869565217,S3,s7_S3_results
+VAR/evt/base/1.0,within30,0.1739130434782608,S3,s7_S3_results
+VAR/evt/base/1.0,within30_of_alarmed,0.5228758169934641,S3,s7_S3_results
+VAR/evt/base/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/base/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/base/2.0,se_pooled,0.3565217391304348,S3,s7_S3_results
+VAR/evt/base/2.0,se_pw,0.4397553816046967,S3,s7_S3_results
+VAR/evt/base/2.0,comp,0.759493670886076,S3,s7_S3_results
+VAR/evt/base/2.0,rate_median,0.5397773418464884,S3,s7_S3_results
+VAR/evt/base/2.0,alarmed,0.3565217391304348,S3,s7_S3_results
+VAR/evt/base/2.0,tta_median,27.5,S3,s7_S3_results
+VAR/evt/base/2.0,tta_q75,41.0,S3,s7_S3_results
+VAR/evt/base/2.0,within10,0.0630434782608695,S3,s7_S3_results
+VAR/evt/base/2.0,within30,0.1956521739130435,S3,s7_S3_results
+VAR/evt/base/2.0,within30_of_alarmed,0.5487804878048781,S3,s7_S3_results
+VAR/evt/base/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/base/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/base/6.0,se_pooled,0.4130434782608695,S3,s7_S3_results
+VAR/evt/base/6.0,se_pw,0.5298140900195695,S3,s7_S3_results
+VAR/evt/base/6.0,comp,0.8481012658227848,S3,s7_S3_results
+VAR/evt/base/6.0,rate_median,1.8489588906246657,S3,s7_S3_results
+VAR/evt/base/6.0,alarmed,0.4130434782608695,S3,s7_S3_results
+VAR/evt/base/6.0,tta_median,23.0,S3,s7_S3_results
+VAR/evt/base/6.0,tta_q75,36.75,S3,s7_S3_results
+VAR/evt/base/6.0,within10,0.0826086956521739,S3,s7_S3_results
+VAR/evt/base/6.0,within30,0.2652173913043478,S3,s7_S3_results
+VAR/evt/base/6.0,within30_of_alarmed,0.6421052631578947,S3,s7_S3_results
+VAR/evt/base/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/base/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset/1.0,se_pooled,0.35,S3,s7_S3_results
+VAR/evt/onset/1.0,se_pw,0.4591291585127201,S3,s7_S3_results
+VAR/evt/onset/1.0,comp,0.6329113924050633,S3,s7_S3_results
+VAR/evt/onset/1.0,rate_median,0.5139002890689126,S3,s7_S3_results
+VAR/evt/onset/1.0,alarmed,0.35,S3,s7_S3_results
+VAR/evt/onset/1.0,tta_median,28.0,S3,s7_S3_results
+VAR/evt/onset/1.0,tta_q75,41.0,S3,s7_S3_results
+VAR/evt/onset/1.0,within10,0.067391304347826,S3,s7_S3_results
+VAR/evt/onset/1.0,within30,0.1934782608695652,S3,s7_S3_results
+VAR/evt/onset/1.0,within30_of_alarmed,0.5527950310559007,S3,s7_S3_results
+VAR/evt/onset/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset/2.0,se_pooled,0.3717391304347826,S3,s7_S3_results
+VAR/evt/onset/2.0,se_pw,0.4985369831193419,S3,s7_S3_results
+VAR/evt/onset/2.0,comp,0.7215189873417721,S3,s7_S3_results
+VAR/evt/onset/2.0,rate_median,0.7708504336033689,S3,s7_S3_results
+VAR/evt/onset/2.0,alarmed,0.3717391304347826,S3,s7_S3_results
+VAR/evt/onset/2.0,tta_median,29.0,S3,s7_S3_results
+VAR/evt/onset/2.0,tta_q75,40.5,S3,s7_S3_results
+VAR/evt/onset/2.0,within10,0.067391304347826,S3,s7_S3_results
+VAR/evt/onset/2.0,within30,0.2021739130434782,S3,s7_S3_results
+VAR/evt/onset/2.0,within30_of_alarmed,0.543859649122807,S3,s7_S3_results
+VAR/evt/onset/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset/6.0,se_pooled,0.4195652173913043,S3,s7_S3_results
+VAR/evt/onset/6.0,se_pw,0.5462310470462827,S3,s7_S3_results
+VAR/evt/onset/6.0,comp,0.810126582278481,S3,s7_S3_results
+VAR/evt/onset/6.0,rate_median,1.768035393449265,S3,s7_S3_results
+VAR/evt/onset/6.0,alarmed,0.4195652173913043,S3,s7_S3_results
+VAR/evt/onset/6.0,tta_median,23.0,S3,s7_S3_results
+VAR/evt/onset/6.0,tta_q75,37.0,S3,s7_S3_results
+VAR/evt/onset/6.0,within10,0.0847826086956521,S3,s7_S3_results
+VAR/evt/onset/6.0,within30,0.2630434782608695,S3,s7_S3_results
+VAR/evt/onset/6.0,within30_of_alarmed,0.6269430051813472,S3,s7_S3_results
+VAR/evt/onset/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3/1.0,se_pooled,0.2152173913043478,S3,s7_S3_results
+VAR/evt/hn3/1.0,se_pw,0.3082010405231253,S3,s7_S3_results
+VAR/evt/hn3/1.0,comp,0.7974683544303798,S3,s7_S3_results
+VAR/evt/hn3/1.0,rate_median,0.2734384889991645,S3,s7_S3_results
+VAR/evt/hn3/1.0,alarmed,0.2152173913043478,S3,s7_S3_results
+VAR/evt/hn3/1.0,tta_median,34.0,S3,s7_S3_results
+VAR/evt/hn3/1.0,tta_q75,47.0,S3,s7_S3_results
+VAR/evt/hn3/1.0,within10,0.0043478260869565,S3,s7_S3_results
+VAR/evt/hn3/1.0,within30,0.0913043478260869,S3,s7_S3_results
+VAR/evt/hn3/1.0,within30_of_alarmed,0.4242424242424242,S3,s7_S3_results
+VAR/evt/hn3/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3/2.0,se_pooled,0.2478260869565217,S3,s7_S3_results
+VAR/evt/hn3/2.0,se_pw,0.3607124560482395,S3,s7_S3_results
+VAR/evt/hn3/2.0,comp,0.8481012658227848,S3,s7_S3_results
+VAR/evt/hn3/2.0,rate_median,0.4697209400942704,S3,s7_S3_results
+VAR/evt/hn3/2.0,alarmed,0.2478260869565217,S3,s7_S3_results
+VAR/evt/hn3/2.0,tta_median,34.0,S3,s7_S3_results
+VAR/evt/hn3/2.0,tta_q75,46.0,S3,s7_S3_results
+VAR/evt/hn3/2.0,within10,0.0152173913043478,S3,s7_S3_results
+VAR/evt/hn3/2.0,within30,0.1065217391304347,S3,s7_S3_results
+VAR/evt/hn3/2.0,within30_of_alarmed,0.4298245614035088,S3,s7_S3_results
+VAR/evt/hn3/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3/6.0,se_pooled,0.3282608695652174,S3,s7_S3_results
+VAR/evt/hn3/6.0,se_pw,0.474058835695989,S3,s7_S3_results
+VAR/evt/hn3/6.0,comp,0.8734177215189873,S3,s7_S3_results
+VAR/evt/hn3/6.0,rate_median,1.2343915192730806,S3,s7_S3_results
+VAR/evt/hn3/6.0,alarmed,0.3282608695652174,S3,s7_S3_results
+VAR/evt/hn3/6.0,tta_median,31.0,S3,s7_S3_results
+VAR/evt/hn3/6.0,tta_q75,43.5,S3,s7_S3_results
+VAR/evt/hn3/6.0,within10,0.0391304347826087,S3,s7_S3_results
+VAR/evt/hn3/6.0,within30,0.1608695652173913,S3,s7_S3_results
+VAR/evt/hn3/6.0,within30_of_alarmed,0.4900662251655629,S3,s7_S3_results
+VAR/evt/hn3/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset10/1.0,se_pooled,0.3565217391304348,S3,s7_S3_results
+VAR/evt/onset10/1.0,se_pw,0.4068191653540801,S3,s7_S3_results
+VAR/evt/onset10/1.0,comp,0.6582278481012658,S3,s7_S3_results
+VAR/evt/onset10/1.0,rate_median,0.3279646830623702,S3,s7_S3_results
+VAR/evt/onset10/1.0,alarmed,0.3565217391304348,S3,s7_S3_results
+VAR/evt/onset10/1.0,tta_median,27.0,S3,s7_S3_results
+VAR/evt/onset10/1.0,tta_q75,40.0,S3,s7_S3_results
+VAR/evt/onset10/1.0,within10,0.0652173913043478,S3,s7_S3_results
+VAR/evt/onset10/1.0,within30,0.2065217391304347,S3,s7_S3_results
+VAR/evt/onset10/1.0,within30_of_alarmed,0.5792682926829268,S3,s7_S3_results
+VAR/evt/onset10/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset10/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset10/2.0,se_pooled,0.3760869565217391,S3,s7_S3_results
+VAR/evt/onset10/2.0,se_pw,0.4511440185830428,S3,s7_S3_results
+VAR/evt/onset10/2.0,comp,0.7468354430379747,S3,s7_S3_results
+VAR/evt/onset10/2.0,rate_median,0.7395835562498663,S3,s7_S3_results
+VAR/evt/onset10/2.0,alarmed,0.3760869565217391,S3,s7_S3_results
+VAR/evt/onset10/2.0,tta_median,27.0,S3,s7_S3_results
+VAR/evt/onset10/2.0,tta_q75,41.0,S3,s7_S3_results
+VAR/evt/onset10/2.0,within10,0.0695652173913043,S3,s7_S3_results
+VAR/evt/onset10/2.0,within30,0.217391304347826,S3,s7_S3_results
+VAR/evt/onset10/2.0,within30_of_alarmed,0.5780346820809249,S3,s7_S3_results
+VAR/evt/onset10/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset10/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset10/6.0,se_pooled,0.4260869565217391,S3,s7_S3_results
+VAR/evt/onset10/6.0,se_pw,0.5259870650565605,S3,s7_S3_results
+VAR/evt/onset10/6.0,comp,0.810126582278481,S3,s7_S3_results
+VAR/evt/onset10/6.0,rate_median,1.68273444347064,S3,s7_S3_results
+VAR/evt/onset10/6.0,alarmed,0.4260869565217391,S3,s7_S3_results
+VAR/evt/onset10/6.0,tta_median,23.0,S3,s7_S3_results
+VAR/evt/onset10/6.0,tta_q75,36.25,S3,s7_S3_results
+VAR/evt/onset10/6.0,within10,0.1021739130434782,S3,s7_S3_results
+VAR/evt/onset10/6.0,within30,0.2760869565217391,S3,s7_S3_results
+VAR/evt/onset10/6.0,within30_of_alarmed,0.6479591836734694,S3,s7_S3_results
+VAR/evt/onset10/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset10/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset40/1.0,se_pooled,0.3152173913043478,S3,s7_S3_results
+VAR/evt/onset40/1.0,se_pw,0.3827411579399551,S3,s7_S3_results
+VAR/evt/onset40/1.0,comp,0.6329113924050633,S3,s7_S3_results
+VAR/evt/onset40/1.0,rate_median,0.2984538432840976,S3,s7_S3_results
+VAR/evt/onset40/1.0,alarmed,0.3152173913043478,S3,s7_S3_results
+VAR/evt/onset40/1.0,tta_median,29.0,S3,s7_S3_results
+VAR/evt/onset40/1.0,tta_q75,44.0,S3,s7_S3_results
+VAR/evt/onset40/1.0,within10,0.0478260869565217,S3,s7_S3_results
+VAR/evt/onset40/1.0,within30,0.1695652173913043,S3,s7_S3_results
+VAR/evt/onset40/1.0,within30_of_alarmed,0.5379310344827586,S3,s7_S3_results
+VAR/evt/onset40/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset40/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset40/2.0,se_pooled,0.3369565217391304,S3,s7_S3_results
+VAR/evt/onset40/2.0,se_pw,0.4152623582008813,S3,s7_S3_results
+VAR/evt/onset40/2.0,comp,0.7341772151898734,S3,s7_S3_results
+VAR/evt/onset40/2.0,rate_median,0.526949759853625,S3,s7_S3_results
+VAR/evt/onset40/2.0,alarmed,0.3369565217391304,S3,s7_S3_results
+VAR/evt/onset40/2.0,tta_median,28.0,S3,s7_S3_results
+VAR/evt/onset40/2.0,tta_q75,43.0,S3,s7_S3_results
+VAR/evt/onset40/2.0,within10,0.0608695652173913,S3,s7_S3_results
+VAR/evt/onset40/2.0,within30,0.1869565217391304,S3,s7_S3_results
+VAR/evt/onset40/2.0,within30_of_alarmed,0.5548387096774193,S3,s7_S3_results
+VAR/evt/onset40/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset40/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset40/6.0,se_pooled,0.417391304347826,S3,s7_S3_results
+VAR/evt/onset40/6.0,se_pw,0.539312443320128,S3,s7_S3_results
+VAR/evt/onset40/6.0,comp,0.7974683544303798,S3,s7_S3_results
+VAR/evt/onset40/6.0,rate_median,1.3522131926864671,S3,s7_S3_results
+VAR/evt/onset40/6.0,alarmed,0.417391304347826,S3,s7_S3_results
+VAR/evt/onset40/6.0,tta_median,25.0,S3,s7_S3_results
+VAR/evt/onset40/6.0,tta_q75,38.25,S3,s7_S3_results
+VAR/evt/onset40/6.0,within10,0.1021739130434782,S3,s7_S3_results
+VAR/evt/onset40/6.0,within30,0.2543478260869565,S3,s7_S3_results
+VAR/evt/onset40/6.0,within30_of_alarmed,0.609375,S3,s7_S3_results
+VAR/evt/onset40/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset40/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,se_pooled,0.3173913043478261,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,se_pw,0.3989316341304313,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,comp,0.569620253164557,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,rate_median,0.5533507394021164,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,alarmed,0.3173913043478261,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,tta_median,30.0,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,tta_q75,42.0,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,within10,0.0608695652173913,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,within30,0.1608695652173913,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,within30_of_alarmed,0.5068493150684932,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset20x10/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,se_pooled,0.3326086956521739,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,se_pw,0.4181260242152324,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,comp,0.6708860759493671,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,rate_median,0.8641152153620483,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,alarmed,0.3326086956521739,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,tta_median,29.0,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,tta_q75,41.0,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,within10,0.0652173913043478,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,within30,0.1760869565217391,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,within30_of_alarmed,0.5294117647058824,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset20x10/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,se_pooled,0.3869565217391304,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,se_pw,0.4936582979332729,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,comp,0.7848101265822784,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,rate_median,1.8639914936896125,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,alarmed,0.3869565217391304,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,tta_median,24.5,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,tta_q75,37.75,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,within10,0.0891304347826087,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,within30,0.2369565217391304,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,within30_of_alarmed,0.6123595505617978,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/onset20x10/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,se_pooled,0.3108695652173913,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,se_pw,0.4173791227149062,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,comp,0.7215189873417721,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,rate_median,0.2882248153559776,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,alarmed,0.3108695652173913,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,tta_median,31.0,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,tta_q75,46.5,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,within10,0.0304347826086956,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,within30,0.1543478260869565,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,within30_of_alarmed,0.4965034965034965,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn1_f002/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,se_pooled,0.3282608695652174,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,se_pw,0.4527672505687874,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,comp,0.7974683544303798,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,rate_median,0.5373384952656374,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,alarmed,0.3282608695652174,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,tta_median,30.0,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,tta_q75,42.5,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,within10,0.0369565217391304,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,within30,0.1739130434782608,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,within30_of_alarmed,0.5298013245033113,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn1_f002/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,se_pooled,0.3891304347826086,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,se_pw,0.5097992140391071,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,comp,0.8481012658227848,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,rate_median,1.468950567433162,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,alarmed,0.3891304347826086,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,tta_median,28.0,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,tta_q75,42.5,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,within10,0.067391304347826,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,within30,0.2152173913043478,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,within30_of_alarmed,0.553072625698324,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn1_f002/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,se_pooled,0.2913043478260869,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,se_pw,0.4011741682974559,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,comp,0.7215189873417721,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,rate_median,0.3182531438548412,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,alarmed,0.2913043478260869,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,tta_median,32.5,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,tta_q75,45.0,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,within10,0.0239130434782608,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,within30,0.1347826086956521,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,within30_of_alarmed,0.4626865671641791,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn1_f01/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,se_pooled,0.3195652173913043,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,se_pw,0.4557939955133406,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,comp,0.7974683544303798,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,rate_median,0.5413228577335865,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,alarmed,0.3195652173913043,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,tta_median,31.0,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,tta_q75,45.0,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,within10,0.0282608695652173,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,within30,0.15,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,within30_of_alarmed,0.4693877551020408,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn1_f01/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,se_pooled,0.3934782608695652,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,se_pw,0.5394665330214945,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,comp,0.9113924050632912,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,rate_median,1.3522131926864671,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,alarmed,0.3934782608695652,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,tta_median,30.0,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,tta_q75,42.0,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,within10,0.0478260869565217,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,within30,0.2021739130434782,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,within30_of_alarmed,0.5138121546961326,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn1_f01/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,se_pooled,0.2543478260869565,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,se_pw,0.3900228310502283,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,comp,0.7974683544303798,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,rate_median,0.3974241030358785,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,alarmed,0.2543478260869565,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,tta_median,32.0,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,tta_q75,43.0,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,within10,0.0260869565217391,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,within30,0.1260869565217391,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,within30_of_alarmed,0.4957264957264957,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3_f002/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,se_pooled,0.2804347826086956,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,se_pw,0.4332611808505561,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,comp,0.810126582278481,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,rate_median,0.638437011612312,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,alarmed,0.2804347826086956,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,tta_median,30.0,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,tta_q75,43.0,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,within10,0.0413043478260869,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,within30,0.1413043478260869,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,within30_of_alarmed,0.5038759689922481,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3_f002/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,se_pooled,0.3347826086956522,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,se_pw,0.5096324757768126,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,comp,0.8734177215189873,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,rate_median,1.5591052468222404,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,alarmed,0.3347826086956522,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,tta_median,32.0,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,tta_q75,43.0,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,within10,0.0565217391304347,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,within30,0.1608695652173913,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,within30_of_alarmed,0.4805194805194805,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3_f002/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,se_pooled,0.2565217391304348,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,se_pw,0.4015669896424991,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,comp,0.7215189873417721,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,rate_median,0.1286468554479858,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,alarmed,0.2565217391304348,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,tta_median,32.0,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,tta_q75,46.75,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,within10,0.017391304347826,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,within30,0.1260869565217391,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,within30_of_alarmed,0.4915254237288136,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3_f01/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,se_pooled,0.2847826086956522,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,se_pw,0.4275030627018599,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,comp,0.7721518987341772,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,rate_median,0.5259105282539953,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,alarmed,0.2847826086956522,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,tta_median,31.0,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,tta_q75,46.5,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,within10,0.0239130434782608,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,within30,0.1391304347826087,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,within30_of_alarmed,0.4885496183206106,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3_f01/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,se_pooled,0.3478260869565217,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,se_pw,0.5289703753201915,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,comp,0.8607594936708861,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,rate_median,1.5739883845486806,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,alarmed,0.3478260869565217,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,tta_median,28.5,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,tta_q75,46.0,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,within10,0.0478260869565217,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,within30,0.1847826086956521,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,within30_of_alarmed,0.53125,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn3_f01/6.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn10/1.0,se_pooled,0.1760869565217391,S3,s7_S3_results
+VAR/evt/hn10/1.0,se_pw,0.2604776223887483,S3,s7_S3_results
+VAR/evt/hn10/1.0,comp,0.7721518987341772,S3,s7_S3_results
+VAR/evt/hn10/1.0,rate_median,0.2984538432840976,S3,s7_S3_results
+VAR/evt/hn10/1.0,alarmed,0.1760869565217391,S3,s7_S3_results
+VAR/evt/hn10/1.0,tta_median,35.0,S3,s7_S3_results
+VAR/evt/hn10/1.0,tta_q75,53.0,S3,s7_S3_results
+VAR/evt/hn10/1.0,within10,0.0043478260869565,S3,s7_S3_results
+VAR/evt/hn10/1.0,within30,0.0695652173913043,S3,s7_S3_results
+VAR/evt/hn10/1.0,within30_of_alarmed,0.3950617283950617,S3,s7_S3_results
+VAR/evt/hn10/1.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn10/1.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn10/2.0,se_pooled,0.2065217391304347,S3,s7_S3_results
+VAR/evt/hn10/2.0,se_pw,0.3022645697102764,S3,s7_S3_results
+VAR/evt/hn10/2.0,comp,0.8354430379746836,S3,s7_S3_results
+VAR/evt/hn10/2.0,rate_median,0.5760768102413655,S3,s7_S3_results
+VAR/evt/hn10/2.0,alarmed,0.2065217391304347,S3,s7_S3_results
+VAR/evt/hn10/2.0,tta_median,33.0,S3,s7_S3_results
+VAR/evt/hn10/2.0,tta_q75,53.0,S3,s7_S3_results
+VAR/evt/hn10/2.0,within10,0.0152173913043478,S3,s7_S3_results
+VAR/evt/hn10/2.0,within30,0.0913043478260869,S3,s7_S3_results
+VAR/evt/hn10/2.0,within30_of_alarmed,0.4421052631578947,S3,s7_S3_results
+VAR/evt/hn10/2.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn10/2.0,n_patients,79.0,S3,s7_S3_results
+VAR/evt/hn10/6.0,se_pooled,0.2695652173913043,S3,s7_S3_results
+VAR/evt/hn10/6.0,se_pw,0.3927566703259987,S3,s7_S3_results
+VAR/evt/hn10/6.0,comp,0.8987341772151899,S3,s7_S3_results
+VAR/evt/hn10/6.0,rate_median,1.504283028066021,S3,s7_S3_results
+VAR/evt/hn10/6.0,alarmed,0.2695652173913043,S3,s7_S3_results
+VAR/evt/hn10/6.0,tta_median,33.0,S3,s7_S3_results
+VAR/evt/hn10/6.0,tta_q75,48.5,S3,s7_S3_results
+VAR/evt/hn10/6.0,within10,0.0304347826086956,S3,s7_S3_results
+VAR/evt/hn10/6.0,within30,0.1239130434782608,S3,s7_S3_results
+VAR/evt/hn10/6.0,within30_of_alarmed,0.4596774193548387,S3,s7_S3_results
+VAR/evt/hn10/6.0,n_seizures,460.0,S3,s7_S3_results
+VAR/evt/hn10/6.0,n_patients,79.0,S3,s7_S3_results
+SEED/b0/base/2.0,se_pooled,0.3319088319088319,S3,s7_S3_results
+SEED/b0/base/2.0,se_pw,0.4345452919476356,S3,s7_S3_results
+SEED/b0/base/2.0,comp,0.6666666666666666,S3,s7_S3_results
+SEED/b0/base/2.0,rate_median,0.9476755205408528,S3,s7_S3_results
+SEED/b0/base/2.0,alarmed,0.3319088319088319,S3,s7_S3_results
+SEED/b0/base/2.0,tta_median,26.0,S3,s7_S3_results
+SEED/b0/base/2.0,tta_q75,42.0,S3,s7_S3_results
+SEED/b0/base/2.0,within10,0.0641025641025641,S3,s7_S3_results
+SEED/b0/base/2.0,within30,0.1994301994301994,S3,s7_S3_results
+SEED/b0/base/2.0,within30_of_alarmed,0.6008583690987125,S3,s7_S3_results
+SEED/b0/base/2.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/base/2.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/base/6.0,se_pooled,0.4415954415954416,S3,s7_S3_results
+SEED/b0/base/6.0,se_pw,0.5429958033864284,S3,s7_S3_results
+SEED/b0/base/6.0,comp,0.6979166666666666,S3,s7_S3_results
+SEED/b0/base/6.0,rate_median,3.721612849083148,S3,s7_S3_results
+SEED/b0/base/6.0,alarmed,0.4415954415954416,S3,s7_S3_results
+SEED/b0/base/6.0,tta_median,20.0,S3,s7_S3_results
+SEED/b0/base/6.0,tta_q75,36.0,S3,s7_S3_results
+SEED/b0/base/6.0,within10,0.1367521367521367,S3,s7_S3_results
+SEED/b0/base/6.0,within30,0.3091168091168091,S3,s7_S3_results
+SEED/b0/base/6.0,within30_of_alarmed,0.7,S3,s7_S3_results
+SEED/b0/base/6.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/base/6.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/base/24.0,se_pooled,0.6566951566951567,S3,s7_S3_results
+SEED/b0/base/24.0,se_pw,0.7127330597643097,S3,s7_S3_results
+SEED/b0/base/24.0,comp,0.6041666666666666,S3,s7_S3_results
+SEED/b0/base/24.0,rate_median,18.93917766605261,S3,s7_S3_results
+SEED/b0/base/24.0,alarmed,0.6566951566951567,S3,s7_S3_results
+SEED/b0/base/24.0,tta_median,11.0,S3,s7_S3_results
+SEED/b0/base/24.0,tta_q75,26.0,S3,s7_S3_results
+SEED/b0/base/24.0,within10,0.3205128205128205,S3,s7_S3_results
+SEED/b0/base/24.0,within30,0.5156695156695157,S3,s7_S3_results
+SEED/b0/base/24.0,within30_of_alarmed,0.7852494577006508,S3,s7_S3_results
+SEED/b0/base/24.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/base/24.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/onset/2.0,se_pooled,0.3105413105413105,S3,s7_S3_results
+SEED/b0/onset/2.0,se_pw,0.3969311388842638,S3,s7_S3_results
+SEED/b0/onset/2.0,comp,0.7083333333333334,S3,s7_S3_results
+SEED/b0/onset/2.0,rate_median,0.9346946840014962,S3,s7_S3_results
+SEED/b0/onset/2.0,alarmed,0.3105413105413105,S3,s7_S3_results
+SEED/b0/onset/2.0,tta_median,25.0,S3,s7_S3_results
+SEED/b0/onset/2.0,tta_q75,41.0,S3,s7_S3_results
+SEED/b0/onset/2.0,within10,0.0641025641025641,S3,s7_S3_results
+SEED/b0/onset/2.0,within30,0.1894586894586894,S3,s7_S3_results
+SEED/b0/onset/2.0,within30_of_alarmed,0.6100917431192661,S3,s7_S3_results
+SEED/b0/onset/2.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/onset/2.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/onset/6.0,se_pooled,0.4287749287749288,S3,s7_S3_results
+SEED/b0/onset/6.0,se_pw,0.5030137939317627,S3,s7_S3_results
+SEED/b0/onset/6.0,comp,0.7083333333333334,S3,s7_S3_results
+SEED/b0/onset/6.0,rate_median,4.17182153315721,S3,s7_S3_results
+SEED/b0/onset/6.0,alarmed,0.4287749287749288,S3,s7_S3_results
+SEED/b0/onset/6.0,tta_median,21.0,S3,s7_S3_results
+SEED/b0/onset/6.0,tta_q75,39.0,S3,s7_S3_results
+SEED/b0/onset/6.0,within10,0.1324786324786324,S3,s7_S3_results
+SEED/b0/onset/6.0,within30,0.292022792022792,S3,s7_S3_results
+SEED/b0/onset/6.0,within30_of_alarmed,0.6810631229235881,S3,s7_S3_results
+SEED/b0/onset/6.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/onset/6.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/onset/24.0,se_pooled,0.6410256410256411,S3,s7_S3_results
+SEED/b0/onset/24.0,se_pw,0.7003972857293169,S3,s7_S3_results
+SEED/b0/onset/24.0,comp,0.6041666666666666,S3,s7_S3_results
+SEED/b0/onset/24.0,rate_median,19.665686148302434,S3,s7_S3_results
+SEED/b0/onset/24.0,alarmed,0.6410256410256411,S3,s7_S3_results
+SEED/b0/onset/24.0,tta_median,11.0,S3,s7_S3_results
+SEED/b0/onset/24.0,tta_q75,25.75,S3,s7_S3_results
+SEED/b0/onset/24.0,within10,0.3076923076923077,S3,s7_S3_results
+SEED/b0/onset/24.0,within30,0.5056980056980057,S3,s7_S3_results
+SEED/b0/onset/24.0,within30_of_alarmed,0.7888888888888889,S3,s7_S3_results
+SEED/b0/onset/24.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/onset/24.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/hn1/2.0,se_pooled,0.2678062678062678,S3,s7_S3_results
+SEED/b0/hn1/2.0,se_pw,0.3809567089449902,S3,s7_S3_results
+SEED/b0/hn1/2.0,comp,0.7604166666666666,S3,s7_S3_results
+SEED/b0/hn1/2.0,rate_median,0.8042976550220584,S3,s7_S3_results
+SEED/b0/hn1/2.0,alarmed,0.2678062678062678,S3,s7_S3_results
+SEED/b0/hn1/2.0,tta_median,29.0,S3,s7_S3_results
+SEED/b0/hn1/2.0,tta_q75,47.0,S3,s7_S3_results
+SEED/b0/hn1/2.0,within10,0.0384615384615384,S3,s7_S3_results
+SEED/b0/hn1/2.0,within30,0.1424501424501424,S3,s7_S3_results
+SEED/b0/hn1/2.0,within30_of_alarmed,0.5319148936170213,S3,s7_S3_results
+SEED/b0/hn1/2.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/hn1/2.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/hn1/6.0,se_pooled,0.3917378917378917,S3,s7_S3_results
+SEED/b0/hn1/6.0,se_pw,0.5206319049873738,S3,s7_S3_results
+SEED/b0/hn1/6.0,comp,0.7395833333333334,S3,s7_S3_results
+SEED/b0/hn1/6.0,rate_median,2.581302980205381,S3,s7_S3_results
+SEED/b0/hn1/6.0,alarmed,0.3917378917378917,S3,s7_S3_results
+SEED/b0/hn1/6.0,tta_median,22.0,S3,s7_S3_results
+SEED/b0/hn1/6.0,tta_q75,39.0,S3,s7_S3_results
+SEED/b0/hn1/6.0,within10,0.1125356125356125,S3,s7_S3_results
+SEED/b0/hn1/6.0,within30,0.2635327635327635,S3,s7_S3_results
+SEED/b0/hn1/6.0,within30_of_alarmed,0.6727272727272727,S3,s7_S3_results
+SEED/b0/hn1/6.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/hn1/6.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/hn1/24.0,se_pooled,0.6367521367521367,S3,s7_S3_results
+SEED/b0/hn1/24.0,se_pw,0.6978249947390571,S3,s7_S3_results
+SEED/b0/hn1/24.0,comp,0.6770833333333334,S3,s7_S3_results
+SEED/b0/hn1/24.0,rate_median,16.066864062699178,S3,s7_S3_results
+SEED/b0/hn1/24.0,alarmed,0.6367521367521367,S3,s7_S3_results
+SEED/b0/hn1/24.0,tta_median,14.0,S3,s7_S3_results
+SEED/b0/hn1/24.0,tta_q75,33.0,S3,s7_S3_results
+SEED/b0/hn1/24.0,within10,0.282051282051282,S3,s7_S3_results
+SEED/b0/hn1/24.0,within30,0.4686609686609687,S3,s7_S3_results
+SEED/b0/hn1/24.0,within30_of_alarmed,0.7360178970917226,S3,s7_S3_results
+SEED/b0/hn1/24.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/hn1/24.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/hn3/2.0,se_pooled,0.2507122507122507,S3,s7_S3_results
+SEED/b0/hn3/2.0,se_pw,0.3687674536112036,S3,s7_S3_results
+SEED/b0/hn3/2.0,comp,0.78125,S3,s7_S3_results
+SEED/b0/hn3/2.0,rate_median,0.6137956521427224,S3,s7_S3_results
+SEED/b0/hn3/2.0,alarmed,0.2507122507122507,S3,s7_S3_results
+SEED/b0/hn3/2.0,tta_median,29.0,S3,s7_S3_results
+SEED/b0/hn3/2.0,tta_q75,45.0,S3,s7_S3_results
+SEED/b0/hn3/2.0,within10,0.0341880341880341,S3,s7_S3_results
+SEED/b0/hn3/2.0,within30,0.1296296296296296,S3,s7_S3_results
+SEED/b0/hn3/2.0,within30_of_alarmed,0.5170454545454546,S3,s7_S3_results
+SEED/b0/hn3/2.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/hn3/2.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/hn3/6.0,se_pooled,0.349002849002849,S3,s7_S3_results
+SEED/b0/hn3/6.0,se_pw,0.5029272420288046,S3,s7_S3_results
+SEED/b0/hn3/6.0,comp,0.71875,S3,s7_S3_results
+SEED/b0/hn3/6.0,rate_median,2.811060680064174,S3,s7_S3_results
+SEED/b0/hn3/6.0,alarmed,0.349002849002849,S3,s7_S3_results
+SEED/b0/hn3/6.0,tta_median,23.0,S3,s7_S3_results
+SEED/b0/hn3/6.0,tta_q75,38.0,S3,s7_S3_results
+SEED/b0/hn3/6.0,within10,0.0797720797720797,S3,s7_S3_results
+SEED/b0/hn3/6.0,within30,0.2222222222222222,S3,s7_S3_results
+SEED/b0/hn3/6.0,within30_of_alarmed,0.636734693877551,S3,s7_S3_results
+SEED/b0/hn3/6.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/hn3/6.0,n_patients,96.0,S3,s7_S3_results
+SEED/b0/hn3/24.0,se_pooled,0.5683760683760684,S3,s7_S3_results
+SEED/b0/hn3/24.0,se_pw,0.6631931573923762,S3,s7_S3_results
+SEED/b0/hn3/24.0,comp,0.6979166666666666,S3,s7_S3_results
+SEED/b0/hn3/24.0,rate_median,13.87571002712384,S3,s7_S3_results
+SEED/b0/hn3/24.0,alarmed,0.5683760683760684,S3,s7_S3_results
+SEED/b0/hn3/24.0,tta_median,16.0,S3,s7_S3_results
+SEED/b0/hn3/24.0,tta_q75,35.5,S3,s7_S3_results
+SEED/b0/hn3/24.0,within10,0.2222222222222222,S3,s7_S3_results
+SEED/b0/hn3/24.0,within30,0.396011396011396,S3,s7_S3_results
+SEED/b0/hn3/24.0,within30_of_alarmed,0.6967418546365914,S3,s7_S3_results
+SEED/b0/hn3/24.0,n_seizures,702.0,S3,s7_S3_results
+SEED/b0/hn3/24.0,n_patients,96.0,S3,s7_S3_results
+SEED/evt/base/1.0,se_pooled,0.3152173913043478,S3,s7_S3_results
+SEED/evt/base/1.0,se_pw,0.4039772962308879,S3,s7_S3_results
+SEED/evt/base/1.0,comp,0.6455696202531646,S3,s7_S3_results
+SEED/evt/base/1.0,rate_median,0.369507110018176,S3,s7_S3_results
+SEED/evt/base/1.0,alarmed,0.3152173913043478,S3,s7_S3_results
+SEED/evt/base/1.0,tta_median,31.0,S3,s7_S3_results
+SEED/evt/base/1.0,tta_q75,45.0,S3,s7_S3_results
+SEED/evt/base/1.0,within10,0.0282608695652173,S3,s7_S3_results
+SEED/evt/base/1.0,within30,0.1521739130434782,S3,s7_S3_results
+SEED/evt/base/1.0,within30_of_alarmed,0.4827586206896552,S3,s7_S3_results
+SEED/evt/base/1.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/base/1.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/base/2.0,se_pooled,0.3304347826086956,S3,s7_S3_results
+SEED/evt/base/2.0,se_pw,0.4089522377611251,S3,s7_S3_results
+SEED/evt/base/2.0,comp,0.7215189873417721,S3,s7_S3_results
+SEED/evt/base/2.0,rate_median,0.5469981576798162,S3,s7_S3_results
+SEED/evt/base/2.0,alarmed,0.3304347826086956,S3,s7_S3_results
+SEED/evt/base/2.0,tta_median,29.0,S3,s7_S3_results
+SEED/evt/base/2.0,tta_q75,43.0,S3,s7_S3_results
+SEED/evt/base/2.0,within10,0.0369565217391304,S3,s7_S3_results
+SEED/evt/base/2.0,within30,0.1739130434782608,S3,s7_S3_results
+SEED/evt/base/2.0,within30_of_alarmed,0.5263157894736842,S3,s7_S3_results
+SEED/evt/base/2.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/base/2.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/base/6.0,se_pooled,0.4021739130434782,S3,s7_S3_results
+SEED/evt/base/6.0,se_pw,0.5117097035941005,S3,s7_S3_results
+SEED/evt/base/6.0,comp,0.810126582278481,S3,s7_S3_results
+SEED/evt/base/6.0,rate_median,1.8805502350687795,S3,s7_S3_results
+SEED/evt/base/6.0,alarmed,0.4021739130434782,S3,s7_S3_results
+SEED/evt/base/6.0,tta_median,25.0,S3,s7_S3_results
+SEED/evt/base/6.0,tta_q75,41.0,S3,s7_S3_results
+SEED/evt/base/6.0,within10,0.0739130434782608,S3,s7_S3_results
+SEED/evt/base/6.0,within30,0.2369565217391304,S3,s7_S3_results
+SEED/evt/base/6.0,within30_of_alarmed,0.5891891891891892,S3,s7_S3_results
+SEED/evt/base/6.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/base/6.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/onset/1.0,se_pooled,0.3304347826086956,S3,s7_S3_results
+SEED/evt/onset/1.0,se_pw,0.4056961481552192,S3,s7_S3_results
+SEED/evt/onset/1.0,comp,0.6329113924050633,S3,s7_S3_results
+SEED/evt/onset/1.0,rate_median,0.5208584518929347,S3,s7_S3_results
+SEED/evt/onset/1.0,alarmed,0.3304347826086956,S3,s7_S3_results
+SEED/evt/onset/1.0,tta_median,25.5,S3,s7_S3_results
+SEED/evt/onset/1.0,tta_q75,40.25,S3,s7_S3_results
+SEED/evt/onset/1.0,within10,0.0543478260869565,S3,s7_S3_results
+SEED/evt/onset/1.0,within30,0.1934782608695652,S3,s7_S3_results
+SEED/evt/onset/1.0,within30_of_alarmed,0.5855263157894737,S3,s7_S3_results
+SEED/evt/onset/1.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/onset/1.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/onset/2.0,se_pooled,0.3608695652173913,S3,s7_S3_results
+SEED/evt/onset/2.0,se_pw,0.4468583042973286,S3,s7_S3_results
+SEED/evt/onset/2.0,comp,0.6835443037974683,S3,s7_S3_results
+SEED/evt/onset/2.0,rate_median,0.8416130917592052,S3,s7_S3_results
+SEED/evt/onset/2.0,alarmed,0.3608695652173913,S3,s7_S3_results
+SEED/evt/onset/2.0,tta_median,24.0,S3,s7_S3_results
+SEED/evt/onset/2.0,tta_q75,40.75,S3,s7_S3_results
+SEED/evt/onset/2.0,within10,0.0739130434782608,S3,s7_S3_results
+SEED/evt/onset/2.0,within30,0.2195652173913043,S3,s7_S3_results
+SEED/evt/onset/2.0,within30_of_alarmed,0.608433734939759,S3,s7_S3_results
+SEED/evt/onset/2.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/onset/2.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/onset/6.0,se_pooled,0.4239130434782608,S3,s7_S3_results
+SEED/evt/onset/6.0,se_pw,0.5532459071166055,S3,s7_S3_results
+SEED/evt/onset/6.0,comp,0.810126582278481,S3,s7_S3_results
+SEED/evt/onset/6.0,rate_median,1.5977069945910962,S3,s7_S3_results
+SEED/evt/onset/6.0,alarmed,0.4239130434782608,S3,s7_S3_results
+SEED/evt/onset/6.0,tta_median,23.0,S3,s7_S3_results
+SEED/evt/onset/6.0,tta_q75,38.5,S3,s7_S3_results
+SEED/evt/onset/6.0,within10,0.0956521739130434,S3,s7_S3_results
+SEED/evt/onset/6.0,within30,0.2695652173913043,S3,s7_S3_results
+SEED/evt/onset/6.0,within30_of_alarmed,0.6358974358974359,S3,s7_S3_results
+SEED/evt/onset/6.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/onset/6.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/hn1/1.0,se_pooled,0.258695652173913,S3,s7_S3_results
+SEED/evt/hn1/1.0,se_pw,0.3579009752915533,S3,s7_S3_results
+SEED/evt/hn1/1.0,comp,0.7341772151898734,S3,s7_S3_results
+SEED/evt/hn1/1.0,rate_median,0.2468783038546161,S3,s7_S3_results
+SEED/evt/hn1/1.0,alarmed,0.258695652173913,S3,s7_S3_results
+SEED/evt/hn1/1.0,tta_median,31.0,S3,s7_S3_results
+SEED/evt/hn1/1.0,tta_q75,39.5,S3,s7_S3_results
+SEED/evt/hn1/1.0,within10,0.0304347826086956,S3,s7_S3_results
+SEED/evt/hn1/1.0,within30,0.1260869565217391,S3,s7_S3_results
+SEED/evt/hn1/1.0,within30_of_alarmed,0.4873949579831932,S3,s7_S3_results
+SEED/evt/hn1/1.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/hn1/1.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/hn1/2.0,se_pooled,0.2869565217391304,S3,s7_S3_results
+SEED/evt/hn1/2.0,se_pw,0.3829238063417816,S3,s7_S3_results
+SEED/evt/hn1/2.0,comp,0.810126582278481,S3,s7_S3_results
+SEED/evt/hn1/2.0,rate_median,0.527975361149813,S3,s7_S3_results
+SEED/evt/hn1/2.0,alarmed,0.2869565217391304,S3,s7_S3_results
+SEED/evt/hn1/2.0,tta_median,32.0,S3,s7_S3_results
+SEED/evt/hn1/2.0,tta_q75,43.25,S3,s7_S3_results
+SEED/evt/hn1/2.0,within10,0.0347826086956521,S3,s7_S3_results
+SEED/evt/hn1/2.0,within30,0.1369565217391304,S3,s7_S3_results
+SEED/evt/hn1/2.0,within30_of_alarmed,0.4772727272727273,S3,s7_S3_results
+SEED/evt/hn1/2.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/hn1/2.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/hn1/6.0,se_pooled,0.3608695652173913,S3,s7_S3_results
+SEED/evt/hn1/6.0,se_pw,0.4921047523586782,S3,s7_S3_results
+SEED/evt/hn1/6.0,comp,0.8860759493670886,S3,s7_S3_results
+SEED/evt/hn1/6.0,rate_median,1.2472841974577924,S3,s7_S3_results
+SEED/evt/hn1/6.0,alarmed,0.3608695652173913,S3,s7_S3_results
+SEED/evt/hn1/6.0,tta_median,30.0,S3,s7_S3_results
+SEED/evt/hn1/6.0,tta_q75,45.0,S3,s7_S3_results
+SEED/evt/hn1/6.0,within10,0.0565217391304347,S3,s7_S3_results
+SEED/evt/hn1/6.0,within30,0.1826086956521739,S3,s7_S3_results
+SEED/evt/hn1/6.0,within30_of_alarmed,0.5060240963855421,S3,s7_S3_results
+SEED/evt/hn1/6.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/hn1/6.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/hn3/1.0,se_pooled,0.2108695652173913,S3,s7_S3_results
+SEED/evt/hn3/1.0,se_pw,0.3166666666666666,S3,s7_S3_results
+SEED/evt/hn3/1.0,comp,0.7215189873417721,S3,s7_S3_results
+SEED/evt/hn3/1.0,rate_median,0.3147976769097361,S3,s7_S3_results
+SEED/evt/hn3/1.0,alarmed,0.2108695652173913,S3,s7_S3_results
+SEED/evt/hn3/1.0,tta_median,31.0,S3,s7_S3_results
+SEED/evt/hn3/1.0,tta_q75,47.0,S3,s7_S3_results
+SEED/evt/hn3/1.0,within10,0.0065217391304347,S3,s7_S3_results
+SEED/evt/hn3/1.0,within30,0.1021739130434782,S3,s7_S3_results
+SEED/evt/hn3/1.0,within30_of_alarmed,0.4845360824742268,S3,s7_S3_results
+SEED/evt/hn3/1.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/hn3/1.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/hn3/2.0,se_pooled,0.2521739130434782,S3,s7_S3_results
+SEED/evt/hn3/2.0,se_pw,0.3822439660795825,S3,s7_S3_results
+SEED/evt/hn3/2.0,comp,0.810126582278481,S3,s7_S3_results
+SEED/evt/hn3/2.0,rate_median,0.5339282348542667,S3,s7_S3_results
+SEED/evt/hn3/2.0,alarmed,0.2521739130434782,S3,s7_S3_results
+SEED/evt/hn3/2.0,tta_median,31.5,S3,s7_S3_results
+SEED/evt/hn3/2.0,tta_q75,46.25,S3,s7_S3_results
+SEED/evt/hn3/2.0,within10,0.017391304347826,S3,s7_S3_results
+SEED/evt/hn3/2.0,within30,0.1260869565217391,S3,s7_S3_results
+SEED/evt/hn3/2.0,within30_of_alarmed,0.5,S3,s7_S3_results
+SEED/evt/hn3/2.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/hn3/2.0,n_patients,79.0,S3,s7_S3_results
+SEED/evt/hn3/6.0,se_pooled,0.3239130434782609,S3,s7_S3_results
+SEED/evt/hn3/6.0,se_pw,0.4759387820831188,S3,s7_S3_results
+SEED/evt/hn3/6.0,comp,0.8607594936708861,S3,s7_S3_results
+SEED/evt/hn3/6.0,rate_median,1.536600981717294,S3,s7_S3_results
+SEED/evt/hn3/6.0,alarmed,0.3239130434782609,S3,s7_S3_results
+SEED/evt/hn3/6.0,tta_median,29.0,S3,s7_S3_results
+SEED/evt/hn3/6.0,tta_q75,43.0,S3,s7_S3_results
+SEED/evt/hn3/6.0,within10,0.0347826086956521,S3,s7_S3_results
+SEED/evt/hn3/6.0,within30,0.1717391304347826,S3,s7_S3_results
+SEED/evt/hn3/6.0,within30_of_alarmed,0.5302013422818792,S3,s7_S3_results
+SEED/evt/hn3/6.0,n_seizures,460.0,S3,s7_S3_results
+SEED/evt/hn3/6.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/b0/base/2.0,se_pooled,0.3148148148148148,S3,s7_S3_results
+SPLIT/b0/base/2.0,se_pw,0.4240803561311373,S3,s7_S3_results
+SPLIT/b0/base/2.0,comp,0.7395833333333334,S3,s7_S3_results
+SPLIT/b0/base/2.0,rate_median,1.1710882780391103,S3,s7_S3_results
+SPLIT/b0/base/2.0,alarmed,0.3148148148148148,S3,s7_S3_results
+SPLIT/b0/base/2.0,tta_median,25.0,S3,s7_S3_results
+SPLIT/b0/base/2.0,tta_q75,41.0,S3,s7_S3_results
+SPLIT/b0/base/2.0,within10,0.0612535612535612,S3,s7_S3_results
+SPLIT/b0/base/2.0,within30,0.1794871794871795,S3,s7_S3_results
+SPLIT/b0/base/2.0,within30_of_alarmed,0.5701357466063348,S3,s7_S3_results
+SPLIT/b0/base/2.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/base/2.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/base/6.0,se_pooled,0.4273504273504273,S3,s7_S3_results
+SPLIT/b0/base/6.0,se_pw,0.542143204740861,S3,s7_S3_results
+SPLIT/b0/base/6.0,comp,0.7291666666666666,S3,s7_S3_results
+SPLIT/b0/base/6.0,rate_median,3.4808568890763545,S3,s7_S3_results
+SPLIT/b0/base/6.0,alarmed,0.4273504273504273,S3,s7_S3_results
+SPLIT/b0/base/6.0,tta_median,20.0,S3,s7_S3_results
+SPLIT/b0/base/6.0,tta_q75,36.0,S3,s7_S3_results
+SPLIT/b0/base/6.0,within10,0.1225071225071225,S3,s7_S3_results
+SPLIT/b0/base/6.0,within30,0.2834757834757834,S3,s7_S3_results
+SPLIT/b0/base/6.0,within30_of_alarmed,0.6633333333333333,S3,s7_S3_results
+SPLIT/b0/base/6.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/base/6.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/base/24.0,se_pooled,0.6538461538461539,S3,s7_S3_results
+SPLIT/b0/base/24.0,se_pw,0.7239957329996392,S3,s7_S3_results
+SPLIT/b0/base/24.0,comp,0.625,S3,s7_S3_results
+SPLIT/b0/base/24.0,rate_median,21.09845001564878,S3,s7_S3_results
+SPLIT/b0/base/24.0,alarmed,0.6538461538461539,S3,s7_S3_results
+SPLIT/b0/base/24.0,tta_median,11.0,S3,s7_S3_results
+SPLIT/b0/base/24.0,tta_q75,23.0,S3,s7_S3_results
+SPLIT/b0/base/24.0,within10,0.3162393162393162,S3,s7_S3_results
+SPLIT/b0/base/24.0,within30,0.5284900284900285,S3,s7_S3_results
+SPLIT/b0/base/24.0,within30_of_alarmed,0.8082788671023965,S3,s7_S3_results
+SPLIT/b0/base/24.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/base/24.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/onset/2.0,se_pooled,0.329059829059829,S3,s7_S3_results
+SPLIT/b0/onset/2.0,se_pw,0.4323234736906612,S3,s7_S3_results
+SPLIT/b0/onset/2.0,comp,0.6875,S3,s7_S3_results
+SPLIT/b0/onset/2.0,rate_median,1.1113723740251955,S3,s7_S3_results
+SPLIT/b0/onset/2.0,alarmed,0.329059829059829,S3,s7_S3_results
+SPLIT/b0/onset/2.0,tta_median,26.0,S3,s7_S3_results
+SPLIT/b0/onset/2.0,tta_q75,42.0,S3,s7_S3_results
+SPLIT/b0/onset/2.0,within10,0.0655270655270655,S3,s7_S3_results
+SPLIT/b0/onset/2.0,within30,0.188034188034188,S3,s7_S3_results
+SPLIT/b0/onset/2.0,within30_of_alarmed,0.5714285714285714,S3,s7_S3_results
+SPLIT/b0/onset/2.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/onset/2.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/onset/6.0,se_pooled,0.4159544159544159,S3,s7_S3_results
+SPLIT/b0/onset/6.0,se_pw,0.513522417252886,S3,s7_S3_results
+SPLIT/b0/onset/6.0,comp,0.6979166666666666,S3,s7_S3_results
+SPLIT/b0/onset/6.0,rate_median,4.253490518749834,S3,s7_S3_results
+SPLIT/b0/onset/6.0,alarmed,0.4159544159544159,S3,s7_S3_results
+SPLIT/b0/onset/6.0,tta_median,20.5,S3,s7_S3_results
+SPLIT/b0/onset/6.0,tta_q75,36.0,S3,s7_S3_results
+SPLIT/b0/onset/6.0,within10,0.1253561253561253,S3,s7_S3_results
+SPLIT/b0/onset/6.0,within30,0.2849002849002849,S3,s7_S3_results
+SPLIT/b0/onset/6.0,within30_of_alarmed,0.684931506849315,S3,s7_S3_results
+SPLIT/b0/onset/6.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/onset/6.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/onset/24.0,se_pooled,0.6282051282051282,S3,s7_S3_results
+SPLIT/b0/onset/24.0,se_pw,0.6991050572691199,S3,s7_S3_results
+SPLIT/b0/onset/24.0,comp,0.625,S3,s7_S3_results
+SPLIT/b0/onset/24.0,rate_median,19.71467369331195,S3,s7_S3_results
+SPLIT/b0/onset/24.0,alarmed,0.6282051282051282,S3,s7_S3_results
+SPLIT/b0/onset/24.0,tta_median,12.0,S3,s7_S3_results
+SPLIT/b0/onset/24.0,tta_q75,27.0,S3,s7_S3_results
+SPLIT/b0/onset/24.0,within10,0.2891737891737891,S3,s7_S3_results
+SPLIT/b0/onset/24.0,within30,0.49002849002849,S3,s7_S3_results
+SPLIT/b0/onset/24.0,within30_of_alarmed,0.780045351473923,S3,s7_S3_results
+SPLIT/b0/onset/24.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/onset/24.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,se_pooled,0.301994301994302,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,se_pw,0.4316693975873663,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,comp,0.6979166666666666,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,rate_median,0.91140541543026,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,alarmed,0.301994301994302,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,tta_median,29.0,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,tta_q75,46.25,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,within10,0.0398860398860398,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,within30,0.1638176638176638,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,within30_of_alarmed,0.5424528301886793,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/hn1/2.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,se_pooled,0.4088319088319088,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,se_pw,0.5262406336429774,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,comp,0.7395833333333334,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,rate_median,2.8244494794140618,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,alarmed,0.4088319088319088,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,tta_median,21.0,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,tta_q75,36.0,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,within10,0.1096866096866096,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,within30,0.2720797720797721,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,within30_of_alarmed,0.6655052264808362,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/hn1/6.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,se_pooled,0.6096866096866097,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,se_pw,0.7141936477873978,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,comp,0.6979166666666666,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,rate_median,16.55760910131068,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,alarmed,0.6096866096866097,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,tta_median,12.5,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,tta_q75,27.0,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,within10,0.2806267806267806,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,within30,0.4743589743589743,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,within30_of_alarmed,0.7780373831775701,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/hn1/24.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,se_pooled,0.2421652421652421,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,se_pw,0.3551798758244071,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,comp,0.78125,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,rate_median,0.4833958172059416,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,alarmed,0.2421652421652421,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,tta_median,33.5,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,tta_q75,47.75,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,within10,0.0227920227920227,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,within30,0.1025641025641025,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,within30_of_alarmed,0.4235294117647059,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/hn3/2.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,se_pooled,0.3603988603988604,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,se_pw,0.473793396996522,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,comp,0.75,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,rate_median,2.9690136177920623,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,alarmed,0.3603988603988604,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,tta_median,26.0,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,tta_q75,42.0,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,within10,0.074074074074074,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,within30,0.2108262108262108,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,within30_of_alarmed,0.5849802371541502,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/hn3/6.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,se_pooled,0.5555555555555556,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,se_pw,0.6603951531685907,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,comp,0.6875,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,rate_median,15.515111607627691,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,alarmed,0.5555555555555556,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,tta_median,15.0,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,tta_q75,34.0,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,within10,0.2321937321937321,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,within30,0.3974358974358974,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,within30_of_alarmed,0.7153846153846154,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,n_seizures,702.0,S3,s7_S3_results
+SPLIT/b0/hn3/24.0,n_patients,96.0,S3,s7_S3_results
+SPLIT/evt/base/1.0,se_pooled,0.3478260869565217,S3,s7_S3_results
+SPLIT/evt/base/1.0,se_pw,0.4366836109652682,S3,s7_S3_results
+SPLIT/evt/base/1.0,comp,0.6962025316455697,S3,s7_S3_results
+SPLIT/evt/base/1.0,rate_median,0.4117638648613871,S3,s7_S3_results
+SPLIT/evt/base/1.0,alarmed,0.3478260869565217,S3,s7_S3_results
+SPLIT/evt/base/1.0,tta_median,28.0,S3,s7_S3_results
+SPLIT/evt/base/1.0,tta_q75,42.0,S3,s7_S3_results
+SPLIT/evt/base/1.0,within10,0.058695652173913,S3,s7_S3_results
+SPLIT/evt/base/1.0,within30,0.1847826086956521,S3,s7_S3_results
+SPLIT/evt/base/1.0,within30_of_alarmed,0.53125,S3,s7_S3_results
+SPLIT/evt/base/1.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/base/1.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/base/2.0,se_pooled,0.3717391304347826,S3,s7_S3_results
+SPLIT/evt/base/2.0,se_pw,0.4592733043768794,S3,s7_S3_results
+SPLIT/evt/base/2.0,comp,0.7341772151898734,S3,s7_S3_results
+SPLIT/evt/base/2.0,rate_median,0.6086435842344405,S3,s7_S3_results
+SPLIT/evt/base/2.0,alarmed,0.3717391304347826,S3,s7_S3_results
+SPLIT/evt/base/2.0,tta_median,26.0,S3,s7_S3_results
+SPLIT/evt/base/2.0,tta_q75,41.5,S3,s7_S3_results
+SPLIT/evt/base/2.0,within10,0.0695652173913043,S3,s7_S3_results
+SPLIT/evt/base/2.0,within30,0.2108695652173913,S3,s7_S3_results
+SPLIT/evt/base/2.0,within30_of_alarmed,0.5672514619883041,S3,s7_S3_results
+SPLIT/evt/base/2.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/base/2.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/base/6.0,se_pooled,0.4347826086956521,S3,s7_S3_results
+SPLIT/evt/base/6.0,se_pw,0.5594070290996451,S3,s7_S3_results
+SPLIT/evt/base/6.0,comp,0.8607594936708861,S3,s7_S3_results
+SPLIT/evt/base/6.0,rate_median,1.8709262961866888,S3,s7_S3_results
+SPLIT/evt/base/6.0,alarmed,0.4347826086956521,S3,s7_S3_results
+SPLIT/evt/base/6.0,tta_median,22.0,S3,s7_S3_results
+SPLIT/evt/base/6.0,tta_q75,37.0,S3,s7_S3_results
+SPLIT/evt/base/6.0,within10,0.1065217391304347,S3,s7_S3_results
+SPLIT/evt/base/6.0,within30,0.2804347826086956,S3,s7_S3_results
+SPLIT/evt/base/6.0,within30_of_alarmed,0.645,S3,s7_S3_results
+SPLIT/evt/base/6.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/base/6.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/onset/1.0,se_pooled,0.3565217391304348,S3,s7_S3_results
+SPLIT/evt/onset/1.0,se_pw,0.4368373029131465,S3,s7_S3_results
+SPLIT/evt/onset/1.0,comp,0.6582278481012658,S3,s7_S3_results
+SPLIT/evt/onset/1.0,rate_median,0.5235348296088032,S3,s7_S3_results
+SPLIT/evt/onset/1.0,alarmed,0.3565217391304348,S3,s7_S3_results
+SPLIT/evt/onset/1.0,tta_median,24.5,S3,s7_S3_results
+SPLIT/evt/onset/1.0,tta_q75,40.0,S3,s7_S3_results
+SPLIT/evt/onset/1.0,within10,0.0608695652173913,S3,s7_S3_results
+SPLIT/evt/onset/1.0,within30,0.208695652173913,S3,s7_S3_results
+SPLIT/evt/onset/1.0,within30_of_alarmed,0.5853658536585366,S3,s7_S3_results
+SPLIT/evt/onset/1.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/onset/1.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/onset/2.0,se_pooled,0.3782608695652174,S3,s7_S3_results
+SPLIT/evt/onset/2.0,se_pw,0.480986030897491,S3,s7_S3_results
+SPLIT/evt/onset/2.0,comp,0.7215189873417721,S3,s7_S3_results
+SPLIT/evt/onset/2.0,rate_median,0.7521415140330107,S3,s7_S3_results
+SPLIT/evt/onset/2.0,alarmed,0.3782608695652174,S3,s7_S3_results
+SPLIT/evt/onset/2.0,tta_median,24.5,S3,s7_S3_results
+SPLIT/evt/onset/2.0,tta_q75,40.0,S3,s7_S3_results
+SPLIT/evt/onset/2.0,within10,0.0717391304347826,S3,s7_S3_results
+SPLIT/evt/onset/2.0,within30,0.2195652173913043,S3,s7_S3_results
+SPLIT/evt/onset/2.0,within30_of_alarmed,0.5804597701149425,S3,s7_S3_results
+SPLIT/evt/onset/2.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/onset/2.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/onset/6.0,se_pooled,0.4413043478260869,S3,s7_S3_results
+SPLIT/evt/onset/6.0,se_pw,0.5689699775667032,S3,s7_S3_results
+SPLIT/evt/onset/6.0,comp,0.8354430379746836,S3,s7_S3_results
+SPLIT/evt/onset/6.0,rate_median,1.790723059704586,S3,s7_S3_results
+SPLIT/evt/onset/6.0,alarmed,0.4413043478260869,S3,s7_S3_results
+SPLIT/evt/onset/6.0,tta_median,24.0,S3,s7_S3_results
+SPLIT/evt/onset/6.0,tta_q75,36.5,S3,s7_S3_results
+SPLIT/evt/onset/6.0,within10,0.1021739130434782,S3,s7_S3_results
+SPLIT/evt/onset/6.0,within30,0.2717391304347826,S3,s7_S3_results
+SPLIT/evt/onset/6.0,within30_of_alarmed,0.6157635467980296,S3,s7_S3_results
+SPLIT/evt/onset/6.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/onset/6.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,se_pooled,0.308695652173913,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,se_pw,0.406151973652809,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,comp,0.7848101265822784,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,rate_median,0.353607078689853,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,alarmed,0.308695652173913,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,tta_median,30.5,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,tta_q75,46.0,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,within10,0.0304347826086956,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,within30,0.1543478260869565,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,within30_of_alarmed,0.5,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/hn1/1.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,se_pooled,0.3434782608695652,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,se_pw,0.4657410147486994,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,comp,0.7974683544303798,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,rate_median,0.5339282348542667,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,alarmed,0.3434782608695652,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,tta_median,30.0,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,tta_q75,45.5,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,within10,0.0413043478260869,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,within30,0.1739130434782608,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,within30_of_alarmed,0.5063291139240507,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/hn1/2.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,se_pooled,0.4130434782608695,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,se_pw,0.5601898079646158,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,comp,0.9113924050632912,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,rate_median,1.464737793851718,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,alarmed,0.4130434782608695,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,tta_median,28.0,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,tta_q75,42.75,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,within10,0.0695652173913043,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,within30,0.2304347826086956,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,within30_of_alarmed,0.5578947368421052,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/hn1/6.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,se_pooled,0.2760869565217391,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,se_pw,0.4088511288243998,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,comp,0.7848101265822784,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,rate_median,0.0,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,alarmed,0.2760869565217391,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,tta_median,34.0,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,tta_q75,48.0,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,within10,0.0239130434782608,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,within30,0.1152173913043478,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,within30_of_alarmed,0.4173228346456692,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/hn3/1.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,se_pooled,0.3,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,se_pw,0.4187742828504606,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,comp,0.810126582278481,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,rate_median,0.369507110018176,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,alarmed,0.3,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,tta_median,34.5,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,tta_q75,49.0,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,within10,0.0304347826086956,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,within30,0.1304347826086956,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,within30_of_alarmed,0.4347826086956521,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/hn3/2.0,n_patients,79.0,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,se_pooled,0.3695652173913043,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,se_pw,0.4923098340572446,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,comp,0.9113924050632912,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,rate_median,1.060821236069559,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,alarmed,0.3695652173913043,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,tta_median,30.5,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,tta_q75,46.0,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,within10,0.0565217391304347,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,within30,0.1847826086956521,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,within30_of_alarmed,0.5,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,n_seizures,460.0,S3,s7_S3_results
+SPLIT/evt/hn3/6.0,n_patients,79.0,S3,s7_S3_results
+EEG/b0/base/2.0,se_pooled,0.2464387464387464,S3,s7_S3_results
+EEG/b0/base/2.0,se_pw,0.3920218164358789,S3,s7_S3_results
+EEG/b0/base/2.0,comp,0.625,S3,s7_S3_results
+EEG/b0/base/2.0,rate_median,1.288777622782696,S3,s7_S3_results
+EEG/b0/base/2.0,alarmed,0.2464387464387464,S3,s7_S3_results
+EEG/b0/base/2.0,tta_median,31.0,S3,s7_S3_results
+EEG/b0/base/2.0,tta_q75,45.0,S3,s7_S3_results
+EEG/b0/base/2.0,within10,0.0356125356125356,S3,s7_S3_results
+EEG/b0/base/2.0,within30,0.121082621082621,S3,s7_S3_results
+EEG/b0/base/2.0,within30_of_alarmed,0.4913294797687861,S3,s7_S3_results
+EEG/b0/base/2.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/base/2.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/base/6.0,se_pooled,0.3561253561253561,S3,s7_S3_results
+EEG/b0/base/6.0,se_pw,0.4971210061639748,S3,s7_S3_results
+EEG/b0/base/6.0,comp,0.6458333333333334,S3,s7_S3_results
+EEG/b0/base/6.0,rate_median,4.421150119832801,S3,s7_S3_results
+EEG/b0/base/6.0,alarmed,0.3561253561253561,S3,s7_S3_results
+EEG/b0/base/6.0,tta_median,24.0,S3,s7_S3_results
+EEG/b0/base/6.0,tta_q75,38.0,S3,s7_S3_results
+EEG/b0/base/6.0,within10,0.0754985754985755,S3,s7_S3_results
+EEG/b0/base/6.0,within30,0.2193732193732193,S3,s7_S3_results
+EEG/b0/base/6.0,within30_of_alarmed,0.616,S3,s7_S3_results
+EEG/b0/base/6.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/base/6.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/base/24.0,se_pooled,0.5284900284900285,S3,s7_S3_results
+EEG/b0/base/24.0,se_pw,0.6605284617003367,S3,s7_S3_results
+EEG/b0/base/24.0,comp,0.5520833333333334,S3,s7_S3_results
+EEG/b0/base/24.0,rate_median,21.555929307349334,S3,s7_S3_results
+EEG/b0/base/24.0,alarmed,0.5284900284900285,S3,s7_S3_results
+EEG/b0/base/24.0,tta_median,14.0,S3,s7_S3_results
+EEG/b0/base/24.0,tta_q75,31.0,S3,s7_S3_results
+EEG/b0/base/24.0,within10,0.2136752136752136,S3,s7_S3_results
+EEG/b0/base/24.0,within30,0.3945868945868946,S3,s7_S3_results
+EEG/b0/base/24.0,within30_of_alarmed,0.7466307277628033,S3,s7_S3_results
+EEG/b0/base/24.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/base/24.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/onset/2.0,se_pooled,0.2150997150997151,S3,s7_S3_results
+EEG/b0/onset/2.0,se_pw,0.3696731856106856,S3,s7_S3_results
+EEG/b0/onset/2.0,comp,0.6770833333333334,S3,s7_S3_results
+EEG/b0/onset/2.0,rate_median,1.0970835013337972,S3,s7_S3_results
+EEG/b0/onset/2.0,alarmed,0.2150997150997151,S3,s7_S3_results
+EEG/b0/onset/2.0,tta_median,29.0,S3,s7_S3_results
+EEG/b0/onset/2.0,tta_q75,45.5,S3,s7_S3_results
+EEG/b0/onset/2.0,within10,0.037037037037037,S3,s7_S3_results
+EEG/b0/onset/2.0,within30,0.1153846153846153,S3,s7_S3_results
+EEG/b0/onset/2.0,within30_of_alarmed,0.5364238410596026,S3,s7_S3_results
+EEG/b0/onset/2.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/onset/2.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/onset/6.0,se_pooled,0.3319088319088319,S3,s7_S3_results
+EEG/b0/onset/6.0,se_pw,0.5010896048396049,S3,s7_S3_results
+EEG/b0/onset/6.0,comp,0.5833333333333334,S3,s7_S3_results
+EEG/b0/onset/6.0,rate_median,3.6183354911556176,S3,s7_S3_results
+EEG/b0/onset/6.0,alarmed,0.3319088319088319,S3,s7_S3_results
+EEG/b0/onset/6.0,tta_median,23.0,S3,s7_S3_results
+EEG/b0/onset/6.0,tta_q75,37.0,S3,s7_S3_results
+EEG/b0/onset/6.0,within10,0.074074074074074,S3,s7_S3_results
+EEG/b0/onset/6.0,within30,0.2207977207977208,S3,s7_S3_results
+EEG/b0/onset/6.0,within30_of_alarmed,0.6652360515021459,S3,s7_S3_results
+EEG/b0/onset/6.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/onset/6.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/onset/24.0,se_pooled,0.5185185185185185,S3,s7_S3_results
+EEG/b0/onset/24.0,se_pw,0.6561096267736893,S3,s7_S3_results
+EEG/b0/onset/24.0,comp,0.6041666666666666,S3,s7_S3_results
+EEG/b0/onset/24.0,rate_median,19.60853146766707,S3,s7_S3_results
+EEG/b0/onset/24.0,alarmed,0.5185185185185185,S3,s7_S3_results
+EEG/b0/onset/24.0,tta_median,14.0,S3,s7_S3_results
+EEG/b0/onset/24.0,tta_q75,29.0,S3,s7_S3_results
+EEG/b0/onset/24.0,within10,0.2193732193732193,S3,s7_S3_results
+EEG/b0/onset/24.0,within30,0.396011396011396,S3,s7_S3_results
+EEG/b0/onset/24.0,within30_of_alarmed,0.7637362637362637,S3,s7_S3_results
+EEG/b0/onset/24.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/onset/24.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/hn1/2.0,se_pooled,0.168091168091168,S3,s7_S3_results
+EEG/b0/hn1/2.0,se_pw,0.341844977938728,S3,s7_S3_results
+EEG/b0/hn1/2.0,comp,0.7604166666666666,S3,s7_S3_results
+EEG/b0/hn1/2.0,rate_median,0.6256127386442905,S3,s7_S3_results
+EEG/b0/hn1/2.0,alarmed,0.168091168091168,S3,s7_S3_results
+EEG/b0/hn1/2.0,tta_median,27.5,S3,s7_S3_results
+EEG/b0/hn1/2.0,tta_q75,42.25,S3,s7_S3_results
+EEG/b0/hn1/2.0,within10,0.0256410256410256,S3,s7_S3_results
+EEG/b0/hn1/2.0,within30,0.0883190883190883,S3,s7_S3_results
+EEG/b0/hn1/2.0,within30_of_alarmed,0.5254237288135594,S3,s7_S3_results
+EEG/b0/hn1/2.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/hn1/2.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/hn1/6.0,se_pooled,0.2621082621082621,S3,s7_S3_results
+EEG/b0/hn1/6.0,se_pw,0.4624670894788082,S3,s7_S3_results
+EEG/b0/hn1/6.0,comp,0.71875,S3,s7_S3_results
+EEG/b0/hn1/6.0,rate_median,2.460231860436332,S3,s7_S3_results
+EEG/b0/hn1/6.0,alarmed,0.2621082621082621,S3,s7_S3_results
+EEG/b0/hn1/6.0,tta_median,23.5,S3,s7_S3_results
+EEG/b0/hn1/6.0,tta_q75,46.5,S3,s7_S3_results
+EEG/b0/hn1/6.0,within10,0.0569800569800569,S3,s7_S3_results
+EEG/b0/hn1/6.0,within30,0.1623931623931624,S3,s7_S3_results
+EEG/b0/hn1/6.0,within30_of_alarmed,0.6195652173913043,S3,s7_S3_results
+EEG/b0/hn1/6.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/hn1/6.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/hn1/24.0,se_pooled,0.4843304843304843,S3,s7_S3_results
+EEG/b0/hn1/24.0,se_pw,0.6336069182553558,S3,s7_S3_results
+EEG/b0/hn1/24.0,comp,0.6354166666666666,S3,s7_S3_results
+EEG/b0/hn1/24.0,rate_median,14.556851167757342,S3,s7_S3_results
+EEG/b0/hn1/24.0,alarmed,0.4843304843304843,S3,s7_S3_results
+EEG/b0/hn1/24.0,tta_median,17.0,S3,s7_S3_results
+EEG/b0/hn1/24.0,tta_q75,35.25,S3,s7_S3_results
+EEG/b0/hn1/24.0,within10,0.1709401709401709,S3,s7_S3_results
+EEG/b0/hn1/24.0,within30,0.3347578347578347,S3,s7_S3_results
+EEG/b0/hn1/24.0,within30_of_alarmed,0.6911764705882353,S3,s7_S3_results
+EEG/b0/hn1/24.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/hn1/24.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/hn3/2.0,se_pooled,0.1424501424501424,S3,s7_S3_results
+EEG/b0/hn3/2.0,se_pw,0.305162037037037,S3,s7_S3_results
+EEG/b0/hn3/2.0,comp,0.78125,S3,s7_S3_results
+EEG/b0/hn3/2.0,rate_median,0.5389717446009842,S3,s7_S3_results
+EEG/b0/hn3/2.0,alarmed,0.1424501424501424,S3,s7_S3_results
+EEG/b0/hn3/2.0,tta_median,31.0,S3,s7_S3_results
+EEG/b0/hn3/2.0,tta_q75,51.0,S3,s7_S3_results
+EEG/b0/hn3/2.0,within10,0.0128205128205128,S3,s7_S3_results
+EEG/b0/hn3/2.0,within30,0.0698005698005698,S3,s7_S3_results
+EEG/b0/hn3/2.0,within30_of_alarmed,0.49,S3,s7_S3_results
+EEG/b0/hn3/2.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/hn3/2.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/hn3/6.0,se_pooled,0.2535612535612536,S3,s7_S3_results
+EEG/b0/hn3/6.0,se_pw,0.4242869659275909,S3,s7_S3_results
+EEG/b0/hn3/6.0,comp,0.75,S3,s7_S3_results
+EEG/b0/hn3/6.0,rate_median,1.8893893924793168,S3,s7_S3_results
+EEG/b0/hn3/6.0,alarmed,0.2535612535612536,S3,s7_S3_results
+EEG/b0/hn3/6.0,tta_median,26.0,S3,s7_S3_results
+EEG/b0/hn3/6.0,tta_q75,48.0,S3,s7_S3_results
+EEG/b0/hn3/6.0,within10,0.047008547008547,S3,s7_S3_results
+EEG/b0/hn3/6.0,within30,0.1467236467236467,S3,s7_S3_results
+EEG/b0/hn3/6.0,within30_of_alarmed,0.5786516853932584,S3,s7_S3_results
+EEG/b0/hn3/6.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/hn3/6.0,n_patients,96.0,S3,s7_S3_results
+EEG/b0/hn3/24.0,se_pooled,0.4643874643874643,S3,s7_S3_results
+EEG/b0/hn3/24.0,se_pw,0.5858227211156898,S3,s7_S3_results
+EEG/b0/hn3/24.0,comp,0.6979166666666666,S3,s7_S3_results
+EEG/b0/hn3/24.0,rate_median,13.082140466032593,S3,s7_S3_results
+EEG/b0/hn3/24.0,alarmed,0.4643874643874643,S3,s7_S3_results
+EEG/b0/hn3/24.0,tta_median,19.5,S3,s7_S3_results
+EEG/b0/hn3/24.0,tta_q75,42.75,S3,s7_S3_results
+EEG/b0/hn3/24.0,within10,0.1495726495726495,S3,s7_S3_results
+EEG/b0/hn3/24.0,within30,0.3034188034188034,S3,s7_S3_results
+EEG/b0/hn3/24.0,within30_of_alarmed,0.6533742331288344,S3,s7_S3_results
+EEG/b0/hn3/24.0,n_seizures,702.0,S3,s7_S3_results
+EEG/b0/hn3/24.0,n_patients,96.0,S3,s7_S3_results
+EEG/evt/base/1.0,se_pooled,0.1391304347826087,S3,s7_S3_results
+EEG/evt/base/1.0,se_pw,0.2673352902804958,S3,s7_S3_results
+EEG/evt/base/1.0,comp,0.759493670886076,S3,s7_S3_results
+EEG/evt/base/1.0,rate_median,0.4215004244275107,S3,s7_S3_results
+EEG/evt/base/1.0,alarmed,0.1391304347826087,S3,s7_S3_results
+EEG/evt/base/1.0,tta_median,31.0,S3,s7_S3_results
+EEG/evt/base/1.0,tta_q75,47.25,S3,s7_S3_results
+EEG/evt/base/1.0,within10,0.0065217391304347,S3,s7_S3_results
+EEG/evt/base/1.0,within30,0.067391304347826,S3,s7_S3_results
+EEG/evt/base/1.0,within30_of_alarmed,0.484375,S3,s7_S3_results
+EEG/evt/base/1.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/base/1.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/base/2.0,se_pooled,0.1652173913043478,S3,s7_S3_results
+EEG/evt/base/2.0,se_pw,0.2997553816046966,S3,s7_S3_results
+EEG/evt/base/2.0,comp,0.8481012658227848,S3,s7_S3_results
+EEG/evt/base/2.0,rate_median,0.5373000671625084,S3,s7_S3_results
+EEG/evt/base/2.0,alarmed,0.1652173913043478,S3,s7_S3_results
+EEG/evt/base/2.0,tta_median,27.0,S3,s7_S3_results
+EEG/evt/base/2.0,tta_q75,44.0,S3,s7_S3_results
+EEG/evt/base/2.0,within10,0.008695652173913,S3,s7_S3_results
+EEG/evt/base/2.0,within30,0.0891304347826087,S3,s7_S3_results
+EEG/evt/base/2.0,within30_of_alarmed,0.5394736842105263,S3,s7_S3_results
+EEG/evt/base/2.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/base/2.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/base/6.0,se_pooled,0.2565217391304348,S3,s7_S3_results
+EEG/evt/base/6.0,se_pw,0.4142498369210698,S3,s7_S3_results
+EEG/evt/base/6.0,comp,0.9113924050632912,S3,s7_S3_results
+EEG/evt/base/6.0,rate_median,1.5282784579953372,S3,s7_S3_results
+EEG/evt/base/6.0,alarmed,0.2565217391304348,S3,s7_S3_results
+EEG/evt/base/6.0,tta_median,27.0,S3,s7_S3_results
+EEG/evt/base/6.0,tta_q75,40.75,S3,s7_S3_results
+EEG/evt/base/6.0,within10,0.0217391304347826,S3,s7_S3_results
+EEG/evt/base/6.0,within30,0.1347826086956521,S3,s7_S3_results
+EEG/evt/base/6.0,within30_of_alarmed,0.5254237288135594,S3,s7_S3_results
+EEG/evt/base/6.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/base/6.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/onset/1.0,se_pooled,0.1739130434782608,S3,s7_S3_results
+EEG/evt/onset/1.0,se_pw,0.3139921722113503,S3,s7_S3_results
+EEG/evt/onset/1.0,comp,0.6455696202531646,S3,s7_S3_results
+EEG/evt/onset/1.0,rate_median,0.4937566077092322,S3,s7_S3_results
+EEG/evt/onset/1.0,alarmed,0.1739130434782608,S3,s7_S3_results
+EEG/evt/onset/1.0,tta_median,30.5,S3,s7_S3_results
+EEG/evt/onset/1.0,tta_q75,46.25,S3,s7_S3_results
+EEG/evt/onset/1.0,within10,0.0260869565217391,S3,s7_S3_results
+EEG/evt/onset/1.0,within30,0.0869565217391304,S3,s7_S3_results
+EEG/evt/onset/1.0,within30_of_alarmed,0.5,S3,s7_S3_results
+EEG/evt/onset/1.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/onset/1.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/onset/2.0,se_pooled,0.1913043478260869,S3,s7_S3_results
+EEG/evt/onset/2.0,se_pw,0.3317906066536203,S3,s7_S3_results
+EEG/evt/onset/2.0,comp,0.7974683544303798,S3,s7_S3_results
+EEG/evt/onset/2.0,rate_median,0.5469981576798162,S3,s7_S3_results
+EEG/evt/onset/2.0,alarmed,0.1913043478260869,S3,s7_S3_results
+EEG/evt/onset/2.0,tta_median,30.5,S3,s7_S3_results
+EEG/evt/onset/2.0,tta_q75,46.0,S3,s7_S3_results
+EEG/evt/onset/2.0,within10,0.0282608695652173,S3,s7_S3_results
+EEG/evt/onset/2.0,within30,0.0956521739130434,S3,s7_S3_results
+EEG/evt/onset/2.0,within30_of_alarmed,0.5,S3,s7_S3_results
+EEG/evt/onset/2.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/onset/2.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/onset/6.0,se_pooled,0.25,S3,s7_S3_results
+EEG/evt/onset/6.0,se_pw,0.4003783431180691,S3,s7_S3_results
+EEG/evt/onset/6.0,comp,0.8860759493670886,S3,s7_S3_results
+EEG/evt/onset/6.0,rate_median,1.5977069945910962,S3,s7_S3_results
+EEG/evt/onset/6.0,alarmed,0.25,S3,s7_S3_results
+EEG/evt/onset/6.0,tta_median,31.0,S3,s7_S3_results
+EEG/evt/onset/6.0,tta_q75,46.0,S3,s7_S3_results
+EEG/evt/onset/6.0,within10,0.0413043478260869,S3,s7_S3_results
+EEG/evt/onset/6.0,within30,0.1239130434782608,S3,s7_S3_results
+EEG/evt/onset/6.0,within30_of_alarmed,0.4956521739130435,S3,s7_S3_results
+EEG/evt/onset/6.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/onset/6.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/hn1/1.0,se_pooled,0.1304347826086956,S3,s7_S3_results
+EEG/evt/hn1/1.0,se_pw,0.2987932159165036,S3,s7_S3_results
+EEG/evt/hn1/1.0,comp,0.7721518987341772,S3,s7_S3_results
+EEG/evt/hn1/1.0,rate_median,0.2906360691471648,S3,s7_S3_results
+EEG/evt/hn1/1.0,alarmed,0.1304347826086956,S3,s7_S3_results
+EEG/evt/hn1/1.0,tta_median,27.5,S3,s7_S3_results
+EEG/evt/hn1/1.0,tta_q75,46.5,S3,s7_S3_results
+EEG/evt/hn1/1.0,within10,0.0130434782608695,S3,s7_S3_results
+EEG/evt/hn1/1.0,within30,0.0739130434782608,S3,s7_S3_results
+EEG/evt/hn1/1.0,within30_of_alarmed,0.5666666666666667,S3,s7_S3_results
+EEG/evt/hn1/1.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/hn1/1.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/hn1/2.0,se_pooled,0.1456521739130434,S3,s7_S3_results
+EEG/evt/hn1/2.0,se_pw,0.3247292889758643,S3,s7_S3_results
+EEG/evt/hn1/2.0,comp,0.810126582278481,S3,s7_S3_results
+EEG/evt/hn1/2.0,rate_median,0.4882459312839059,S3,s7_S3_results
+EEG/evt/hn1/2.0,alarmed,0.1456521739130434,S3,s7_S3_results
+EEG/evt/hn1/2.0,tta_median,28.0,S3,s7_S3_results
+EEG/evt/hn1/2.0,tta_q75,46.5,S3,s7_S3_results
+EEG/evt/hn1/2.0,within10,0.0152173913043478,S3,s7_S3_results
+EEG/evt/hn1/2.0,within30,0.0804347826086956,S3,s7_S3_results
+EEG/evt/hn1/2.0,within30_of_alarmed,0.5522388059701493,S3,s7_S3_results
+EEG/evt/hn1/2.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/hn1/2.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/hn1/6.0,se_pooled,0.2043478260869565,S3,s7_S3_results
+EEG/evt/hn1/6.0,se_pw,0.4342857142857143,S3,s7_S3_results
+EEG/evt/hn1/6.0,comp,0.9240506329113924,S3,s7_S3_results
+EEG/evt/hn1/6.0,rate_median,1.2761149389635995,S3,s7_S3_results
+EEG/evt/hn1/6.0,alarmed,0.2043478260869565,S3,s7_S3_results
+EEG/evt/hn1/6.0,tta_median,25.5,S3,s7_S3_results
+EEG/evt/hn1/6.0,tta_q75,40.75,S3,s7_S3_results
+EEG/evt/hn1/6.0,within10,0.0282608695652173,S3,s7_S3_results
+EEG/evt/hn1/6.0,within30,0.117391304347826,S3,s7_S3_results
+EEG/evt/hn1/6.0,within30_of_alarmed,0.574468085106383,S3,s7_S3_results
+EEG/evt/hn1/6.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/hn1/6.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/hn3/1.0,se_pooled,0.1217391304347826,S3,s7_S3_results
+EEG/evt/hn3/1.0,se_pw,0.2683626875407697,S3,s7_S3_results
+EEG/evt/hn3/1.0,comp,0.759493670886076,S3,s7_S3_results
+EEG/evt/hn3/1.0,rate_median,0.3182531438548412,S3,s7_S3_results
+EEG/evt/hn3/1.0,alarmed,0.1217391304347826,S3,s7_S3_results
+EEG/evt/hn3/1.0,tta_median,32.0,S3,s7_S3_results
+EEG/evt/hn3/1.0,tta_q75,50.5,S3,s7_S3_results
+EEG/evt/hn3/1.0,within10,0.008695652173913,S3,s7_S3_results
+EEG/evt/hn3/1.0,within30,0.0565217391304347,S3,s7_S3_results
+EEG/evt/hn3/1.0,within30_of_alarmed,0.4642857142857143,S3,s7_S3_results
+EEG/evt/hn3/1.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/hn3/1.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/hn3/2.0,se_pooled,0.1521739130434782,S3,s7_S3_results
+EEG/evt/hn3/2.0,se_pw,0.3135812133072407,S3,s7_S3_results
+EEG/evt/hn3/2.0,comp,0.8354430379746836,S3,s7_S3_results
+EEG/evt/hn3/2.0,rate_median,0.5508564627874357,S3,s7_S3_results
+EEG/evt/hn3/2.0,alarmed,0.1521739130434782,S3,s7_S3_results
+EEG/evt/hn3/2.0,tta_median,30.5,S3,s7_S3_results
+EEG/evt/hn3/2.0,tta_q75,49.0,S3,s7_S3_results
+EEG/evt/hn3/2.0,within10,0.0108695652173913,S3,s7_S3_results
+EEG/evt/hn3/2.0,within30,0.0760869565217391,S3,s7_S3_results
+EEG/evt/hn3/2.0,within30_of_alarmed,0.5,S3,s7_S3_results
+EEG/evt/hn3/2.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/hn3/2.0,n_patients,79.0,S3,s7_S3_results
+EEG/evt/hn3/6.0,se_pooled,0.2065217391304347,S3,s7_S3_results
+EEG/evt/hn3/6.0,se_pw,0.3826386170906719,S3,s7_S3_results
+EEG/evt/hn3/6.0,comp,0.9240506329113924,S3,s7_S3_results
+EEG/evt/hn3/6.0,rate_median,1.728148126982313,S3,s7_S3_results
+EEG/evt/hn3/6.0,alarmed,0.2065217391304347,S3,s7_S3_results
+EEG/evt/hn3/6.0,tta_median,30.0,S3,s7_S3_results
+EEG/evt/hn3/6.0,tta_q75,48.5,S3,s7_S3_results
+EEG/evt/hn3/6.0,within10,0.0304347826086956,S3,s7_S3_results
+EEG/evt/hn3/6.0,within30,0.1043478260869565,S3,s7_S3_results
+EEG/evt/hn3/6.0,within30_of_alarmed,0.5052631578947369,S3,s7_S3_results
+EEG/evt/hn3/6.0,n_seizures,460.0,S3,s7_S3_results
+EEG/evt/hn3/6.0,n_patients,79.0,S3,s7_S3_results

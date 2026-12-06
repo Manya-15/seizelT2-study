@@ -174,6 +174,32 @@ exploratory.
 With E, six pre-registered changes to the pooled feature-level detector have now been tested on patients they were
 not designed on; E's -0.016 at 24 / 24 h fits the stage-4 and Idea C pattern above (none above about +0.04).
 
+## Stage 7 result (run on Kaggle 6 Dec 2026): no component retained; Idea 1 fails at a matched alarm rate
+
+Full report: [STAGE7_REPORT.md](STAGE7_REPORT.md). Every decision was mapped from `RULES7` / `RULES7S`, which were fixed
+before the runs.
+
+| Item | Decision |
+| --- | --- |
+| Time-to-alarm (Idea 7) | descriptive co-endpoint only (T1, T3 fail: modality and post-processor differences ≤ 4 s) |
+| Onset weighting | not retained (median change 0 s; Se_pooled −0.046 at B0 k = 24) |
+| Top-push as hard negatives (hn1, hn3) | discarded (Se −0.04 to −0.10, alarms later in 71–84 % of seizures for hn3) |
+| Idea 1 v2 vs pooled cutoff at a matched rate (M) | **fail**: compliance −0.03 to +0.09, all intervals include 0 |
+| Idea 1 vs empirical day-1 quantile (M-B2) | **fail**: B2 does as well where it can be matched |
+
+Two post-hoc findings come out of the review:
+- **Corrected latency.** Stage 6's latency was measured at the base level. At the applied cutoff it is about 8 to 16 s
+  longer (median 18 s at k = 6, 11 s at k = 24).
+- **Idea 1 misses its coverage target.** It does not reach 1 − δ = 0.90 at low budgets (v2: 0.59 at k = 0.29).
+
+**Open decision:** how the research direction proceeds now that the per-patient alarm-budget method has no measured
+advantage over a pooled cutoff at the same alarm rate.
+
+**Next step chosen (6 Dec 2026):** a paper built on a one-time evaluation of the frozen detector on the locked patients.
+- Protocol: [STAGE8_SPEC.md](STAGE8_SPEC.md), draft.
+- Notebook: `kaggle/s8_heldout.ipynb`, built and checked on synthetic data only, not run.
+- The spec must be pushed before the locked run.
+
 ## Idea D: pending
 
 Four Kaggle notebooks (`kaggle/s5_D1_motor.ipynb` .. `s5_D4_lobe.ipynb`, one per category pair) are built and checked;

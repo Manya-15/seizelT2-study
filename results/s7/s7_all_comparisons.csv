@@ -1,0 +1,1590 @@
+path,measure,diff,ci_lo,ci_hi,session,source
+V/v2_minus_v1/0.29,se_pooled,0.1369565217391304,0.0680533039218291,0.2154311149910671,S1,s7_S1_results
+V/v2_minus_v1/0.29,se_pw,0.1903326810176125,0.118202350065304,0.2704961762282415,S1,s7_S1_results
+V/v2_minus_v1/0.29,comp,-0.2911392405063291,-0.3924050632911392,-0.189873417721519,S1,s7_S1_results
+V/v2_minus_v1/0.29,tta_paired_median,-4.0,-7.0,0.0,S1,s7_S1_results
+V/v2_minus_v1/0.29,within30,0.0978260869565217,0.0406060543784294,0.1564422394724761,S1,s7_S1_results
+V/v2_minus_v1/0.29,within30_of_alarmed,0.1694805194805194,0.0405743081107022,0.2269799416654967,S1,s7_S1_results
+V/v2_minus_v1/0.29,n_coalarmed,77.0,,,S1,s7_S1_results
+V/v2_minus_v1/1.0,se_pooled,0.0782608695652174,0.0316135901131323,0.13015891728756,S1,s7_S1_results
+V/v2_minus_v1/1.0,se_pw,0.1207045009784735,0.057594208437761,0.1889495520566948,S1,s7_S1_results
+V/v2_minus_v1/1.0,comp,-0.2531645569620252,-0.3544303797468354,-0.1645569620253164,S1,s7_S1_results
+V/v2_minus_v1/1.0,tta_paired_median,-3.5,-6.0,0.0,S1,s7_S1_results
+V/v2_minus_v1/1.0,within30,0.067391304347826,0.0195091547868387,0.1223085474781808,S1,s7_S1_results
+V/v2_minus_v1/1.0,within30_of_alarmed,0.1040723981900452,-0.0273334249328031,0.166146656431679,S1,s7_S1_results
+V/v2_minus_v1/1.0,n_coalarmed,114.0,,,S1,s7_S1_results
+V/v2_minus_v1/2.0,se_pooled,0.0413043478260869,0.0027161231884058,0.0792370303679189,S1,s7_S1_results
+V/v2_minus_v1/2.0,se_pw,0.040521852576647,-0.0131216834339369,0.0931063155247271,S1,s7_S1_results
+V/v2_minus_v1/2.0,comp,-0.2025316455696202,-0.2911392405063291,-0.1139240506329114,S1,s7_S1_results
+V/v2_minus_v1/2.0,tta_paired_median,-1.0,-2.0,0.0,S1,s7_S1_results
+V/v2_minus_v1/2.0,within30,0.0434782608695652,0.0065993990228717,0.0830583060539846,S1,s7_S1_results
+V/v2_minus_v1/2.0,within30_of_alarmed,0.0660218671152229,-0.0009065604136133,0.1387870656609881,S1,s7_S1_results
+V/v2_minus_v1/2.0,n_coalarmed,139.0,,,S1,s7_S1_results
+V/v2_minus_v1/6.0,se_pooled,-0.017391304347826,-0.0423596632961534,0.0015837051255447,S1,s7_S1_results
+V/v2_minus_v1/6.0,se_pw,-0.0396198272158846,-0.0910559470919059,0.0030367818019225,S1,s7_S1_results
+V/v2_minus_v1/6.0,comp,0.0126582278481012,-0.0632911392405063,0.0886075949367087,S1,s7_S1_results
+V/v2_minus_v1/6.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+V/v2_minus_v1/6.0,within30,-0.0065217391304347,-0.0468936011904761,0.0232573201590552,S1,s7_S1_results
+V/v2_minus_v1/6.0,within30_of_alarmed,0.0107921318447634,-0.0785596026490066,0.0688037120776998,S1,s7_S1_results
+V/v2_minus_v1/6.0,n_coalarmed,187.0,,,S1,s7_S1_results
+V/v2_minus_v1/24.0,se_pooled,-0.0456521739130435,-0.0880017045454545,-0.012104561377233,S1,s7_S1_results
+V/v2_minus_v1/24.0,se_pw,-0.05119439567485,-0.0924971998769449,-0.0174150056616301,S1,s7_S1_results
+V/v2_minus_v1/24.0,comp,0.2531645569620253,0.139240506329114,0.3547468354430363,S1,s7_S1_results
+V/v2_minus_v1/24.0,tta_paired_median,0.0,0.0,1.5,S1,s7_S1_results
+V/v2_minus_v1/24.0,within30,-0.0499999999999999,-0.0804214748100197,-0.0177156652692479,S1,s7_S1_results
+V/v2_minus_v1/24.0,within30_of_alarmed,-0.0219483394833948,-0.0617278798032429,0.0469249014048735,S1,s7_S1_results
+V/v2_minus_v1/24.0,n_coalarmed,247.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B0/0.29,se_pooled,0.0760869565217391,-0.0112973404413538,0.1605013052700276,S1,s7_S1_results
+M/nominal_v2_minus/B0/0.29,se_pw,0.0783416861565876,-0.0155775653843931,0.1659057244682034,S1,s7_S1_results
+M/nominal_v2_minus/B0/0.29,comp,-0.2025316455696203,-0.3291139240506329,-0.0632911392405063,S1,s7_S1_results
+M/nominal_v2_minus/B0/0.29,tta_paired_median,-2.0,-6.0,0.0,S1,s7_S1_results
+M/nominal_v2_minus/B0/0.29,within30,0.0739130434782608,0.0103775175228462,0.1417251562616265,S1,s7_S1_results
+M/nominal_v2_minus/B0/0.29,within30_of_alarmed,0.1547619047619047,0.0312403549382716,0.2521769402211817,S1,s7_S1_results
+M/nominal_v2_minus/B0/0.29,n_coalarmed,88.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B0/1.0,se_pooled,0.0021739130434783,-0.065120419570768,0.0651394857282604,S1,s7_S1_results
+M/nominal_v2_minus/B0/1.0,se_pw,0.0235987144607258,-0.0559706912094407,0.103188853549965,S1,s7_S1_results
+M/nominal_v2_minus/B0/1.0,comp,-0.0126582278481012,-0.139240506329114,0.1265822784810126,S1,s7_S1_results
+M/nominal_v2_minus/B0/1.0,tta_paired_median,0.0,-2.0,1.0,S1,s7_S1_results
+M/nominal_v2_minus/B0/1.0,within30,-0.0130434782608695,-0.0823977300295712,0.0498255692163908,S1,s7_S1_results
+M/nominal_v2_minus/B0/1.0,within30_of_alarmed,-0.0429136566907464,-0.1990352821162234,0.0539729061441736,S1,s7_S1_results
+M/nominal_v2_minus/B0/1.0,n_coalarmed,124.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B0/2.0,se_pooled,-0.0369565217391304,-0.0944138769538293,0.0195184613901474,S1,s7_S1_results
+M/nominal_v2_minus/B0/2.0,se_pw,-0.0252369019776303,-0.1130820866402115,0.0572228703217559,S1,s7_S1_results
+M/nominal_v2_minus/B0/2.0,comp,0.0632911392405063,-0.0759493670886076,0.2151898734177214,S1,s7_S1_results
+M/nominal_v2_minus/B0/2.0,tta_paired_median,0.0,0.0,2.0,S1,s7_S1_results
+M/nominal_v2_minus/B0/2.0,within30,-0.0521739130434782,-0.1148709410849698,-0.00173487544484,S1,s7_S1_results
+M/nominal_v2_minus/B0/2.0,within30_of_alarmed,-0.0810537663387682,-0.2367161716171617,-0.0058040654997178,S1,s7_S1_results
+M/nominal_v2_minus/B0/2.0,n_coalarmed,144.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B0/6.0,se_pooled,-0.0913043478260869,-0.1698543873261038,-0.021736417564928,S1,s7_S1_results
+M/nominal_v2_minus/B0/6.0,se_pw,-0.0960522966286414,-0.1790285304134838,-0.0171327606787972,S1,s7_S1_results
+M/nominal_v2_minus/B0/6.0,comp,0.1518987341772151,0.0253164556962024,0.2911392405063291,S1,s7_S1_results
+M/nominal_v2_minus/B0/6.0,tta_paired_median,0.0,0.0,5.0,S1,s7_S1_results
+M/nominal_v2_minus/B0/6.0,within30,-0.0978260869565217,-0.1666666666666666,-0.0351671291782294,S1,s7_S1_results
+M/nominal_v2_minus/B0/6.0,within30_of_alarmed,-0.0777223230490018,-0.1741226232075679,-0.0146098553942256,S1,s7_S1_results
+M/nominal_v2_minus/B0/6.0,n_coalarmed,181.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B0/24.0,se_pooled,-0.1717391304347826,-0.3084146892262794,-0.0307679180887372,S1,s7_S1_results
+M/nominal_v2_minus/B0/24.0,se_pw,-0.0450147512793687,-0.0957671384830574,-0.0039570477489684,S1,s7_S1_results
+M/nominal_v2_minus/B0/24.0,comp,0.189873417721519,0.0506329113924051,0.3291139240506329,S1,s7_S1_results
+M/nominal_v2_minus/B0/24.0,tta_paired_median,0.0,0.0,2.0,S1,s7_S1_results
+M/nominal_v2_minus/B0/24.0,within30,-0.1282608695652174,-0.2470930232558139,-0.0065945418694411,S1,s7_S1_results
+M/nominal_v2_minus/B0/24.0,within30_of_alarmed,0.0156474164133738,-0.028780338161926,0.0687507162641503,S1,s7_S1_results
+M/nominal_v2_minus/B0/24.0,n_coalarmed,246.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B2/0.29,se_pooled,-0.0913043478260869,-0.1601597090449082,-0.0543196852390648,S1,s7_S1_results
+M/nominal_v2_minus/B2/0.29,se_pw,-0.1734768427919112,-0.254786394557823,-0.1060439682539682,S1,s7_S1_results
+M/nominal_v2_minus/B2/0.29,comp,0.430379746835443,0.3164556962025316,0.5443037974683544,S1,s7_S1_results
+M/nominal_v2_minus/B2/0.29,tta_paired_median,2.0,1.0,5.5,S1,s7_S1_results
+M/nominal_v2_minus/B2/0.29,within30,-0.0934782608695652,-0.1583584543086647,-0.0532249485243651,S1,s7_S1_results
+M/nominal_v2_minus/B2/0.29,within30_of_alarmed,-0.1192307692307692,-0.2301135442988279,-0.043950679108698,S1,s7_S1_results
+M/nominal_v2_minus/B2/0.29,n_coalarmed,140.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B2/1.0,se_pooled,-0.0630434782608695,-0.1146776978417265,-0.0333320126782884,S1,s7_S1_results
+M/nominal_v2_minus/B2/1.0,se_pw,-0.11955642530985,-0.189083882275132,-0.0623940308517774,S1,s7_S1_results
+M/nominal_v2_minus/B2/1.0,comp,0.3417721518987342,0.240506329113924,0.4556962025316455,S1,s7_S1_results
+M/nominal_v2_minus/B2/1.0,tta_paired_median,0.0,0.0,3.5,S1,s7_S1_results
+M/nominal_v2_minus/B2/1.0,within30,-0.0739130434782608,-0.1305715153446318,-0.0391736528396976,S1,s7_S1_results
+M/nominal_v2_minus/B2/1.0,within30_of_alarmed,-0.1034978093801622,-0.2086772480627872,-0.0454855924356998,S1,s7_S1_results
+M/nominal_v2_minus/B2/1.0,n_coalarmed,153.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B2/2.0,se_pooled,-0.0826086956521739,-0.1352953432649234,-0.0506107319244547,S1,s7_S1_results
+M/nominal_v2_minus/B2/2.0,se_pw,-0.1530716115380332,-0.2309122023809524,-0.0900500966324261,S1,s7_S1_results
+M/nominal_v2_minus/B2/2.0,comp,0.3924050632911393,0.2784810126582279,0.5063291139240507,S1,s7_S1_results
+M/nominal_v2_minus/B2/2.0,tta_paired_median,2.0,1.0,5.0,S1,s7_S1_results
+M/nominal_v2_minus/B2/2.0,within30,-0.1043478260869565,-0.1778836522087548,-0.0639815301120448,S1,s7_S1_results
+M/nominal_v2_minus/B2/2.0,within30_of_alarmed,-0.1343878290268051,-0.2730430567812983,-0.0712048150039723,S1,s7_S1_results
+M/nominal_v2_minus/B2/2.0,n_coalarmed,164.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B2/6.0,se_pooled,-0.1021739130434782,-0.1573873710701416,-0.0654205607476635,S1,s7_S1_results
+M/nominal_v2_minus/B2/6.0,se_pw,-0.1450527550126614,-0.2103858846526964,-0.0835088515621933,S1,s7_S1_results
+M/nominal_v2_minus/B2/6.0,comp,0.4683544303797468,0.3544303797468354,0.5822784810126582,S1,s7_S1_results
+M/nominal_v2_minus/B2/6.0,tta_paired_median,4.0,2.0,7.0,S1,s7_S1_results
+M/nominal_v2_minus/B2/6.0,within30,-0.1282608695652173,-0.1886303126645731,-0.0856590142453674,S1,s7_S1_results
+M/nominal_v2_minus/B2/6.0,within30_of_alarmed,-0.1216078170108816,-0.2147251672346333,-0.0572257498472891,S1,s7_S1_results
+M/nominal_v2_minus/B2/6.0,n_coalarmed,190.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B2/24.0,se_pooled,-0.0913043478260869,-0.1372231119553641,-0.0462875375375375,S1,s7_S1_results
+M/nominal_v2_minus/B2/24.0,se_pw,-0.0757542588648502,-0.123936844619009,-0.0363447048391689,S1,s7_S1_results
+M/nominal_v2_minus/B2/24.0,comp,0.4810126582278481,0.3670886075949367,0.5949367088607594,S1,s7_S1_results
+M/nominal_v2_minus/B2/24.0,tta_paired_median,2.0,1.0,3.0,S1,s7_S1_results
+M/nominal_v2_minus/B2/24.0,within30,-0.1043478260869564,-0.1318687906817403,-0.0720189922691144,S1,s7_S1_results
+M/nominal_v2_minus/B2/24.0,within30_of_alarmed,-0.0475890410958903,-0.0939509309696738,0.0178172201876013,S1,s7_S1_results
+M/nominal_v2_minus/B2/24.0,n_coalarmed,250.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B3/0.29,se_pooled,-0.008695652173913,-0.0256410256410256,0.010167157275021,S1,s7_S1_results
+M/nominal_v2_minus/B3/0.29,se_pw,-0.0007240704500978,-0.0414639639639639,0.0409828743028743,S1,s7_S1_results
+M/nominal_v2_minus/B3/0.29,comp,0.0886075949367087,0.0126582278481013,0.1645569620253164,S1,s7_S1_results
+M/nominal_v2_minus/B3/0.29,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+M/nominal_v2_minus/B3/0.29,within30,-0.0130434782608695,-0.0255770870220998,-0.0028483992467043,S1,s7_S1_results
+M/nominal_v2_minus/B3/0.29,within30_of_alarmed,-0.027579365079365,-0.0833437395937396,0.0069815370509292,S1,s7_S1_results
+M/nominal_v2_minus/B3/0.29,n_coalarmed,136.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B3/1.0,se_pooled,0.0195652173913043,0.0,0.049612222043483,S1,s7_S1_results
+M/nominal_v2_minus/B3/1.0,se_pw,0.0531963470319634,0.0138870614035087,0.1025520833333333,S1,s7_S1_results
+M/nominal_v2_minus/B3/1.0,comp,0.0379746835443038,-0.0379746835443037,0.1139240506329114,S1,s7_S1_results
+M/nominal_v2_minus/B3/1.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+M/nominal_v2_minus/B3/1.0,within30,0.0065217391304347,-0.0067575210957564,0.022846286247739,S1,s7_S1_results
+M/nominal_v2_minus/B3/1.0,within30_of_alarmed,-0.0118464052287581,-0.0992565412977251,0.0409513197427556,S1,s7_S1_results
+M/nominal_v2_minus/B3/1.0,n_coalarmed,142.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B3/2.0,se_pooled,0.0434782608695651,0.0180316075008845,0.0863518864209773,S1,s7_S1_results
+M/nominal_v2_minus/B3/2.0,se_pw,0.0768134377038486,0.0336889616206008,0.1315071313057186,S1,s7_S1_results
+M/nominal_v2_minus/B3/2.0,comp,0.0,-0.0379746835443037,0.0379746835443037,S1,s7_S1_results
+M/nominal_v2_minus/B3/2.0,tta_paired_median,0.0,-1.0,0.0,S1,s7_S1_results
+M/nominal_v2_minus/B3/2.0,within30,0.0282608695652173,0.0063349865977969,0.0574728389230042,S1,s7_S1_results
+M/nominal_v2_minus/B3/2.0,within30_of_alarmed,0.0140582655826558,-0.0901378803332927,0.0864310910254358,S1,s7_S1_results
+M/nominal_v2_minus/B3/2.0,n_coalarmed,143.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B3/6.0,se_pooled,0.0999999999999999,0.0527205689134148,0.1820266869145975,S1,s7_S1_results
+M/nominal_v2_minus/B3/6.0,se_pw,0.1668721461187214,0.098228231292517,0.2456559976743578,S1,s7_S1_results
+M/nominal_v2_minus/B3/6.0,comp,-0.1012658227848101,-0.1645569620253164,-0.0379746835443037,S1,s7_S1_results
+M/nominal_v2_minus/B3/6.0,tta_paired_median,-2.0,-4.0,-1.0,S1,s7_S1_results
+M/nominal_v2_minus/B3/6.0,within30,0.0978260869565217,0.0567920850489286,0.1527789313399778,S1,s7_S1_results
+M/nominal_v2_minus/B3/6.0,within30_of_alarmed,0.1073830409356725,0.0122421683027752,0.1703813187605006,S1,s7_S1_results
+M/nominal_v2_minus/B3/6.0,n_coalarmed,143.0,,,S1,s7_S1_results
+M/nominal_v2_minus/B3/24.0,se_pooled,0.2304347826086956,0.159749236938177,0.3483750091841983,S1,s7_S1_results
+M/nominal_v2_minus/B3/24.0,se_pw,0.3451369863013699,0.2585428231292517,0.4398372007406759,S1,s7_S1_results
+M/nominal_v2_minus/B3/24.0,comp,-0.1645569620253164,-0.2531645569620253,-0.0886075949367088,S1,s7_S1_results
+M/nominal_v2_minus/B3/24.0,tta_paired_median,-12.0,-16.0,-8.0,S1,s7_S1_results
+M/nominal_v2_minus/B3/24.0,within30,0.2739130434782608,0.1918796249843221,0.3784016775396084,S1,s7_S1_results
+M/nominal_v2_minus/B3/24.0,within30_of_alarmed,0.2772777777777778,0.1451137343023531,0.3577002962307766,S1,s7_S1_results
+M/nominal_v2_minus/B3/24.0,n_coalarmed,144.0,,,S1,s7_S1_results
+M/matched/0.29/B0/v2_minus,se_pooled,-0.0043478260869564,-0.0804894986449864,0.0566704545454545,S1,s7_S1_results
+M/matched/0.29/B0/v2_minus,se_pw,-0.0057721986221818,-0.1005517821828798,0.0917092774165141,S1,s7_S1_results
+M/matched/0.29/B0/v2_minus,comp,0.0886075949367087,-0.0379746835443038,0.2278481012658227,S1,s7_S1_results
+M/matched/0.29/B0/v2_minus,tta_paired_median,0.0,-1.0,1.5,S1,s7_S1_results
+M/matched/0.29/B0/v2_minus,within30,-0.008695652173913,-0.0838001839064506,0.0549464285714285,S1,s7_S1_results
+M/matched/0.29/B0/v2_minus,within30_of_alarmed,-0.0210261569416498,-0.196684559478677,0.0846178208618389,S1,s7_S1_results
+M/matched/0.29/B0/v2_minus,n_coalarmed,112.0,,,S1,s7_S1_results
+M/matched/0.29/B2/v2_minus,se_pooled,-0.0239130434782608,-0.0446434110244594,-0.0089279090716405,S1,s7_S1_results
+M/matched/0.29/B2/v2_minus,se_pw,-0.027651663405088,-0.0582639961389961,-0.0053512463670913,S1,s7_S1_results
+M/matched/0.29/B2/v2_minus,comp,0.1518987341772151,0.0759493670886076,0.240506329113924,S1,s7_S1_results
+M/matched/0.29/B2/v2_minus,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+M/matched/0.29/B2/v2_minus,within30,-0.0260869565217391,-0.0452397562050227,-0.0098262120213339,S1,s7_S1_results
+M/matched/0.29/B2/v2_minus,within30_of_alarmed,-0.0425260170293283,-0.0873772013244135,0.0024294152072134,S1,s7_S1_results
+M/matched/0.29/B2/v2_minus,n_coalarmed,140.0,,,S1,s7_S1_results
+M/matched/1.0/B0/v2_minus,se_pooled,-0.0065217391304347,-0.0718174215836806,0.0568926432848588,S1,s7_S1_results
+M/matched/1.0/B0/v2_minus,se_pw,0.0129137829538764,-0.0682290742466261,0.0951108665464474,S1,s7_S1_results
+M/matched/1.0/B0/v2_minus,comp,0.0506329113924051,-0.0886075949367088,0.1772151898734177,S1,s7_S1_results
+M/matched/1.0/B0/v2_minus,tta_paired_median,0.0,-1.0,1.0,S1,s7_S1_results
+M/matched/1.0/B0/v2_minus,within30,-0.0260869565217391,-0.090092992477013,0.0303934968423774,S1,s7_S1_results
+M/matched/1.0/B0/v2_minus,within30_of_alarmed,-0.0668677727501256,-0.1961605530013244,0.0087171743006499,S1,s7_S1_results
+M/matched/1.0/B0/v2_minus,n_coalarmed,126.0,,,S1,s7_S1_results
+M/matched/1.0/B2/v2_minus,se_pooled,0.0043478260869565,-0.0152701115678214,0.0291680194805194,S1,s7_S1_results
+M/matched/1.0/B2/v2_minus,se_pw,0.0262687540769732,-0.0040837188208616,0.0655707762557077,S1,s7_S1_results
+M/matched/1.0/B2/v2_minus,comp,0.0759493670886076,0.0126582278481012,0.1518987341772152,S1,s7_S1_results
+M/matched/1.0/B2/v2_minus,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+M/matched/1.0/B2/v2_minus,within30,-0.0065217391304348,-0.0231217587708219,0.0103640436096718,S1,s7_S1_results
+M/matched/1.0/B2/v2_minus,within30_of_alarmed,-0.0267930571787213,-0.08418718319652,0.0193264292169616,S1,s7_S1_results
+M/matched/1.0/B2/v2_minus,n_coalarmed,146.0,,,S1,s7_S1_results
+M/matched/2.0/B0/v2_minus,se_pooled,-0.008695652173913,-0.0703550793615655,0.0553359683794466,S1,s7_S1_results
+M/matched/2.0/B0/v2_minus,se_pw,-0.0044149841694111,-0.089532664323495,0.0792867961752022,S1,s7_S1_results
+M/matched/2.0/B0/v2_minus,comp,-0.0253164556962024,-0.1645569620253164,0.101582278481011,S1,s7_S1_results
+M/matched/2.0/B0/v2_minus,tta_paired_median,0.0,-1.0,1.0,S1,s7_S1_results
+M/matched/2.0/B0/v2_minus,within30,-0.0282608695652173,-0.0918803418803418,0.0277081826570566,S1,s7_S1_results
+M/matched/2.0/B0/v2_minus,within30_of_alarmed,-0.06431475029036,-0.2152656739811911,0.0128368585605428,S1,s7_S1_results
+M/matched/2.0/B0/v2_minus,n_coalarmed,137.0,,,S1,s7_S1_results
+M/matched/2.0/B2/v2_minus,se_pooled,0.0282608695652173,0.0084340336682761,0.0627697556854928,S1,s7_S1_results
+M/matched/2.0/B2/v2_minus,se_pw,0.0498858447488584,0.0175525219298245,0.0921142694063927,S1,s7_S1_results
+M/matched/2.0/B2/v2_minus,comp,0.0,-0.0379746835443037,0.0379746835443037,S1,s7_S1_results
+M/matched/2.0/B2/v2_minus,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+M/matched/2.0/B2/v2_minus,within30,0.0152173913043478,-0.0019935657779559,0.0408725565843621,S1,s7_S1_results
+M/matched/2.0/B2/v2_minus,within30_of_alarmed,-0.0008883863673073,-0.0763471304630961,0.0598599137931032,S1,s7_S1_results
+M/matched/2.0/B2/v2_minus,n_coalarmed,150.0,,,S1,s7_S1_results
+M/matched/6.0/B0/v2_minus,se_pooled,-0.0239130434782608,-0.0812945042738814,0.0430493353661441,S1,s7_S1_results
+M/matched/6.0/B0/v2_minus,se_pw,-0.0131527532496459,-0.0837848556924201,0.0569657971775412,S1,s7_S1_results
+M/matched/6.0/B0/v2_minus,comp,-0.0253164556962025,-0.1392405063291139,0.0886075949367087,S1,s7_S1_results
+M/matched/6.0/B0/v2_minus,tta_paired_median,0.0,-1.0,1.0,S1,s7_S1_results
+M/matched/6.0/B0/v2_minus,within30,-0.0195652173913043,-0.0812528707349081,0.040820014752889,S1,s7_S1_results
+M/matched/6.0/B0/v2_minus,within30_of_alarmed,-0.0096360303744436,-0.1283865650721135,0.0602710768736377,S1,s7_S1_results
+M/matched/6.0/B0/v2_minus,n_coalarmed,170.0,,,S1,s7_S1_results
+M/matched/6.0/B2/v2_minus,se_pooled,0.017391304347826,-0.0104177562761506,0.0498109078547602,S1,s7_S1_results
+M/matched/6.0/B2/v2_minus,se_pw,-0.0058806262230919,-0.0454221277399849,0.0273968661665578,S1,s7_S1_results
+M/matched/6.0/B2/v2_minus,comp,0.0126582278481012,-0.0379746835443037,0.0759493670886075,S1,s7_S1_results
+M/matched/6.0/B2/v2_minus,tta_paired_median,0.0,-1.0,0.0,S1,s7_S1_results
+M/matched/6.0/B2/v2_minus,within30,0.017391304347826,-0.0201729106628242,0.0478276178812002,S1,s7_S1_results
+M/matched/6.0/B2/v2_minus,within30_of_alarmed,0.0157316367842683,-0.0854825950473687,0.0653027285516142,S1,s7_S1_results
+M/matched/6.0/B2/v2_minus,n_coalarmed,176.0,,,S1,s7_S1_results
+M/matched/24.0/B0/v2_minus,se_pooled,-0.1130434782608695,-0.2337272572932288,0.0083337682672234,S1,s7_S1_results
+M/matched/24.0/B0/v2_minus,se_pw,-0.0200152156834415,-0.0635183034491054,0.0213806628056629,S1,s7_S1_results
+M/matched/24.0/B0/v2_minus,comp,-0.0126582278481012,-0.1265822784810126,0.1012658227848101,S1,s7_S1_results
+M/matched/24.0/B0/v2_minus,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+M/matched/24.0/B0/v2_minus,within30,-0.0652173913043477,-0.1722318636647904,0.0476226012793177,S1,s7_S1_results
+M/matched/24.0/B0/v2_minus,within30_of_alarmed,0.0404768211920529,-0.0001215674412535,0.0841634345384344,S1,s7_S1_results
+M/matched/24.0/B0/v2_minus,n_coalarmed,241.0,,,S1,s7_S1_results
+M/matched/24.0/B2/v2_minus,se_pooled,-0.0086956521739131,-0.0548420874852221,0.0289872618170333,S1,s7_S1_results
+M/matched/24.0/B2/v2_minus,se_pw,-0.0028382312912883,-0.0226511497809406,0.0161671726661533,S1,s7_S1_results
+M/matched/24.0/B2/v2_minus,comp,0.0379746835443037,-0.0379746835443038,0.1139240506329114,S1,s7_S1_results
+M/matched/24.0/B2/v2_minus,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+M/matched/24.0/B2/v2_minus,within30,0.0130434782608695,-0.0427442528735631,0.0593631988152535,S1,s7_S1_results
+M/matched/24.0/B2/v2_minus,within30_of_alarmed,0.0364094488188977,-0.02541617804944,0.0783990397455283,S1,s7_S1_results
+M/matched/24.0/B2/v2_minus,n_coalarmed,240.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/0.29,se_pooled,-0.0091448740574362,-0.0424652779629837,0.0436894406702318,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/0.29,se_pw,0.0285385778901167,-0.0453292022870877,0.099310279860984,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/0.29,comp,-0.2025316455696202,-0.3164556962025316,-0.10126582278481,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/0.29,tta_paired_median,0.0,-1.0,0.0,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/0.29,within30,0.0080137975292796,-0.0172275433500759,0.0482594132731752,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/0.29,within30_of_alarmed,0.0428571428571429,-0.0325261656276762,0.134241404323912,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/0.29,n_coalarmed,131.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/1.0,se_pooled,-0.0208005775709931,-0.049115470282949,0.0197876618243912,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/1.0,se_pw,0.0205272513171463,-0.0273542693982878,0.0718337130631805,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/1.0,comp,-0.189873417721519,-0.3037974683544304,-0.0759493670886076,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/1.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/1.0,within30,0.0050537461896358,-0.0172888883207708,0.0400446786990563,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/1.0,within30_of_alarmed,0.051088680047956,-0.004512866033671,0.128057150624714,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/1.0,n_coalarmed,147.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/2.0,se_pooled,-0.0299534734477779,-0.061171454468282,0.0119785232357252,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/2.0,se_pw,0.0083721834709203,-0.0394917627699085,0.0617142687074829,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/2.0,comp,-0.139240506329114,-0.2405063291139241,-0.0379746835443037,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/2.0,tta_paired_median,0.0,-1.0,0.0,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/2.0,within30,-8.021819348630332e-05,-0.0251901098091762,0.0418001780027791,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/2.0,within30_of_alarmed,0.050089568692297,-0.0122151150144107,0.1554281802647016,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/2.0,n_coalarmed,155.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/6.0,se_pooled,-0.0182095299213861,-0.0477389794058091,0.0255329902304372,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/6.0,se_pw,0.0612147512690121,0.0055052959637058,0.1224945682638165,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/6.0,comp,-0.1392405063291139,-0.2278481012658227,-0.0632911392405063,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/6.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/6.0,within30,-0.0142948820792556,-0.0430496409537392,0.0261399065228067,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/6.0,within30_of_alarmed,-0.0065912444663059,-0.0749498720028225,0.0618473881404916,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/6.0,n_coalarmed,188.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/24.0,se_pooled,-0.0287181132680891,-0.0581787106331616,0.0182409888967894,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/24.0,se_pw,0.0348400555739109,-0.0128871550965706,0.0842065057394005,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/24.0,comp,-0.189873417721519,-0.2911392405063291,-0.1012658227848101,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/24.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/24.0,within30,-0.0427803625862345,-0.0674228137912348,-0.0049746909066711,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/24.0,within30_of_alarmed,-0.0378064516129033,-0.0796122923057771,-0.0049249919272282,S1,s7_S1_results
+SENS/minus_primary/T_c 12 h/24.0,n_coalarmed,243.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/0.29,se_pooled,0.0225831887714871,-0.0816332845966593,0.067897471850276,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/0.29,se_pw,-0.0054142820456378,-0.0926386527215474,0.0824576691028781,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/0.29,comp,0.0476190476190475,-0.0317460317460317,0.1428571428571429,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/0.29,tta_paired_median,0.0,0.0,4.0,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/0.29,within30,0.0046890606108395,-0.0448482385608134,0.028226226469716,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/0.29,within30_of_alarmed,-0.0179924242424242,-0.1047388586408549,0.1189386317907445,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/0.29,n_coalarmed,95.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/1.0,se_pooled,0.0298270514640172,-0.081456169479808,0.077840589012918,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/1.0,se_pw,-0.0401230831315576,-0.1206690401671421,0.0385347434807256,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/1.0,comp,0.0634920634920634,-0.0317460317460317,0.1587301587301587,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/1.0,tta_paired_median,0.0,0.0,3.0,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/1.0,within30,0.0028491825684697,-0.06344570614152,0.0330778422765062,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/1.0,within30_of_alarmed,-0.0319148936170212,-0.1396904761904761,0.0604949874686717,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/1.0,n_coalarmed,104.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/2.0,se_pooled,0.0422330862639962,-0.0726257535217931,0.0891513899967086,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/2.0,se_pw,-0.0025735563871156,-0.0971328521349633,0.0989842867450009,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/2.0,comp,0.0158730158730158,-0.0634920634920634,0.0952380952380952,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/2.0,tta_paired_median,0.0,0.0,3.0,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/2.0,within30,0.0061714766335488,-0.0699894296758925,0.0424919167716961,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/2.0,within30_of_alarmed,-0.0387475310793539,-0.1563075284938536,0.0596799644575174,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/2.0,n_coalarmed,112.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/6.0,se_pooled,0.061683225569048,-0.0352466158464295,0.100240555198084,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/6.0,se_pw,0.0135620735197006,-0.0797173899129544,0.1072992855295485,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/6.0,comp,0.0317460317460317,-0.0476190476190476,0.1269841269841269,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/6.0,tta_paired_median,0.0,0.0,2.0,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/6.0,within30,-0.0061504494559217,-0.073519948927847,0.0247994005224238,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/6.0,within30_of_alarmed,-0.0876973513933224,-0.161734395879432,-0.0410691430110542,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/6.0,n_coalarmed,133.0,,,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/24.0,se_pooled,0.041160700205015,-0.0659102763519058,0.0814328476019174,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/24.0,se_pw,-0.0463827133318659,-0.1294787079215932,0.0274675019246087,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/24.0,comp,0.0476190476190475,-0.0476190476190476,0.1587301587301587,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/24.0,tta_paired_median,0.0,0.0,1.0,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/24.0,within30,0.0163065762498029,-0.0785638103079931,0.0575699799469067,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/24.0,within30_of_alarmed,-0.0274336283185839,-0.1068844101222874,0.0501895585650729,S1,s7_S1_results
+SENS/minus_primary/T_c 48 h/24.0,n_coalarmed,165.0,,,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/0.29,se_pooled,0.0108695652173912,0.0029226132044602,0.0230414746543778,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/0.29,se_pw,0.0193607305936073,0.0014084507042253,0.0499999999999999,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/0.29,comp,-0.0379746835443037,-0.0886075949367088,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/0.29,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/0.29,within30,0.0043478260869565,0.0,0.0104642609135741,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/0.29,within30_of_alarmed,-0.0036945812807881,-0.0438089418209554,0.0177073855780977,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/0.29,n_coalarmed,140.0,,,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/1.0,se_pooled,0.0086956521739129,0.0,0.0205674689276196,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/1.0,se_pw,0.0058088714938031,0.0,0.0158168740098779,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/1.0,comp,-0.0379746835443038,-0.0886075949367088,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/1.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/1.0,within30,0.0108695652173912,0.0,0.0232119562772704,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/1.0,within30_of_alarmed,0.0185254568918862,0.0,0.0344213783742821,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/1.0,n_coalarmed,153.0,,,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/2.0,se_pooled,0.008695652173913,0.0021047149122806,0.0189801819934404,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/2.0,se_pw,0.01662100456621,0.0001851851851851,0.0487795721187023,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/2.0,comp,-0.0126582278481013,-0.0379746835443038,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/2.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/2.0,within30,0.0043478260869565,0.0,0.0130221098856208,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/2.0,within30_of_alarmed,-0.0011614401858304,-0.0247414562594033,0.024530030657748,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/2.0,n_coalarmed,164.0,,,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/6.0,se_pooled,0.0021739130434782,0.0,0.0083001999560789,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/6.0,se_pw,0.0136986301369863,0.0,0.0422535211267605,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/6.0,comp,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/6.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/6.0,within30,0.0065217391304347,0.0,0.0175881239039773,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/6.0,within30_of_alarmed,0.0123449986222099,0.0,0.0362856962620318,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/6.0,n_coalarmed,190.0,,,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/24.0,se_pooled,0.0021739130434782,0.0,0.0083571295186816,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/24.0,se_pw,0.0136986301369863,0.0,0.0422535211267606,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/24.0,comp,-0.0253164556962025,-0.0632911392405063,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/24.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/24.0,within30,0.0021739130434782,0.0,0.0083102493074792,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/24.0,within30_of_alarmed,0.0007490039840637,-0.0104782818146852,0.0133479517943458,S1,s7_S1_results
+SENS/minus_primary/delta 0.2/24.0,n_coalarmed,250.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 150/0.29,se_pooled,0.0021739130434782,-0.0133794997662459,0.0139738780865235,S1,s7_S1_results
+SENS/minus_primary/base level 150/0.29,se_pw,-0.0061937377690802,-0.024598115973116,0.0078919082125603,S1,s7_S1_results
+SENS/minus_primary/base level 150/0.29,comp,0.0126582278481013,-0.0379746835443038,0.0636075949367071,S1,s7_S1_results
+SENS/minus_primary/base level 150/0.29,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 150/0.29,within30,0.0043478260869565,-0.0086477354240338,0.014766038943836,S1,s7_S1_results
+SENS/minus_primary/base level 150/0.29,within30_of_alarmed,0.0105876393110435,-0.0203155871360898,0.0252698643032036,S1,s7_S1_results
+SENS/minus_primary/base level 150/0.29,n_coalarmed,137.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 150/1.0,se_pooled,0.0021739130434782,-0.0128884070717641,0.0108695652173912,S1,s7_S1_results
+SENS/minus_primary/base level 150/1.0,se_pw,-0.0046202249693729,-0.020942496442067,0.0051780054904445,S1,s7_S1_results
+SENS/minus_primary/base level 150/1.0,comp,0.0126582278481012,-0.0506329113924051,0.0759493670886076,S1,s7_S1_results
+SENS/minus_primary/base level 150/1.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 150/1.0,within30,0.0043478260869565,-0.0062893081761006,0.0131929855130183,S1,s7_S1_results
+SENS/minus_primary/base level 150/1.0,within30_of_alarmed,0.0095917154740683,-0.0128214285714286,0.020192640021269,S1,s7_S1_results
+SENS/minus_primary/base level 150/1.0,n_coalarmed,151.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 150/2.0,se_pooled,0.0065217391304348,-0.0030962156029459,0.0152180540827147,S1,s7_S1_results
+SENS/minus_primary/base level 150/2.0,se_pw,0.0001742955785721,-0.0096253570643814,0.0070562853540516,S1,s7_S1_results
+SENS/minus_primary/base level 150/2.0,comp,0.0253164556962024,0.0,0.0632911392405063,S1,s7_S1_results
+SENS/minus_primary/base level 150/2.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 150/2.0,within30,0.0043478260869565,-0.0064737230899113,0.0129318326947637,S1,s7_S1_results
+SENS/minus_primary/base level 150/2.0,within30_of_alarmed,0.0021177157879362,-0.0376475026749844,0.0180189519217533,S1,s7_S1_results
+SENS/minus_primary/base level 150/2.0,n_coalarmed,163.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 150/6.0,se_pooled,0.0152173913043478,0.0018381509713977,0.0354333200438553,S1,s7_S1_results
+SENS/minus_primary/base level 150/6.0,se_pw,0.0095719376958935,0.0013364517206816,0.0212992394177062,S1,s7_S1_results
+SENS/minus_primary/base level 150/6.0,comp,-0.0253164556962024,-0.0759493670886075,0.0253164556962025,S1,s7_S1_results
+SENS/minus_primary/base level 150/6.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 150/6.0,within30,0.0043478260869564,-0.009901604304351,0.0184903263631033,S1,s7_S1_results
+SENS/minus_primary/base level 150/6.0,within30_of_alarmed,-0.0126636387924125,-0.0575797864680537,0.0172942683659683,S1,s7_S1_results
+SENS/minus_primary/base level 150/6.0,n_coalarmed,190.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 150/24.0,se_pooled,0.017391304347826,-0.003126114302694,0.0481951952679935,S1,s7_S1_results
+SENS/minus_primary/base level 150/24.0,se_pw,0.0255337056305984,0.0023939238770233,0.0598130274874176,S1,s7_S1_results
+SENS/minus_primary/base level 150/24.0,comp,-0.1012658227848101,-0.1772151898734176,-0.0379746835443037,S1,s7_S1_results
+SENS/minus_primary/base level 150/24.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 150/24.0,within30,0.0108695652173912,-0.0080197128951781,0.0376107928537742,S1,s7_S1_results
+SENS/minus_primary/base level 150/24.0,within30_of_alarmed,-0.0057984496124031,-0.0253402424869816,0.0096820902948695,S1,s7_S1_results
+SENS/minus_primary/base level 150/24.0,n_coalarmed,248.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 300/0.29,se_pooled,0.0217391304347825,0.0026661375661376,0.0440858561857639,S1,s7_S1_results
+SENS/minus_primary/base level 300/0.29,se_pw,0.0132681017612524,-0.0303296522556391,0.0594115306122448,S1,s7_S1_results
+SENS/minus_primary/base level 300/0.29,comp,-0.1392405063291139,-0.2278481012658227,-0.0632911392405062,S1,s7_S1_results
+SENS/minus_primary/base level 300/0.29,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 300/0.29,within30,0.0282608695652173,0.0110800768672506,0.0483883568548387,S1,s7_S1_results
+SENS/minus_primary/base level 300/0.29,within30_of_alarmed,0.0528571428571429,0.0074253642086592,0.105947009029661,S1,s7_S1_results
+SENS/minus_primary/base level 300/0.29,n_coalarmed,138.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 300/1.0,se_pooled,0.0021739130434782,-0.0205995720526612,0.0240472560975609,S1,s7_S1_results
+SENS/minus_primary/base level 300/1.0,se_pw,-0.0091454664057402,-0.0586871235521236,0.0378566216216216,S1,s7_S1_results
+SENS/minus_primary/base level 300/1.0,comp,-0.1012658227848102,-0.1772151898734177,-0.0253164556962025,S1,s7_S1_results
+SENS/minus_primary/base level 300/1.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 300/1.0,within30,0.0130434782608695,-0.0025392187725442,0.0303915978170881,S1,s7_S1_results
+SENS/minus_primary/base level 300/1.0,within30_of_alarmed,0.0355657414480943,0.0,0.0922080852596734,S1,s7_S1_results
+SENS/minus_primary/base level 300/1.0,n_coalarmed,146.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 300/2.0,se_pooled,-0.0108695652173912,-0.0278648570811433,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 300/2.0,se_pw,-0.0156392694063927,-0.0558304794520547,0.0250083333333334,S1,s7_S1_results
+SENS/minus_primary/base level 300/2.0,comp,-0.0253164556962025,-0.0886075949367088,0.0379746835443037,S1,s7_S1_results
+SENS/minus_primary/base level 300/2.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+SENS/minus_primary/base level 300/2.0,within30,0.0021739130434782,-0.0088836889057417,0.0158380018674136,S1,s7_S1_results
+SENS/minus_primary/base level 300/2.0,within30_of_alarmed,0.0235465562202791,-0.0032495950082242,0.0833355614973261,S1,s7_S1_results
+SENS/minus_primary/base level 300/2.0,n_coalarmed,157.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 300/6.0,se_pooled,-0.0413043478260869,-0.0904442629131582,-0.013391369047619,S1,s7_S1_results
+SENS/minus_primary/base level 300/6.0,se_pw,-0.0675309849967384,-0.1318663626056483,-0.0118691395477109,S1,s7_S1_results
+SENS/minus_primary/base level 300/6.0,comp,0.0126582278481013,-0.050632911392405,0.0632911392405063,S1,s7_S1_results
+SENS/minus_primary/base level 300/6.0,tta_paired_median,0.0,0.0,1.0,S1,s7_S1_results
+SENS/minus_primary/base level 300/6.0,within30,-0.0456521739130434,-0.0814263500141362,-0.0207851444121467,S1,s7_S1_results
+SENS/minus_primary/base level 300/6.0,within30_of_alarmed,-0.0514619883040935,-0.0963981227843206,0.0058397480418258,S1,s7_S1_results
+SENS/minus_primary/base level 300/6.0,n_coalarmed,167.0,,,S1,s7_S1_results
+SENS/minus_primary/base level 300/24.0,se_pooled,-0.0434782608695651,-0.0803114190575976,-0.0115781743344385,S1,s7_S1_results
+SENS/minus_primary/base level 300/24.0,se_pw,-0.0192172211350293,-0.0594189881563299,0.0212311507936506,S1,s7_S1_results
+SENS/minus_primary/base level 300/24.0,comp,0.0632911392405063,0.0,0.1265822784810126,S1,s7_S1_results
+SENS/minus_primary/base level 300/24.0,tta_paired_median,2.0,1.0,3.512499999999932,S1,s7_S1_results
+SENS/minus_primary/base level 300/24.0,within30,-0.0782608695652173,-0.1152574967405476,-0.0410583783917241,S1,s7_S1_results
+SENS/minus_primary/base level 300/24.0,within30_of_alarmed,-0.0859130434782609,-0.1410992703533026,-0.0233348921417364,S1,s7_S1_results
+SENS/minus_primary/base level 300/24.0,n_coalarmed,225.0,,,S1,s7_S1_results
+SENS/minus_primary/detector eeg/0.29,se_pooled,-0.1869565217391304,-0.3518623737373737,-0.0421641676248784,S1,s7_S1_results
+SENS/minus_primary/detector eeg/0.29,se_pw,-0.114119373776908,-0.2012671607832322,-0.025226507936508,S1,s7_S1_results
+SENS/minus_primary/detector eeg/0.29,comp,0.0126582278481013,-0.1268987341772151,0.1645569620253164,S1,s7_S1_results
+SENS/minus_primary/detector eeg/0.29,tta_paired_median,3.0,-1.0,8.0,S1,s7_S1_results
+SENS/minus_primary/detector eeg/0.29,within30,-0.0978260869565217,-0.184706559518977,-0.017161926238452,S1,s7_S1_results
+SENS/minus_primary/detector eeg/0.29,within30_of_alarmed,-0.0256613756613756,-0.1376093177655677,0.1046411725067383,S1,s7_S1_results
+SENS/minus_primary/detector eeg/0.29,n_coalarmed,41.0,,,S1,s7_S1_results
+SENS/minus_primary/detector eeg/1.0,se_pooled,-0.1934782608695652,-0.3558212961625499,-0.0523677248677249,S1,s7_S1_results
+SENS/minus_primary/detector eeg/1.0,se_pw,-0.1488030006523156,-0.239513576076076,-0.0583627479011529,S1,s7_S1_results
+SENS/minus_primary/detector eeg/1.0,comp,0.0632911392405063,-0.0632911392405063,0.189873417721519,S1,s7_S1_results
+SENS/minus_primary/detector eeg/1.0,tta_paired_median,5.0,0.0,8.0,S1,s7_S1_results
+SENS/minus_primary/detector eeg/1.0,within30,-0.1065217391304347,-0.1910002849814762,-0.0257715395012323,S1,s7_S1_results
+SENS/minus_primary/detector eeg/1.0,within30_of_alarmed,-0.038500816993464,-0.1579400738714372,0.0613456296365773,S1,s7_S1_results
+SENS/minus_primary/detector eeg/1.0,n_coalarmed,51.0,,,S1,s7_S1_results
+SENS/minus_primary/detector eeg/2.0,se_pooled,-0.1913043478260869,-0.3594184027777777,-0.0462334202131488,S1,s7_S1_results
+SENS/minus_primary/detector eeg/2.0,se_pw,-0.14,-0.2319039054617061,-0.0501161442338239,S1,s7_S1_results
+SENS/minus_primary/detector eeg/2.0,comp,0.0886075949367087,-0.0253164556962025,0.2025316455696202,S1,s7_S1_results
+SENS/minus_primary/detector eeg/2.0,tta_paired_median,4.5,0.0,9.0,S1,s7_S1_results
+SENS/minus_primary/detector eeg/2.0,within30,-0.1065217391304347,-0.2000093632958801,-0.0166048917937094,S1,s7_S1_results
+SENS/minus_primary/detector eeg/2.0,within30_of_alarmed,-0.0093068035943517,-0.1387395344282277,0.1022676338851659,S1,s7_S1_results
+SENS/minus_primary/detector eeg/2.0,n_coalarmed,64.0,,,S1,s7_S1_results
+SENS/minus_primary/detector eeg/6.0,se_pooled,-0.1565217391304347,-0.2893303692949823,-0.0401766134085213,S1,s7_S1_results
+SENS/minus_primary/detector eeg/6.0,se_pw,-0.1155642530984996,-0.2226214788732395,-0.0128037616873234,S1,s7_S1_results
+SENS/minus_primary/detector eeg/6.0,comp,0.0632911392405063,-0.0126582278481013,0.1518987341772152,S1,s7_S1_results
+SENS/minus_primary/detector eeg/6.0,tta_paired_median,5.0,0.0,8.0,S1,s7_S1_results
+SENS/minus_primary/detector eeg/6.0,within30,-0.1304347826086956,-0.2294249512670565,-0.0369106127725916,S1,s7_S1_results
+SENS/minus_primary/detector eeg/6.0,within30_of_alarmed,-0.1166815343443353,-0.2297841776718482,0.0199959912627636,S1,s7_S1_results
+SENS/minus_primary/detector eeg/6.0,n_coalarmed,101.0,,,S1,s7_S1_results
+SENS/minus_primary/detector eeg/24.0,se_pooled,-0.0913043478260869,-0.1722335547122075,-0.0230065966717777,S1,s7_S1_results
+SENS/minus_primary/detector eeg/24.0,se_pw,-0.0736610779076532,-0.1668773680823681,0.0108063497860793,S1,s7_S1_results
+SENS/minus_primary/detector eeg/24.0,comp,0.050632911392405,-0.0379746835443037,0.1518987341772151,S1,s7_S1_results
+SENS/minus_primary/detector eeg/24.0,tta_paired_median,6.0,3.0,9.0,S1,s7_S1_results
+SENS/minus_primary/detector eeg/24.0,within30,-0.1347826086956521,-0.2286777637702136,-0.0519473190466418,S1,s7_S1_results
+SENS/minus_primary/detector eeg/24.0,within30_of_alarmed,-0.1341153846153846,-0.2000427806557745,-0.0365732057698466,S1,s7_S1_results
+SENS/minus_primary/detector eeg/24.0,n_coalarmed,185.0,,,S1,s7_S1_results
+SENS/minus_primary/detector ecg/0.29,se_pooled,-0.1195652173913043,-0.2111907235070909,-0.0601408694149166,S1,s7_S1_results
+SENS/minus_primary/detector ecg/0.29,se_pw,-0.152795172863666,-0.2472015879058132,-0.0636880175983437,S1,s7_S1_results
+SENS/minus_primary/detector ecg/0.29,comp,0.1012658227848102,-0.0379746835443037,0.240506329113924,S1,s7_S1_results
+SENS/minus_primary/detector ecg/0.29,tta_paired_median,0.5,0.0,31.5,S1,s7_S1_results
+SENS/minus_primary/detector ecg/0.29,within30,-0.0934782608695652,-0.1533059382031721,-0.0431961761240919,S1,s7_S1_results
+SENS/minus_primary/detector ecg/0.29,within30_of_alarmed,-0.1777310924369747,-0.3287765643447461,-0.0525700267618201,S1,s7_S1_results
+SENS/minus_primary/detector ecg/0.29,n_coalarmed,76.0,,,S1,s7_S1_results
+SENS/minus_primary/detector ecg/1.0,se_pooled,-0.1108695652173913,-0.1881508665770208,-0.0552536573299724,S1,s7_S1_results
+SENS/minus_primary/detector ecg/1.0,se_pw,-0.1439954337899542,-0.2315029387263976,-0.0649778569688109,S1,s7_S1_results
+SENS/minus_primary/detector ecg/1.0,comp,0.0,-0.1265822784810126,0.1265822784810126,S1,s7_S1_results
+SENS/minus_primary/detector ecg/1.0,tta_paired_median,4.0,1.0,34.0,S1,s7_S1_results
+SENS/minus_primary/detector ecg/1.0,within30,-0.0804347826086956,-0.1404980599337965,-0.027932311290113,S1,s7_S1_results
+SENS/minus_primary/detector ecg/1.0,within30_of_alarmed,-0.1013071895424836,-0.1990361889013156,0.0431957870560811,S1,s7_S1_results
+SENS/minus_primary/detector ecg/1.0,n_coalarmed,91.0,,,S1,s7_S1_results
+SENS/minus_primary/detector ecg/2.0,se_pooled,-0.108695652173913,-0.1960190110903807,-0.0441730984056058,S1,s7_S1_results
+SENS/minus_primary/detector ecg/2.0,se_pw,-0.152460025774426,-0.240089550454328,-0.0698790884307652,S1,s7_S1_results
+SENS/minus_primary/detector ecg/2.0,comp,0.0126582278481012,-0.1139240506329114,0.1265822784810126,S1,s7_S1_results
+SENS/minus_primary/detector ecg/2.0,tta_paired_median,5.5,1.0,29.0,S1,s7_S1_results
+SENS/minus_primary/detector ecg/2.0,within30,-0.0956521739130434,-0.1704258489530233,-0.0316076090503644,S1,s7_S1_results
+SENS/minus_primary/detector ecg/2.0,within30_of_alarmed,-0.1452717158750535,-0.256214758453336,-0.014962693133425,S1,s7_S1_results
+SENS/minus_primary/detector ecg/2.0,n_coalarmed,102.0,,,S1,s7_S1_results
+SENS/minus_primary/detector ecg/6.0,se_pooled,-0.1021739130434782,-0.1884170144030152,-0.0391694544518785,S1,s7_S1_results
+SENS/minus_primary/detector ecg/6.0,se_pw,-0.1565891842871462,-0.2633820946938749,-0.0555224283516966,S1,s7_S1_results
+SENS/minus_primary/detector ecg/6.0,comp,-0.0379746835443037,-0.1518987341772151,0.0632911392405063,S1,s7_S1_results
+SENS/minus_primary/detector ecg/6.0,tta_paired_median,5.0,0.4875000000000007,8.5,S1,s7_S1_results
+SENS/minus_primary/detector ecg/6.0,within30,-0.1043478260869565,-0.1815838023764853,-0.0481555475834086,S1,s7_S1_results
+SENS/minus_primary/detector ecg/6.0,within30_of_alarmed,-0.1246227456753772,-0.2483756137185769,-0.0244041674321838,S1,s7_S1_results
+SENS/minus_primary/detector ecg/6.0,n_coalarmed,128.0,,,S1,s7_S1_results
+SENS/minus_primary/detector ecg/24.0,se_pooled,-0.0478260869565216,-0.1615074702031223,0.0570175698351593,S1,s7_S1_results
+SENS/minus_primary/detector ecg/24.0,se_pw,-0.142049668875596,-0.23062050266612,-0.0545009949686542,S1,s7_S1_results
+SENS/minus_primary/detector ecg/24.0,comp,-0.0126582278481012,-0.1139240506329113,0.0886075949367087,S1,s7_S1_results
+SENS/minus_primary/detector ecg/24.0,tta_paired_median,3.0,0.0,7.0,S1,s7_S1_results
+SENS/minus_primary/detector ecg/24.0,within30,-0.0956521739130434,-0.2167103848547801,-0.008113350524792,S1,s7_S1_results
+SENS/minus_primary/detector ecg/24.0,within30_of_alarmed,-0.1146315789473685,-0.248823898629707,-0.0286322158890506,S1,s7_S1_results
+SENS/minus_primary/detector ecg/24.0,n_coalarmed,190.0,,,S1,s7_S1_results
+T1/pairs/ecg-eeg/6.0,se_pooled,0.0227920227920227,-0.1046137284701114,0.136615070615577,S1,s7_S1_results
+T1/pairs/ecg-eeg/6.0,se_pw,-0.1029707922286047,-0.2040853862211284,0.0015203363621331,S1,s7_S1_results
+T1/pairs/ecg-eeg/6.0,comp,0.09375,-0.0520833333333333,0.21875,S1,s7_S1_results
+T1/pairs/ecg-eeg/6.0,tta_paired_median,4.0,-3.0,11.0,S1,s7_S1_results
+T1/pairs/ecg-eeg/6.0,within30,0.0,-0.1090850887896984,0.0979818076444645,S1,s7_S1_results
+T1/pairs/ecg-eeg/6.0,within30_of_alarmed,-0.0380692581647343,-0.1581498417675579,0.0796293066584534,S1,s7_S1_results
+T1/pairs/ecg-eeg/6.0,n_coalarmed,145.0,,,S1,s7_S1_results
+T1/pairs/ecg-eeg/24.0,se_pooled,0.0170940170940171,-0.1181008724100326,0.1154952965757611,S1,s7_S1_results
+T1/pairs/ecg-eeg/24.0,se_pw,-0.115642389294733,-0.2117920255381191,-0.0191396531347703,S1,s7_S1_results
+T1/pairs/ecg-eeg/24.0,comp,0.0729166666666666,-0.0625,0.1979166666666667,S1,s7_S1_results
+T1/pairs/ecg-eeg/24.0,tta_paired_median,1.0,-6.0,5.5,S1,s7_S1_results
+T1/pairs/ecg-eeg/24.0,within30,0.0,-0.1414808226310309,0.1031441247427317,S1,s7_S1_results
+T1/pairs/ecg-eeg/24.0,within30_of_alarmed,-0.0234375,-0.1271130020158731,0.0658003505349803,S1,s7_S1_results
+T1/pairs/ecg-eeg/24.0,n_coalarmed,254.0,,,S1,s7_S1_results
+T1/pairs/all-eeg/6.0,se_pooled,0.1054131054131053,0.05564937294848,0.1469505298061437,S1,s7_S1_results
+T1/pairs/all-eeg/6.0,se_pw,0.0617247899669775,-0.0025014582856378,0.1272201948803511,S1,s7_S1_results
+T1/pairs/all-eeg/6.0,comp,0.0729166666666666,-0.0416666666666666,0.1770833333333333,S1,s7_S1_results
+T1/pairs/all-eeg/6.0,tta_paired_median,-2.0,-4.0,0.0,S1,s7_S1_results
+T1/pairs/all-eeg/6.0,within30,0.1025641025641025,0.0542759357140637,0.1425512930498163,S1,s7_S1_results
+T1/pairs/all-eeg/6.0,within30_of_alarmed,0.0784562398199609,0.0039428034246172,0.142571955904415,S1,s7_S1_results
+T1/pairs/all-eeg/6.0,n_coalarmed,214.0,,,S1,s7_S1_results
+T1/pairs/all-eeg/24.0,se_pooled,0.1282051282051282,0.0620561876352885,0.1801151479880278,S1,s7_S1_results
+T1/pairs/all-eeg/24.0,se_pw,0.0367824074074073,-0.0254131512295576,0.1024565389760702,S1,s7_S1_results
+T1/pairs/all-eeg/24.0,comp,0.1041666666666666,-0.0104166666666666,0.2085937499999986,S1,s7_S1_results
+T1/pairs/all-eeg/24.0,tta_paired_median,-3.0,-5.0,-1.0,S1,s7_S1_results
+T1/pairs/all-eeg/24.0,within30,0.1253561253561253,0.057590324524225,0.177908088165013,S1,s7_S1_results
+T1/pairs/all-eeg/24.0,within30_of_alarmed,0.0443722943722943,-0.0235710131303412,0.1050269824752081,S1,s7_S1_results
+T1/pairs/all-eeg/24.0,n_coalarmed,338.0,,,S1,s7_S1_results
+T1/pairs/all-ecg/6.0,se_pooled,0.0826210826210826,-0.0123950675946371,0.1877750296639136,S1,s7_S1_results
+T1/pairs/all-ecg/6.0,se_pw,0.1646955821955822,0.083865546346015,0.2519900334040959,S1,s7_S1_results
+T1/pairs/all-ecg/6.0,comp,-0.0208333333333333,-0.1145833333333333,0.0833333333333333,S1,s7_S1_results
+T1/pairs/all-ecg/6.0,tta_paired_median,-4.0,-8.0,0.0,S1,s7_S1_results
+T1/pairs/all-ecg/6.0,within30,0.1025641025641025,0.0184750199441563,0.1984443223334422,S1,s7_S1_results
+T1/pairs/all-ecg/6.0,within30_of_alarmed,0.1165254979846953,0.0133569657518337,0.2145454835780201,S1,s7_S1_results
+T1/pairs/all-ecg/6.0,n_coalarmed,206.0,,,S1,s7_S1_results
+T1/pairs/all-ecg/24.0,se_pooled,0.111111111111111,0.0298855409442569,0.2175833508072969,S1,s7_S1_results
+T1/pairs/all-ecg/24.0,se_pw,0.1524247967021403,0.0688714321883268,0.2417648783688821,S1,s7_S1_results
+T1/pairs/all-ecg/24.0,comp,0.03125,-0.0729166666666666,0.1354166666666666,S1,s7_S1_results
+T1/pairs/all-ecg/24.0,tta_paired_median,-4.0,-6.0,0.0,S1,s7_S1_results
+T1/pairs/all-ecg/24.0,within30,0.1253561253561253,0.0447563152586276,0.2178408853643451,S1,s7_S1_results
+T1/pairs/all-ecg/24.0,within30_of_alarmed,0.0678097943722944,-0.0114407638914042,0.1503774829154101,S1,s7_S1_results
+T1/pairs/all-ecg/24.0,n_coalarmed,329.0,,,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/6.0,se_pooled,-0.0042735042735042,-0.009259617035892,0.0,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/6.0,se_pw,-0.0016673900462963,-0.0043294270833332,0.0,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/6.0,comp,0.0,0.0,0.0,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/6.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/6.0,within30,-0.0042735042735042,-0.0095543939568286,0.0018055482357901,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/6.0,within30_of_alarmed,-0.0027283281733745,-0.0114633420982624,0.0070674426701596,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/6.0,n_coalarmed,320.0,,,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/24.0,se_pooled,-0.0028490028490028,-0.0130729668916747,0.0086516473597111,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/24.0,se_pw,-0.0009213507846319,-0.0031354526007847,0.000837673611111,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/24.0,comp,-0.0104166666666666,-0.0520833333333332,0.0208333333333333,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/24.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/24.0,within30,0.0042735042735043,-0.0031098695955066,0.0147518181021641,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/24.0,within30_of_alarmed,0.0099755317146621,-0.0032950219169766,0.0277437475718725,S1,s7_S1_results
+T3/vs_pp0/PP1 5/10/24.0,n_coalarmed,457.0,,,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/6.0,se_pooled,0.0014245014245014,-0.0030167051714945,0.0072592952275249,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/6.0,se_pw,0.0034086681547619,-0.0003255208333333,0.0092261904761905,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/6.0,comp,0.0,-0.03125,0.03125,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/6.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/6.0,within30,0.0,-0.0042076474496198,0.0044711057232466,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/6.0,within30_of_alarmed,-0.0021882047165844,-0.0121873855362523,0.0060121524291361,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/6.0,n_coalarmed,322.0,,,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/24.0,se_pooled,0.0099715099715099,0.0018242421253369,0.019609450337512,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/24.0,se_pw,0.0078791542658731,0.0008355034722222,0.0170404343377975,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/24.0,comp,-0.0104166666666666,-0.03125,0.0,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/24.0,tta_paired_median,0.0,0.0,0.0,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/24.0,within30,0.0042735042735043,-0.0037206891621389,0.0126582278481012,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/24.0,within30_of_alarmed,-0.0054597144149383,-0.0169566224097238,0.0066534237450061,S1,s7_S1_results
+T3/vs_pp0/PP2 15/30/24.0,n_coalarmed,459.0,,,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/6.0,se_pooled,0.027065527065527,-0.003680959851807,0.0582834867075664,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/6.0,se_pw,0.0402234585437709,-0.0053763551624879,0.0865492598041426,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/6.0,comp,0.0,-0.0729166666666666,0.0729166666666666,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/6.0,tta_paired_median,1.0,1.0,2.0,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/6.0,within30,0.0,-0.02587650888895,0.0286124839236427,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/6.0,within30_of_alarmed,-0.0393876848985207,-0.0810839371299755,0.0091581580884883,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/6.0,n_coalarmed,298.0,,,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/24.0,se_pooled,0.0128205128205127,-0.0139951782239613,0.0404882946001367,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/24.0,se_pw,0.035854114057239,0.0101060380591628,0.0670943446744227,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/24.0,comp,-0.0104166666666666,-0.0520833333333333,0.03125,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/24.0,tta_paired_median,0.0,0.0,1.0,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/24.0,within30,0.0213675213675214,0.0019777017024426,0.0431829204816996,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/24.0,within30_of_alarmed,0.0166680453304657,-0.0126147795364035,0.0421690042787351,S1,s7_S1_results
+T3/vs_pp0/PP3 cumulative/24.0,n_coalarmed,445.0,,,S1,s7_S1_results
+A/b0_vs_all/onset/2.0,se_pooled,-0.0071225071225071,-0.0269580878537195,0.0149641547217099,S2,s7_S2_results
+A/b0_vs_all/onset/2.0,se_pw,0.0017530559718059,-0.0357782024110149,0.0433816663660414,S2,s7_S2_results
+A/b0_vs_all/onset/2.0,comp,0.0520833333333332,-0.0208333333333332,0.125,S2,s7_S2_results
+A/b0_vs_all/onset/2.0,tta_paired_median,0.0,0.0,0.0,S2,s7_S2_results
+A/b0_vs_all/onset/2.0,within30,-0.0113960113960114,-0.030903679500638,0.0101703562781044,S2,s7_S2_results
+A/b0_vs_all/onset/2.0,within30_of_alarmed,-0.0216151364959483,-0.0699242585497374,0.0428275385727984,S2,s7_S2_results
+A/b0_vs_all/onset/2.0,n_coalarmed,203.0,,,S2,s7_S2_results
+A/b0_vs_all/onset/6.0,se_pooled,-0.0042735042735042,-0.031964105397527,0.0235694206213074,S2,s7_S2_results
+A/b0_vs_all/onset/6.0,se_pw,-0.0026087418079606,-0.0370183339157949,0.0262491131553632,S2,s7_S2_results
+A/b0_vs_all/onset/6.0,comp,0.0,-0.0520833333333333,0.0625,S2,s7_S2_results
+A/b0_vs_all/onset/6.0,tta_paired_median,0.0,0.0,0.0,S2,s7_S2_results
+A/b0_vs_all/onset/6.0,within30,-0.0085470085470085,-0.0391253498823503,0.0190678766062954,S2,s7_S2_results
+A/b0_vs_all/onset/6.0,within30_of_alarmed,-0.0124418866610686,-0.0617742987606001,0.0211423328749348,S2,s7_S2_results
+A/b0_vs_all/onset/6.0,n_coalarmed,279.0,,,S2,s7_S2_results
+A/b0_vs_all/onset/24.0,se_pooled,-0.0455840455840454,-0.0890086432932539,-0.004447058748615,S2,s7_S2_results
+A/b0_vs_all/onset/24.0,se_pw,-0.0138760747354499,-0.0342271299302549,0.0064140493476431,S2,s7_S2_results
+A/b0_vs_all/onset/24.0,comp,-0.0416666666666667,-0.1041666666666666,0.0104166666666667,S2,s7_S2_results
+A/b0_vs_all/onset/24.0,tta_paired_median,0.0,0.0,0.0,S2,s7_S2_results
+A/b0_vs_all/onset/24.0,within30,-0.0270655270655271,-0.0622845071000995,0.0077620165845741,S2,s7_S2_results
+A/b0_vs_all/onset/24.0,within30_of_alarmed,0.0142913105929805,-0.0077514969780375,0.0342458764623402,S2,s7_S2_results
+A/b0_vs_all/onset/24.0,n_coalarmed,420.0,,,S2,s7_S2_results
+A/b0_vs_all/hn1/2.0,se_pooled,-0.037037037037037,-0.0625032084188911,-0.0034120734908137,S2,s7_S2_results
+A/b0_vs_all/hn1/2.0,se_pw,0.0058358322811448,-0.0405679281655844,0.0543225380666787,S2,s7_S2_results
+A/b0_vs_all/hn1/2.0,comp,0.0104166666666666,-0.09375,0.1145833333333333,S2,s7_S2_results
+A/b0_vs_all/hn1/2.0,tta_paired_median,1.0,0.0,2.0,S2,s7_S2_results
+A/b0_vs_all/hn1/2.0,within30,-0.0427350427350427,-0.0657508427955654,-0.0155868441978224,S2,s7_S2_results
+A/b0_vs_all/hn1/2.0,within30_of_alarmed,-0.0666579815876324,-0.1066953618208848,-0.016455645699939,S2,s7_S2_results
+A/b0_vs_all/hn1/2.0,n_coalarmed,182.0,,,S2,s7_S2_results
+A/b0_vs_all/hn1/6.0,se_pooled,-0.0527065527065526,-0.0879385412485149,-0.0158430878061159,S2,s7_S2_results
+A/b0_vs_all/hn1/6.0,se_pw,-0.0228812774320587,-0.0607544530122655,0.0142164203887837,S2,s7_S2_results
+A/b0_vs_all/hn1/6.0,comp,-0.0208333333333333,-0.0940104166666666,0.0520833333333333,S2,s7_S2_results
+A/b0_vs_all/hn1/6.0,tta_paired_median,1.0,0.0,2.0,S2,s7_S2_results
+A/b0_vs_all/hn1/6.0,within30,-0.0555555555555555,-0.0860227674289464,-0.0225194067585372,S2,s7_S2_results
+A/b0_vs_all/hn1/6.0,within30_of_alarmed,-0.0459311550047137,-0.0846050485674447,0.0067757994389179,S2,s7_S2_results
+A/b0_vs_all/hn1/6.0,n_coalarmed,252.0,,,S2,s7_S2_results
+A/b0_vs_all/hn1/24.0,se_pooled,-0.0968660968660968,-0.1540375453720509,-0.0305662053141884,S2,s7_S2_results
+A/b0_vs_all/hn1/24.0,se_pw,-0.0286682581018519,-0.0614893054897937,0.0022705209648566,S2,s7_S2_results
+A/b0_vs_all/hn1/24.0,comp,0.0104166666666666,-0.0625,0.0833333333333333,S2,s7_S2_results
+A/b0_vs_all/hn1/24.0,tta_paired_median,1.0,0.0,2.0,S2,s7_S2_results
+A/b0_vs_all/hn1/24.0,within30,-0.0982905982905982,-0.143704861111111,-0.0435687295751634,S2,s7_S2_results
+A/b0_vs_all/hn1/24.0,within30_of_alarmed,-0.0379478750138294,-0.0687397355771598,-0.001109256284952,S2,s7_S2_results
+A/b0_vs_all/hn1/24.0,n_coalarmed,382.0,,,S2,s7_S2_results
+A/b0_vs_all/hn3/2.0,se_pooled,-0.0769230769230769,-0.1207913562296746,-0.034196982817212,S2,s7_S2_results
+A/b0_vs_all/hn3/2.0,se_pw,-0.0592411140653327,-0.1165262589334855,-0.0015945911727162,S2,s7_S2_results
+A/b0_vs_all/hn3/2.0,comp,0.0833333333333332,-0.0208333333333332,0.1875,S2,s7_S2_results
+A/b0_vs_all/hn3/2.0,tta_paired_median,3.0,2.0,4.0,S2,s7_S2_results
+A/b0_vs_all/hn3/2.0,within30,-0.074074074074074,-0.1072922728635417,-0.0407065256493273,S2,s7_S2_results
+A/b0_vs_all/hn3/2.0,within30_of_alarmed,-0.1014821536600121,-0.1729959559875206,-0.0381109451691661,S2,s7_S2_results
+A/b0_vs_all/hn3/2.0,n_coalarmed,155.0,,,S2,s7_S2_results
+A/b0_vs_all/hn3/6.0,se_pooled,-0.1011396011396011,-0.1392794999362163,-0.0585280157672501,S2,s7_S2_results
+A/b0_vs_all/hn3/6.0,se_pw,-0.0886092538826914,-0.1426751598011363,-0.0368012432084697,S2,s7_S2_results
+A/b0_vs_all/hn3/6.0,comp,0.0520833333333333,-0.0416666666666666,0.1458333333333333,S2,s7_S2_results
+A/b0_vs_all/hn3/6.0,tta_paired_median,4.0,1.0,6.0,S2,s7_S2_results
+A/b0_vs_all/hn3/6.0,within30,-0.1153846153846153,-0.1519598794928505,-0.0766548969920562,S2,s7_S2_results
+A/b0_vs_all/hn3/6.0,within30_of_alarmed,-0.1258289428848522,-0.1793164512244493,-0.0538015232874474,S2,s7_S2_results
+A/b0_vs_all/hn3/6.0,n_coalarmed,223.0,,,S2,s7_S2_results
+A/b0_vs_all/hn3/24.0,se_pooled,-0.0868945868945868,-0.1633024196364434,-0.0234307130791506,S2,s7_S2_results
+A/b0_vs_all/hn3/24.0,se_pw,-0.0269934745520683,-0.0686645507812499,0.0157305018657558,S2,s7_S2_results
+A/b0_vs_all/hn3/24.0,comp,0.0416666666666666,-0.0520833333333333,0.1354166666666666,S2,s7_S2_results
+A/b0_vs_all/hn3/24.0,tta_paired_median,4.0,3.0,5.0,S2,s7_S2_results
+A/b0_vs_all/hn3/24.0,within30,-0.1239316239316239,-0.1796807463745451,-0.059964409424841,S2,s7_S2_results
+A/b0_vs_all/hn3/24.0,within30_of_alarmed,-0.0946869659779401,-0.129147375291631,-0.0456486359753782,S2,s7_S2_results
+A/b0_vs_all/hn3/24.0,n_coalarmed,367.0,,,S2,s7_S2_results
+A/b0_vs_all/full/2.0,se_pooled,-0.094017094017094,-0.1396546667869799,-0.0444027488304123,S2,s7_S2_results
+A/b0_vs_all/full/2.0,se_pw,-0.0670109288859287,-0.1356537397787398,0.001712194055944,S2,s7_S2_results
+A/b0_vs_all/full/2.0,comp,0.09375,-0.0208333333333333,0.2083333333333332,S2,s7_S2_results
+A/b0_vs_all/full/2.0,tta_paired_median,4.0,2.0,6.0,S2,s7_S2_results
+A/b0_vs_all/full/2.0,within30,-0.0854700854700854,-0.1225509245148836,-0.0445898895157266,S2,s7_S2_results
+A/b0_vs_all/full/2.0,within30_of_alarmed,-0.1112735542560103,-0.1735302952001448,-0.0213602226677722,S2,s7_S2_results
+A/b0_vs_all/full/2.0,n_coalarmed,143.0,,,S2,s7_S2_results
+A/b0_vs_all/full/6.0,se_pooled,-0.1239316239316239,-0.1695656562701152,-0.067160559635684,S2,s7_S2_results
+A/b0_vs_all/full/6.0,se_pw,-0.0650918186269748,-0.1144594239491701,-0.0160940350339765,S2,s7_S2_results
+A/b0_vs_all/full/6.0,comp,0.0520833333333333,-0.0416666666666666,0.1458333333333332,S2,s7_S2_results
+A/b0_vs_all/full/6.0,tta_paired_median,3.0,1.0,5.0,S2,s7_S2_results
+A/b0_vs_all/full/6.0,within30,-0.1210826210826211,-0.1599026653934429,-0.0724580429875356,S2,s7_S2_results
+A/b0_vs_all/full/6.0,within30_of_alarmed,-0.1022615673840455,-0.14802017253068,-0.0310639976465554,S2,s7_S2_results
+A/b0_vs_all/full/6.0,n_coalarmed,211.0,,,S2,s7_S2_results
+A/b0_vs_all/full/24.0,se_pooled,-0.1438746438746437,-0.2486574793284891,-0.047851058054266,S2,s7_S2_results
+A/b0_vs_all/full/24.0,se_pw,-0.0332802072059885,-0.0883518652390721,0.021570286195286,S2,s7_S2_results
+A/b0_vs_all/full/24.0,comp,0.0625,-0.0208333333333333,0.15625,S2,s7_S2_results
+A/b0_vs_all/full/24.0,tta_paired_median,3.0,2.0,4.0,S2,s7_S2_results
+A/b0_vs_all/full/24.0,within30,-0.1452991452991452,-0.222362143065268,-0.0709446853569987,S2,s7_S2_results
+A/b0_vs_all/full/24.0,within30_of_alarmed,-0.0600791874677225,-0.1001479296165381,-0.0117839393575306,S2,s7_S2_results
+A/b0_vs_all/full/24.0,n_coalarmed,335.0,,,S2,s7_S2_results
+A/evt_vs_all/onset/1.0,se_pooled,0.017391304347826,-0.0053106809900146,0.0464561892306817,S2,s7_S2_results
+A/evt_vs_all/onset/1.0,se_pw,0.0429908675799087,-0.0172133113999311,0.1098133300264549,S2,s7_S2_results
+A/evt_vs_all/onset/1.0,comp,-0.0632911392405063,-0.139240506329114,0.0,S2,s7_S2_results
+A/evt_vs_all/onset/1.0,tta_paired_median,0.0,-1.0,0.0,S2,s7_S2_results
+A/evt_vs_all/onset/1.0,within30,0.0195652173913043,-0.0022082462924278,0.0466492738617476,S2,s7_S2_results
+A/evt_vs_all/onset/1.0,within30_of_alarmed,0.0299192140624365,-0.029473756705814,0.0915326205326205,S2,s7_S2_results
+A/evt_vs_all/onset/1.0,n_coalarmed,141.0,,,S2,s7_S2_results
+A/evt_vs_all/onset/2.0,se_pooled,0.0152173913043478,-0.0082928764546843,0.04528730703259,S2,s7_S2_results
+A/evt_vs_all/onset/2.0,se_pw,0.0587816015146452,0.0010309564561811,0.1273450415228498,S2,s7_S2_results
+A/evt_vs_all/onset/2.0,comp,-0.0379746835443038,-0.1139240506329114,0.0379746835443037,S2,s7_S2_results
+A/evt_vs_all/onset/2.0,tta_paired_median,0.0,0.0,0.0,S2,s7_S2_results
+A/evt_vs_all/onset/2.0,within30,0.0065217391304347,-0.0188089881012573,0.0357159671778315,S2,s7_S2_results
+A/evt_vs_all/onset/2.0,within30_of_alarmed,-0.004920838682071,-0.0806138646282467,0.051595761653718,S2,s7_S2_results
+A/evt_vs_all/onset/2.0,n_coalarmed,153.0,,,S2,s7_S2_results
+A/evt_vs_all/onset/6.0,se_pooled,0.0065217391304348,-0.0167245158933138,0.0276249458970899,S2,s7_S2_results
+A/evt_vs_all/onset/6.0,se_pw,0.0164169570267131,-0.0188719049147258,0.0568941974279992,S2,s7_S2_results
+A/evt_vs_all/onset/6.0,comp,-0.0379746835443037,-0.1012658227848101,0.0253164556962025,S2,s7_S2_results
+A/evt_vs_all/onset/6.0,tta_paired_median,0.0,0.0,0.0,S2,s7_S2_results
+A/evt_vs_all/onset/6.0,within30,-0.0021739130434783,-0.031709687149875,0.0213236719382461,S2,s7_S2_results
+A/evt_vs_all/onset/6.0,within30_of_alarmed,-0.0151622579765475,-0.0848048315046261,0.0270344520758305,S2,s7_S2_results
+A/evt_vs_all/onset/6.0,n_coalarmed,177.0,,,S2,s7_S2_results
+A/evt_vs_all/hn1/1.0,se_pooled,-0.0456521739130434,-0.0853730349401995,-0.0046044461322139,S2,s7_S2_results
+A/evt_vs_all/hn1/1.0,se_pw,-0.0055367285571094,-0.0783559307175321,0.0764396624459257,S2,s7_S2_results
+A/evt_vs_all/hn1/1.0,comp,0.0379746835443037,-0.0759493670886076,0.1518987341772152,S2,s7_S2_results
+A/evt_vs_all/hn1/1.0,tta_paired_median,2.0,1.0,4.0,S2,s7_S2_results
+A/evt_vs_all/hn1/1.0,within30,-0.0369565217391304,-0.0720213010238538,-0.00460672392124,S2,s7_S2_results
+A/evt_vs_all/hn1/1.0,within30_of_alarmed,-0.0456030897207367,-0.0992104322262831,0.019048791042354,S2,s7_S2_results
+A/evt_vs_all/hn1/1.0,n_coalarmed,120.0,,,S2,s7_S2_results
+A/evt_vs_all/hn1/2.0,se_pooled,-0.0521739130434782,-0.0985441748032989,-0.0121311910430397,S2,s7_S2_results
+A/evt_vs_all/hn1/2.0,se_pw,-0.0194604076177747,-0.0922277687904428,0.0644290746093337,S2,s7_S2_results
+A/evt_vs_all/hn1/2.0,comp,0.0632911392405063,-0.0379746835443037,0.1645569620253164,S2,s7_S2_results
+A/evt_vs_all/hn1/2.0,tta_paired_median,2.0,1.0,3.0,S2,s7_S2_results
+A/evt_vs_all/hn1/2.0,within30,-0.0391304347826086,-0.0785117530444633,-0.0061704942024091,S2,s7_S2_results
+A/evt_vs_all/hn1/2.0,within30_of_alarmed,-0.0344947735191638,-0.0908767191096334,0.0406549796747967,S2,s7_S2_results
+A/evt_vs_all/hn1/2.0,n_coalarmed,130.0,,,S2,s7_S2_results
+A/evt_vs_all/hn1/6.0,se_pooled,-0.0434782608695652,-0.1014593397745571,-0.0023182347861371,S2,s7_S2_results
+A/evt_vs_all/hn1/6.0,se_pw,-0.0237008575565208,-0.0910470732289942,0.047215010646535,S2,s7_S2_results
+A/evt_vs_all/hn1/6.0,comp,0.0379746835443037,-0.0382911392405064,0.1265822784810125,S2,s7_S2_results
+A/evt_vs_all/hn1/6.0,tta_paired_median,3.0,2.0,4.0,S2,s7_S2_results
+A/evt_vs_all/hn1/6.0,within30,-0.0565217391304348,-0.0989662151937045,-0.0208767276861583,S2,s7_S2_results
+A/evt_vs_all/hn1/6.0,within30_of_alarmed,-0.0773993808049535,-0.1429310459336742,-0.0058185328185328,S2,s7_S2_results
+A/evt_vs_all/hn1/6.0,n_coalarmed,158.0,,,S2,s7_S2_results
+A/evt_vs_all/hn3/1.0,se_pooled,-0.1173913043478261,-0.2026058171657193,-0.0401117478510028,S2,s7_S2_results
+A/evt_vs_all/hn3/1.0,se_pw,-0.107937250409686,-0.2086707315320494,-0.0155710903239557,S2,s7_S2_results
+A/evt_vs_all/hn3/1.0,comp,0.1012658227848101,-0.0126582278481013,0.2151898734177214,S2,s7_S2_results
+A/evt_vs_all/hn3/1.0,tta_paired_median,6.0,2.9875000000000007,9.0,S2,s7_S2_results
+A/evt_vs_all/hn3/1.0,within30,-0.0826086956521739,-0.1464541823958955,-0.022947588599415,S2,s7_S2_results
+A/evt_vs_all/hn3/1.0,within30_of_alarmed,-0.0986333927510398,-0.1789477139374193,0.048869668849177,S2,s7_S2_results
+A/evt_vs_all/hn3/1.0,n_coalarmed,89.0,,,S2,s7_S2_results
+A/evt_vs_all/hn3/2.0,se_pooled,-0.108695652173913,-0.1873841844430079,-0.0386263368983957,S2,s7_S2_results
+A/evt_vs_all/hn3/2.0,se_pw,-0.0790429255564571,-0.185223253513378,0.0228662698412698,S2,s7_S2_results
+A/evt_vs_all/hn3/2.0,comp,0.0886075949367087,-0.0126582278481012,0.1772151898734177,S2,s7_S2_results
+A/evt_vs_all/hn3/2.0,tta_paired_median,5.0,2.0,7.0,S2,s7_S2_results
+A/evt_vs_all/hn3/2.0,within30,-0.0891304347826087,-0.1606287000881723,-0.0222211021505376,S2,s7_S2_results
+A/evt_vs_all/hn3/2.0,within30_of_alarmed,-0.1189559264013693,-0.2081459404807573,0.0152512096464503,S2,s7_S2_results
+A/evt_vs_all/hn3/2.0,n_coalarmed,101.0,,,S2,s7_S2_results
+A/evt_vs_all/hn3/6.0,se_pooled,-0.0847826086956521,-0.1538561525129982,-0.0257190719834769,S2,s7_S2_results
+A/evt_vs_all/hn3/6.0,se_pw,-0.0557552543235804,-0.1358080955847937,0.0259328444297955,S2,s7_S2_results
+A/evt_vs_all/hn3/6.0,comp,0.0253164556962025,-0.0632911392405063,0.1139240506329113,S2,s7_S2_results
+A/evt_vs_all/hn3/6.0,tta_paired_median,6.0,2.0,7.0,S2,s7_S2_results
+A/evt_vs_all/hn3/6.0,within30,-0.1043478260869565,-0.1794498656171538,-0.0367960629563081,S2,s7_S2_results
+A/evt_vs_all/hn3/6.0,within30_of_alarmed,-0.1520390379923318,-0.2233316642487648,-0.0335054425586117,S2,s7_S2_results
+A/evt_vs_all/hn3/6.0,n_coalarmed,138.0,,,S2,s7_S2_results
+A/evt_vs_all/full/1.0,se_pooled,-0.0739130434782608,-0.1355674513537563,-0.0138528583631244,S2,s7_S2_results
+A/evt_vs_all/full/1.0,se_pw,-0.0597343802205144,-0.1450927776942854,0.0262580986080952,S2,s7_S2_results
+A/evt_vs_all/full/1.0,comp,0.050632911392405,-0.050632911392405,0.1518987341772152,S2,s7_S2_results
+A/evt_vs_all/full/1.0,tta_paired_median,3.0,0.0,4.0,S2,s7_S2_results
+A/evt_vs_all/full/1.0,within30,-0.0521739130434782,-0.0993238728828523,-0.0050464918129955,S2,s7_S2_results
+A/evt_vs_all/full/1.0,within30_of_alarmed,-0.0522875816993464,-0.1165092550874822,0.0403729264729565,S2,s7_S2_results
+A/evt_vs_all/full/1.0,n_coalarmed,106.0,,,S2,s7_S2_results
+A/evt_vs_all/full/2.0,se_pooled,-0.0760869565217391,-0.1368711535709174,-0.016392325903426,S2,s7_S2_results
+A/evt_vs_all/full/2.0,se_pw,-0.0456247911794187,-0.1298848779723699,0.0426196275461403,S2,s7_S2_results
+A/evt_vs_all/full/2.0,comp,0.0,-0.1015822784810127,0.1139240506329113,S2,s7_S2_results
+A/evt_vs_all/full/2.0,tta_paired_median,3.5,0.0,4.0,S2,s7_S2_results
+A/evt_vs_all/full/2.0,within30,-0.0565217391304347,-0.1081878669619941,-0.0075733960553162,S2,s7_S2_results
+A/evt_vs_all/full/2.0,within30_of_alarmed,-0.0526564567971261,-0.1379598915398025,0.0483164693287931,S2,s7_S2_results
+A/evt_vs_all/full/2.0,n_coalarmed,116.0,,,S2,s7_S2_results
+A/evt_vs_all/full/6.0,se_pooled,-0.0717391304347826,-0.1415897423479271,-0.0128191489361702,S2,s7_S2_results
+A/evt_vs_all/full/6.0,se_pw,-0.0292227101331679,-0.1095359825531485,0.0557775939862421,S2,s7_S2_results
+A/evt_vs_all/full/6.0,comp,0.0,-0.1012658227848101,0.0886075949367088,S2,s7_S2_results
+A/evt_vs_all/full/6.0,tta_paired_median,4.0,2.0,5.0,S2,s7_S2_results
+A/evt_vs_all/full/6.0,within30,-0.0869565217391304,-0.1527060743378108,-0.0315973944467501,S2,s7_S2_results
+A/evt_vs_all/full/6.0,within30_of_alarmed,-0.1198122695273214,-0.2070472136701864,-0.0243841358450694,S2,s7_S2_results
+A/evt_vs_all/full/6.0,n_coalarmed,142.0,,,S2,s7_S2_results
+A/full_vs_components/onset/b0/2.0,se_pooled,-0.0868945868945869,-0.1319393713793825,-0.0475523436444684,S2,s7_S2_results
+A/full_vs_components/onset/b0/2.0,se_pw,-0.0687639848577347,-0.1306193090763402,-0.0081949857145169,S2,s7_S2_results
+A/full_vs_components/onset/b0/2.0,comp,0.0416666666666667,-0.0520833333333333,0.1354166666666667,S2,s7_S2_results
+A/full_vs_components/onset/b0/2.0,tta_paired_median,4.0,1.4875000000000007,5.0,S2,s7_S2_results
+A/full_vs_components/onset/b0/2.0,within30,-0.074074074074074,-0.1087908338876395,-0.0416030974968568,S2,s7_S2_results
+A/full_vs_components/onset/b0/2.0,within30_of_alarmed,-0.089658417760062,-0.1693446769416835,-0.0098903047395434,S2,s7_S2_results
+A/full_vs_components/onset/b0/2.0,n_coalarmed,151.0,,,S2,s7_S2_results
+A/full_vs_components/onset/b0/6.0,se_pooled,-0.1196581196581196,-0.1703535211125769,-0.0634895479586446,S2,s7_S2_results
+A/full_vs_components/onset/b0/6.0,se_pw,-0.0624830768190142,-0.1132182050805098,-0.0121800155139998,S2,s7_S2_results
+A/full_vs_components/onset/b0/6.0,comp,0.0520833333333333,-0.0520833333333333,0.15625,S2,s7_S2_results
+A/full_vs_components/onset/b0/6.0,tta_paired_median,4.0,2.0,6.0,S2,s7_S2_results
+A/full_vs_components/onset/b0/6.0,within30,-0.1125356125356125,-0.1576639155772562,-0.0574937605756859,S2,s7_S2_results
+A/full_vs_components/onset/b0/6.0,within30_of_alarmed,-0.0898196807229769,-0.141416969467035,-0.0065451574401337,S2,s7_S2_results
+A/full_vs_components/onset/b0/6.0,n_coalarmed,209.0,,,S2,s7_S2_results
+A/full_vs_components/onset/b0/24.0,se_pooled,-0.0982905982905982,-0.1970414973568735,-0.0106933613561303,S2,s7_S2_results
+A/full_vs_components/onset/b0/24.0,se_pw,-0.0194041324705386,-0.0713867638437951,0.0317515519781144,S2,s7_S2_results
+A/full_vs_components/onset/b0/24.0,comp,0.1041666666666667,0.0,0.2083333333333333,S2,s7_S2_results
+A/full_vs_components/onset/b0/24.0,tta_paired_median,2.0,1.0,4.0,S2,s7_S2_results
+A/full_vs_components/onset/b0/24.0,within30,-0.1182336182336181,-0.1901006683270022,-0.0476124154397135,S2,s7_S2_results
+A/full_vs_components/onset/b0/24.0,within30_of_alarmed,-0.074370498060703,-0.1153651105172806,-0.0190265476174531,S2,s7_S2_results
+A/full_vs_components/onset/b0/24.0,n_coalarmed,330.0,,,S2,s7_S2_results
+A/full_vs_components/onset/evt/1.0,se_pooled,-0.0913043478260869,-0.1598413608769519,-0.0301390486230911,S2,s7_S2_results
+A/full_vs_components/onset/evt/1.0,se_pw,-0.1027252478004231,-0.1875948560425454,-0.0271733207510646,S2,s7_S2_results
+A/full_vs_components/onset/evt/1.0,comp,0.1139240506329113,0.0126582278481013,0.2151898734177215,S2,s7_S2_results
+A/full_vs_components/onset/evt/1.0,tta_paired_median,3.0,0.0,5.0,S2,s7_S2_results
+A/full_vs_components/onset/evt/1.0,within30,-0.0717391304347826,-0.1282122905027932,-0.0206177986658581,S2,s7_S2_results
+A/full_vs_components/onset/evt/1.0,within30_of_alarmed,-0.082206795761783,-0.1490199500852973,0.0143412064216858,S2,s7_S2_results
+A/full_vs_components/onset/evt/1.0,n_coalarmed,111.0,,,S2,s7_S2_results
+A/full_vs_components/onset/evt/2.0,se_pooled,-0.0913043478260869,-0.1538517441860464,-0.0347784280936455,S2,s7_S2_results
+A/full_vs_components/onset/evt/2.0,se_pw,-0.1044063926940639,-0.1878631848166625,-0.0243813051922647,S2,s7_S2_results
+A/full_vs_components/onset/evt/2.0,comp,0.0379746835443038,-0.0632911392405063,0.1392405063291139,S2,s7_S2_results
+A/full_vs_components/onset/evt/2.0,tta_paired_median,2.0,0.0,4.0,S2,s7_S2_results
+A/full_vs_components/onset/evt/2.0,within30,-0.0630434782608695,-0.1154719362432286,-0.0142539772508934,S2,s7_S2_results
+A/full_vs_components/onset/evt/2.0,within30_of_alarmed,-0.0477356181150551,-0.1076695708761318,0.0638288256690119,S2,s7_S2_results
+A/full_vs_components/onset/evt/2.0,n_coalarmed,120.0,,,S2,s7_S2_results
+A/full_vs_components/onset/evt/6.0,se_pooled,-0.0782608695652174,-0.1450385873668316,-0.0207846200564181,S2,s7_S2_results
+A/full_vs_components/onset/evt/6.0,se_pw,-0.0456396671598811,-0.1221353929008958,0.022784633204633,S2,s7_S2_results
+A/full_vs_components/onset/evt/6.0,comp,0.0379746835443037,-0.0632911392405062,0.1392405063291139,S2,s7_S2_results
+A/full_vs_components/onset/evt/6.0,tta_paired_median,4.0,1.5,5.0,S2,s7_S2_results
+A/full_vs_components/onset/evt/6.0,within30,-0.0847826086956521,-0.1508396749210346,-0.0229819749216301,S2,s7_S2_results
+A/full_vs_components/onset/evt/6.0,within30_of_alarmed,-0.1046500115507739,-0.1676431198972911,0.0013247292686545,S2,s7_S2_results
+A/full_vs_components/onset/evt/6.0,n_coalarmed,143.0,,,S2,s7_S2_results
+A/full_vs_components/hn3/b0/2.0,se_pooled,-0.017094017094017,-0.0413633960019263,0.0047622838944495,S2,s7_S2_results
+A/full_vs_components/hn3/b0/2.0,se_pw,-0.007769814820596,-0.0420345790458095,0.0289135110404641,S2,s7_S2_results
+A/full_vs_components/hn3/b0/2.0,comp,0.0104166666666667,-0.0729166666666666,0.0833333333333333,S2,s7_S2_results
+A/full_vs_components/hn3/b0/2.0,tta_paired_median,0.0,-1.0,0.0,S2,s7_S2_results
+A/full_vs_components/hn3/b0/2.0,within30,-0.0113960113960114,-0.0335683910736579,0.0107048636148891,S2,s7_S2_results
+A/full_vs_components/hn3/b0/2.0,within30_of_alarmed,-0.0097914005959982,-0.0797631800243021,0.0820691956836131,S2,s7_S2_results
+A/full_vs_components/hn3/b0/2.0,n_coalarmed,140.0,,,S2,s7_S2_results
+A/full_vs_components/hn3/b0/6.0,se_pooled,-0.0227920227920228,-0.0518172475160398,0.0119057776694295,S2,s7_S2_results
+A/full_vs_components/hn3/b0/6.0,se_pw,0.0235174352557165,-0.0269283016426569,0.0752252564239868,S2,s7_S2_results
+A/full_vs_components/hn3/b0/6.0,comp,0.0,-0.0729166666666666,0.0729166666666667,S2,s7_S2_results
+A/full_vs_components/hn3/b0/6.0,tta_paired_median,0.0,0.0,0.0,S2,s7_S2_results
+A/full_vs_components/hn3/b0/6.0,within30,-0.0056980056980057,-0.0273980430528375,0.0222852687811153,S2,s7_S2_results
+A/full_vs_components/hn3/b0/6.0,within30_of_alarmed,0.0235673755008066,-0.0257111590501425,0.0736453563216131,S2,s7_S2_results
+A/full_vs_components/hn3/b0/6.0,n_coalarmed,198.0,,,S2,s7_S2_results
+A/full_vs_components/hn3/b0/24.0,se_pooled,-0.0569800569800569,-0.1021260812815669,-0.0101134330953839,S2,s7_S2_results
+A/full_vs_components/hn3/b0/24.0,se_pw,-0.0062867326539202,-0.052333213083213,0.038240992984157,S2,s7_S2_results
+A/full_vs_components/hn3/b0/24.0,comp,0.0208333333333333,-0.0416666666666666,0.0833333333333333,S2,s7_S2_results
+A/full_vs_components/hn3/b0/24.0,tta_paired_median,0.0,0.0,0.0,S2,s7_S2_results
+A/full_vs_components/hn3/b0/24.0,within30,-0.0213675213675213,-0.0571887514129739,0.0119663242009131,S2,s7_S2_results
+A/full_vs_components/hn3/b0/24.0,within30_of_alarmed,0.0346077785102175,-0.0030126600778238,0.0687706610182701,S2,s7_S2_results
+A/full_vs_components/hn3/b0/24.0,n_coalarmed,332.0,,,S2,s7_S2_results
+A/full_vs_components/hn3/evt/1.0,se_pooled,0.0434782608695652,0.0051234567901234,0.0824760503793036,S2,s7_S2_results
+A/full_vs_components/hn3/evt/1.0,se_pw,0.0482028701891715,-0.0239196666394867,0.1244054096389622,S2,s7_S2_results
+A/full_vs_components/hn3/evt/1.0,comp,-0.0506329113924051,-0.1645569620253164,0.0632911392405063,S2,s7_S2_results
+A/full_vs_components/hn3/evt/1.0,tta_paired_median,-3.0,-4.0,0.0,S2,s7_S2_results
+A/full_vs_components/hn3/evt/1.0,within30,0.0304347826086956,0.0023682969106547,0.058381184328634,S2,s7_S2_results
+A/full_vs_components/hn3/evt/1.0,within30_of_alarmed,0.0463458110516933,-0.052597748204496,0.1045458532695374,S2,s7_S2_results
+A/full_vs_components/hn3/evt/1.0,n_coalarmed,87.0,,,S2,s7_S2_results
+A/full_vs_components/hn3/evt/2.0,se_pooled,0.0326086956521738,-0.0064251955953791,0.0715567119141686,S2,s7_S2_results
+A/full_vs_components/hn3/evt/2.0,se_pw,0.0334181343770384,-0.0478062998712998,0.1148403751721388,S2,s7_S2_results
+A/full_vs_components/hn3/evt/2.0,comp,-0.0886075949367087,-0.2025316455696202,0.0253164556962024,S2,s7_S2_results
+A/full_vs_components/hn3/evt/2.0,tta_paired_median,-2.0,-3.0,0.0,S2,s7_S2_results
+A/full_vs_components/hn3/evt/2.0,within30,0.0326086956521739,-0.0026612049973911,0.0673085016835016,S2,s7_S2_results
+A/full_vs_components/hn3/evt/2.0,within30_of_alarmed,0.0662994696042431,-0.0323480764518499,0.1342899159663865,S2,s7_S2_results
+A/full_vs_components/hn3/evt/2.0,n_coalarmed,98.0,,,S2,s7_S2_results
+A/full_vs_components/hn3/evt/6.0,se_pooled,0.0130434782608695,-0.0179381356428969,0.0485840658729275,S2,s7_S2_results
+A/full_vs_components/hn3/evt/6.0,se_pw,0.0265325441904125,-0.0397877489410398,0.0971956449130241,S2,s7_S2_results
+A/full_vs_components/hn3/evt/6.0,comp,-0.0253164556962025,-0.1139240506329113,0.0632911392405063,S2,s7_S2_results
+A/full_vs_components/hn3/evt/6.0,tta_paired_median,-1.0,-2.0,0.0,S2,s7_S2_results
+A/full_vs_components/hn3/evt/6.0,within30,0.017391304347826,-0.0166299153280547,0.0495893434628612,S2,s7_S2_results
+A/full_vs_components/hn3/evt/6.0,within30_of_alarmed,0.0322267684650103,-0.065324418531819,0.0916523231259265,S2,s7_S2_results
+A/full_vs_components/hn3/evt/6.0,n_coalarmed,132.0,,,S2,s7_S2_results
+VAR/b0_vs_base/onset/2.0,se_pooled,-0.0071225071225071,-0.0273446412565189,0.01500968282215,S3,s7_S3_results
+VAR/b0_vs_base/onset/2.0,se_pw,0.0017530559718059,-0.0369096818979632,0.0434639784405409,S3,s7_S3_results
+VAR/b0_vs_base/onset/2.0,comp,0.0520833333333332,-0.0104166666666667,0.125,S3,s7_S3_results
+VAR/b0_vs_base/onset/2.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset/2.0,within30,-0.0113960113960114,-0.0309999769443268,0.0103403081256074,S3,s7_S3_results
+VAR/b0_vs_base/onset/2.0,within30_of_alarmed,-0.0216151364959483,-0.0714938064424939,0.0439670501002275,S3,s7_S3_results
+VAR/b0_vs_base/onset/2.0,n_coalarmed,203.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset/6.0,se_pooled,-0.0042735042735042,-0.0322130866155438,0.0232587257832821,S3,s7_S3_results
+VAR/b0_vs_base/onset/6.0,se_pw,-0.0026087418079606,-0.0354439897486771,0.0273873423126352,S3,s7_S3_results
+VAR/b0_vs_base/onset/6.0,comp,0.0,-0.0625,0.0625,S3,s7_S3_results
+VAR/b0_vs_base/onset/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset/6.0,within30,-0.0085470085470085,-0.0407262905162064,0.0193757770712861,S3,s7_S3_results
+VAR/b0_vs_base/onset/6.0,within30_of_alarmed,-0.0124418866610686,-0.0634673934599545,0.0211123357943542,S3,s7_S3_results
+VAR/b0_vs_base/onset/6.0,n_coalarmed,279.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset/24.0,se_pooled,-0.0455840455840454,-0.0904343971631205,-0.0071020208736298,S3,s7_S3_results
+VAR/b0_vs_base/onset/24.0,se_pw,-0.0138760747354499,-0.0356524339375903,0.0067618014219575,S3,s7_S3_results
+VAR/b0_vs_base/onset/24.0,comp,-0.0416666666666667,-0.1041666666666666,0.0104166666666667,S3,s7_S3_results
+VAR/b0_vs_base/onset/24.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset/24.0,within30,-0.0270655270655271,-0.0638687058088206,0.0070116689677145,S3,s7_S3_results
+VAR/b0_vs_base/onset/24.0,within30_of_alarmed,0.0142913105929805,-0.0083426803595629,0.034052062946351,S3,s7_S3_results
+VAR/b0_vs_base/onset/24.0,n_coalarmed,420.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3/2.0,se_pooled,-0.0769230769230769,-0.1186514072102399,-0.0344108464384829,S3,s7_S3_results
+VAR/b0_vs_base/hn3/2.0,se_pw,-0.0592411140653327,-0.1145216406857032,-0.0046307170477093,S3,s7_S3_results
+VAR/b0_vs_base/hn3/2.0,comp,0.0833333333333332,-0.0208333333333333,0.1875,S3,s7_S3_results
+VAR/b0_vs_base/hn3/2.0,tta_paired_median,3.0,2.0,4.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3/2.0,within30,-0.074074074074074,-0.1074222785382231,-0.041581750449723,S3,s7_S3_results
+VAR/b0_vs_base/hn3/2.0,within30_of_alarmed,-0.1014821536600121,-0.1723978879927529,-0.0363008598653983,S3,s7_S3_results
+VAR/b0_vs_base/hn3/2.0,n_coalarmed,155.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3/6.0,se_pooled,-0.1011396011396011,-0.1399719088753583,-0.0607817429694841,S3,s7_S3_results
+VAR/b0_vs_base/hn3/6.0,se_pw,-0.0886092538826914,-0.140111664196625,-0.0380458815995925,S3,s7_S3_results
+VAR/b0_vs_base/hn3/6.0,comp,0.0520833333333333,-0.0416666666666666,0.1458333333333333,S3,s7_S3_results
+VAR/b0_vs_base/hn3/6.0,tta_paired_median,4.0,1.0,6.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3/6.0,within30,-0.1153846153846153,-0.1512513640221476,-0.0774186978516523,S3,s7_S3_results
+VAR/b0_vs_base/hn3/6.0,within30_of_alarmed,-0.1258289428848522,-0.1787877263212749,-0.0541818675467846,S3,s7_S3_results
+VAR/b0_vs_base/hn3/6.0,n_coalarmed,223.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3/24.0,se_pooled,-0.0868945868945868,-0.1552754281537176,-0.0233509132508629,S3,s7_S3_results
+VAR/b0_vs_base/hn3/24.0,se_pw,-0.0269934745520683,-0.0672385555705868,0.0143332079162155,S3,s7_S3_results
+VAR/b0_vs_base/hn3/24.0,comp,0.0416666666666666,-0.0416666666666667,0.1354166666666666,S3,s7_S3_results
+VAR/b0_vs_base/hn3/24.0,tta_paired_median,4.0,3.0,5.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3/24.0,within30,-0.1239316239316239,-0.1775158873186,-0.0595156297191181,S3,s7_S3_results
+VAR/b0_vs_base/hn3/24.0,within30_of_alarmed,-0.0946869659779401,-0.1309880206580199,-0.0470023398447998,S3,s7_S3_results
+VAR/b0_vs_base/hn3/24.0,n_coalarmed,367.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset10/2.0,se_pooled,0.0099715099715099,-0.0086964653583432,0.0305478535294696,S3,s7_S3_results
+VAR/b0_vs_base/onset10/2.0,se_pw,-0.0101872519841269,-0.047450923859127,0.0185338541666666,S3,s7_S3_results
+VAR/b0_vs_base/onset10/2.0,comp,0.0,-0.0625,0.0729166666666666,S3,s7_S3_results
+VAR/b0_vs_base/onset10/2.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset10/2.0,within30,0.0,-0.0187536337209302,0.0204545454545454,S3,s7_S3_results
+VAR/b0_vs_base/onset10/2.0,within30_of_alarmed,-0.018943635684957,-0.0675535836851296,0.0257381714798593,S3,s7_S3_results
+VAR/b0_vs_base/onset10/2.0,n_coalarmed,212.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset10/6.0,se_pooled,-0.0028490028490028,-0.0332802157508869,0.0249008469707358,S3,s7_S3_results
+VAR/b0_vs_base/onset10/6.0,se_pw,-0.0241870810034873,-0.0600826921559343,0.0061802892203282,S3,s7_S3_results
+VAR/b0_vs_base/onset10/6.0,comp,0.0,-0.05234375,0.0625,S3,s7_S3_results
+VAR/b0_vs_base/onset10/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset10/6.0,within30,-0.0042735042735043,-0.0339774269990868,0.023551776266062,S3,s7_S3_results
+VAR/b0_vs_base/onset10/6.0,within30_of_alarmed,-0.0050628776743425,-0.0400373446077705,0.0356619958197492,S3,s7_S3_results
+VAR/b0_vs_base/onset10/6.0,n_coalarmed,288.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset10/24.0,se_pooled,-0.0598290598290597,-0.0949608637375235,-0.0255815640566813,S3,s7_S3_results
+VAR/b0_vs_base/onset10/24.0,se_pw,-0.0289628239237614,-0.0509203408715127,-0.0090686515452138,S3,s7_S3_results
+VAR/b0_vs_base/onset10/24.0,comp,-0.0416666666666667,-0.1041666666666667,0.0208333333333333,S3,s7_S3_results
+VAR/b0_vs_base/onset10/24.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset10/24.0,within30,-0.0427350427350427,-0.0738513363285602,-0.008922371031746,S3,s7_S3_results
+VAR/b0_vs_base/onset10/24.0,within30_of_alarmed,0.0073938800053449,-0.016502945034741,0.0360076493385498,S3,s7_S3_results
+VAR/b0_vs_base/onset10/24.0,n_coalarmed,413.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset40/2.0,se_pooled,0.0085470085470085,-0.0132183027917524,0.034427642736009,S3,s7_S3_results
+VAR/b0_vs_base/onset40/2.0,se_pw,0.0051655664936915,-0.0394831865906085,0.0500175574570105,S3,s7_S3_results
+VAR/b0_vs_base/onset40/2.0,comp,0.0,-0.0729166666666666,0.0729166666666667,S3,s7_S3_results
+VAR/b0_vs_base/onset40/2.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset40/2.0,within30,0.0028490028490028,-0.0144113101950465,0.0208350080385852,S3,s7_S3_results
+VAR/b0_vs_base/onset40/2.0,within30_of_alarmed,-0.0077597840755735,-0.054326085297646,0.0214477329333614,S3,s7_S3_results
+VAR/b0_vs_base/onset40/2.0,n_coalarmed,209.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset40/6.0,se_pooled,-0.0042735042735042,-0.0400605788127108,0.0262951911343958,S3,s7_S3_results
+VAR/b0_vs_base/onset40/6.0,se_pw,-0.0333363865590429,-0.0788236858446818,0.0046784093727453,S3,s7_S3_results
+VAR/b0_vs_base/onset40/6.0,comp,-0.03125,-0.1041666666666666,0.03125,S3,s7_S3_results
+VAR/b0_vs_base/onset40/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset40/6.0,within30,-0.0128205128205128,-0.0451394489247311,0.0178117803847618,S3,s7_S3_results
+VAR/b0_vs_base/onset40/6.0,within30_of_alarmed,-0.0220881889118724,-0.066908987325436,0.0145787247364143,S3,s7_S3_results
+VAR/b0_vs_base/onset40/6.0,n_coalarmed,278.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset40/24.0,se_pooled,-0.0413105413105412,-0.0821922423660598,0.0014980423767849,S3,s7_S3_results
+VAR/b0_vs_base/onset40/24.0,se_pw,-0.0055379032136846,-0.0289618583998467,0.0170548695192249,S3,s7_S3_results
+VAR/b0_vs_base/onset40/24.0,comp,-0.0520833333333333,-0.125,0.0208333333333333,S3,s7_S3_results
+VAR/b0_vs_base/onset40/24.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset40/24.0,within30,-0.0170940170940171,-0.0493725808138927,0.0154407794442844,S3,s7_S3_results
+VAR/b0_vs_base/onset40/24.0,within30_of_alarmed,0.0246707208115974,-0.0046596851987222,0.0459971596730601,S3,s7_S3_results
+VAR/b0_vs_base/onset40/24.0,n_coalarmed,422.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/2.0,se_pooled,-0.0213675213675214,-0.0513289158360222,0.0115115033834572,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/2.0,se_pw,-0.0500438847899784,-0.10458012657915,0.0032762690145502,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/2.0,comp,0.0208333333333332,-0.0625,0.1145833333333333,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/2.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/2.0,within30,-0.0284900284900284,-0.0599007849178403,0.0056123350240996,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/2.0,within30_of_alarmed,-0.0491104521868049,-0.1159442062269443,0.0286492435260101,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/2.0,n_coalarmed,188.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/6.0,se_pooled,-0.0413105413105412,-0.0716613735070575,-0.01367729266504,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/6.0,se_pw,-0.0835052440325878,-0.140377521964436,-0.0297851776225799,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/6.0,comp,-0.03125,-0.1145833333333333,0.0520833333333332,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/6.0,within30,-0.0384615384615384,-0.0704065909877047,-0.0087383692857795,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/6.0,within30_of_alarmed,-0.0224717845569336,-0.0626267388519147,0.021004553174965,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/6.0,n_coalarmed,260.0,,,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/24.0,se_pooled,-0.0641025641025641,-0.1143683451161448,-0.0094541285710217,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/24.0,se_pw,-0.0359407223274412,-0.0861178282076718,0.0114052241161616,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/24.0,comp,-0.09375,-0.17734375,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/24.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/24.0,within30,-0.0441595441595441,-0.0843573702433501,0.0021602977644141,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/24.0,within30_of_alarmed,0.0106605663706228,-0.0194929021299421,0.0460282894230262,S3,s7_S3_results
+VAR/b0_vs_base/onset20x10/24.0,n_coalarmed,401.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/2.0,se_pooled,-0.0356125356125356,-0.0715466381015161,0.0088065316451136,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/2.0,se_pw,-0.0043191834207457,-0.0589436225666694,0.0503560000112734,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/2.0,comp,0.0625,-0.0416666666666667,0.1666666666666667,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/2.0,tta_paired_median,2.0,1.0,4.0,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/2.0,within30,-0.0413105413105413,-0.0715053066538771,-0.0078943230355157,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/2.0,within30_of_alarmed,-0.0645363408521303,-0.1199426756441363,-0.0215899980195619,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/2.0,n_coalarmed,179.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/6.0,se_pooled,-0.0356125356125355,-0.0809856145848169,0.0194620160792621,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/6.0,se_pw,0.0039338887385761,-0.0255298309546356,0.0376771786879209,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/6.0,comp,0.0416666666666666,-0.0520833333333333,0.1354166666666666,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/6.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/6.0,within30,-0.0441595441595441,-0.0802607915442408,-0.0043661802716144,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/6.0,within30_of_alarmed,-0.0458312212108522,-0.0906986798986757,0.0076891219520695,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/6.0,n_coalarmed,261.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/24.0,se_pooled,-0.0398860398860397,-0.1099840158780662,0.0339907893640076,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/24.0,se_pw,0.0275689277447088,-0.0050803003058863,0.0624485839139159,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/24.0,comp,0.0416666666666666,-0.03125,0.1145833333333333,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/24.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/24.0,within30,-0.0541310541310541,-0.1144816645904702,0.0201171510651792,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/24.0,within30_of_alarmed,-0.0358585785970008,-0.0795266129853752,0.0120893997786606,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f002/24.0,n_coalarmed,406.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/2.0,se_pooled,-0.017094017094017,-0.0432320419934934,0.0131399500845944,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/2.0,se_pw,0.0231659197284198,-0.0118780467217967,0.0619093970265845,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/2.0,comp,0.0208333333333332,-0.0729166666666667,0.125,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/2.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/2.0,within30,-0.0398860398860398,-0.0687955238169669,-0.010451667348344,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/2.0,within30_of_alarmed,-0.0942982456140351,-0.1535218495455599,-0.0396692745376957,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/2.0,n_coalarmed,189.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/6.0,se_pooled,-0.0569800569800569,-0.0928002437067647,-0.0226323703227158,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/6.0,se_pw,-0.0242811138514263,-0.0616436260860088,0.0153195383898509,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/6.0,comp,0.0104166666666666,-0.0625,0.09375,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/6.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/6.0,within30,-0.0612535612535612,-0.0977534332084893,-0.0243050595238095,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/6.0,within30_of_alarmed,-0.0532567762332046,-0.1069045300335396,0.0175192225558319,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/6.0,n_coalarmed,258.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/24.0,se_pooled,-0.0683760683760683,-0.1191924182205017,-0.0177114485085499,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/24.0,se_pw,-0.0111645660473786,-0.035737028018278,0.0111273880922317,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/24.0,comp,0.0416666666666666,-0.03125,0.125,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/24.0,tta_paired_median,1.0,1.0,2.0,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/24.0,within30,-0.0925925925925926,-0.1349327682003502,-0.0475491333198179,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/24.0,within30_of_alarmed,-0.0640405956844498,-0.1030852263828575,-0.0258291369400189,S3,s7_S3_results
+VAR/b0_vs_base/hn1_f01/24.0,n_coalarmed,400.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/2.0,se_pooled,-0.0612535612535612,-0.0979445149881698,-0.0207835635058871,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/2.0,se_pw,-0.0198547307726995,-0.07871617464928,0.0454136543433419,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/2.0,comp,0.0625,-0.0520833333333333,0.1770833333333332,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/2.0,tta_paired_median,3.0,2.0,5.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/2.0,within30,-0.0754985754985755,-0.1180710816887101,-0.0358559282002834,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/2.0,within30_of_alarmed,-0.1386676149834044,-0.2238231207397673,-0.0603863679729372,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/2.0,n_coalarmed,161.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/6.0,se_pooled,-0.0811965811965811,-0.1342758707723372,-0.0258061315924219,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/6.0,se_pw,-0.0361828037413974,-0.0912143769135956,0.0208178872270668,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/6.0,comp,0.0625,-0.03125,0.1666666666666667,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/6.0,tta_paired_median,4.0,2.0,5.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/6.0,within30,-0.094017094017094,-0.1417949129948344,-0.0451590186278964,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/6.0,within30_of_alarmed,-0.0992961411683064,-0.1586743847138699,-0.0260742839581378,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/6.0,n_coalarmed,230.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/24.0,se_pooled,-0.1025641025641025,-0.1736971926330477,-0.026916737922465,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/24.0,se_pw,-0.0162509488486052,-0.0544415234468944,0.0227903697503306,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/24.0,comp,0.0416666666666666,-0.0520833333333332,0.1354166666666667,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/24.0,tta_paired_median,3.0,2.0,5.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/24.0,within30,-0.1296296296296296,-0.177423355094726,-0.0748510496287554,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/24.0,within30_of_alarmed,-0.0855482655683795,-0.1263774660070538,-0.0422511873215348,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f002/24.0,n_coalarmed,370.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/2.0,se_pooled,-0.074074074074074,-0.1166703539823008,-0.0250970833677601,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/2.0,se_pw,-0.0324581957394456,-0.0802993190258815,0.0148799325674325,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/2.0,comp,0.0729166666666666,-0.03125,0.1875,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/2.0,tta_paired_median,3.0,2.0,4.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/2.0,within30,-0.0669515669515669,-0.0975644799551443,-0.0317673509793668,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/2.0,within30_of_alarmed,-0.0791467304625199,-0.1442269713473833,-0.0217809023021526,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/2.0,n_coalarmed,154.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/6.0,se_pooled,-0.084045584045584,-0.1459294215019456,-0.0169673877601502,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/6.0,se_pw,-0.0684305509305509,-0.1209618347508972,-0.0161544942326192,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/6.0,comp,0.0,-0.1041666666666667,0.1041666666666666,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/6.0,tta_paired_median,4.0,2.0,5.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/6.0,within30,-0.0925925925925926,-0.141905592654424,-0.0408744227618054,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/6.0,within30_of_alarmed,-0.0905832396652928,-0.1433385200951066,-0.0202363261793463,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/6.0,n_coalarmed,225.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/24.0,se_pooled,-0.111111111111111,-0.2016336182850392,-0.0250566448901067,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/24.0,se_pw,-0.0403315521284273,-0.0824648700547137,-0.0012738207972584,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/24.0,comp,0.03125,-0.0627604166666666,0.125,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/24.0,tta_paired_median,3.0,2.0,5.0,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/24.0,within30,-0.1282051282051282,-0.2100852859772821,-0.0403866640650581,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/24.0,within30_of_alarmed,-0.0722516652890553,-0.1292170678722875,-0.0165405756814921,S3,s7_S3_results
+VAR/b0_vs_base/hn3_f01/24.0,n_coalarmed,356.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn10/2.0,se_pooled,-0.1153846153846153,-0.1832586808308229,-0.0459710373503477,S3,s7_S3_results
+VAR/b0_vs_base/hn10/2.0,se_pw,-0.1026912771834646,-0.1615360255702053,-0.0450605079960548,S3,s7_S3_results
+VAR/b0_vs_base/hn10/2.0,comp,0.0520833333333332,-0.0520833333333333,0.1666666666666666,S3,s7_S3_results
+VAR/b0_vs_base/hn10/2.0,tta_paired_median,7.0,4.0,9.0,S3,s7_S3_results
+VAR/b0_vs_base/hn10/2.0,within30,-0.1111111111111111,-0.1645848678509532,-0.0594727003820714,S3,s7_S3_results
+VAR/b0_vs_base/hn10/2.0,within30_of_alarmed,-0.1801825993555316,-0.2899079823433271,-0.0958988278583104,S3,s7_S3_results
+VAR/b0_vs_base/hn10/2.0,n_coalarmed,123.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn10/6.0,se_pooled,-0.1481481481481481,-0.2176661516341552,-0.072434877785173,S3,s7_S3_results
+VAR/b0_vs_base/hn10/6.0,se_pw,-0.1521598728239352,-0.2078165025440415,-0.0991719178535584,S3,s7_S3_results
+VAR/b0_vs_base/hn10/6.0,comp,0.0104166666666666,-0.09375,0.1145833333333333,S3,s7_S3_results
+VAR/b0_vs_base/hn10/6.0,tta_paired_median,7.0,4.0,11.0,S3,s7_S3_results
+VAR/b0_vs_base/hn10/6.0,within30,-0.150997150997151,-0.2158214560862865,-0.0882339973026247,S3,s7_S3_results
+VAR/b0_vs_base/hn10/6.0,within30_of_alarmed,-0.1530482256596905,-0.2304139141118112,-0.0815395961779763,S3,s7_S3_results
+VAR/b0_vs_base/hn10/6.0,n_coalarmed,183.0,,,S3,s7_S3_results
+VAR/b0_vs_base/hn10/24.0,se_pooled,-0.215099715099715,-0.315820839345085,-0.1322751322751323,S3,s7_S3_results
+VAR/b0_vs_base/hn10/24.0,se_pw,-0.1052199168019482,-0.1602167621151994,-0.0546822444591,S3,s7_S3_results
+VAR/b0_vs_base/hn10/24.0,comp,0.0625,-0.03125,0.1666666666666666,S3,s7_S3_results
+VAR/b0_vs_base/hn10/24.0,tta_paired_median,7.0,4.0,10.0,S3,s7_S3_results
+VAR/b0_vs_base/hn10/24.0,within30,-0.2293447293447293,-0.3040898160046817,-0.1530766260471492,S3,s7_S3_results
+VAR/b0_vs_base/hn10/24.0,within30_of_alarmed,-0.1304339171974522,-0.1867042773233096,-0.0566859931367596,S3,s7_S3_results
+VAR/b0_vs_base/hn10/24.0,n_coalarmed,302.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset/1.0,se_pooled,0.017391304347826,-0.0037963435994745,0.0458509019187612,S3,s7_S3_results
+VAR/evt_vs_base/onset/1.0,se_pw,0.0429908675799087,-0.0155019399651753,0.10476472007722,S3,s7_S3_results
+VAR/evt_vs_base/onset/1.0,comp,-0.0632911392405063,-0.1392405063291139,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset/1.0,tta_paired_median,0.0,-1.0,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset/1.0,within30,0.0195652173913043,-0.0020967677732664,0.0469997396266535,S3,s7_S3_results
+VAR/evt_vs_base/onset/1.0,within30_of_alarmed,0.0299192140624365,-0.0282051011223571,0.0931438845814401,S3,s7_S3_results
+VAR/evt_vs_base/onset/1.0,n_coalarmed,141.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset/2.0,se_pooled,0.0152173913043478,-0.0074465067271843,0.0439926639962256,S3,s7_S3_results
+VAR/evt_vs_base/onset/2.0,se_pw,0.0587816015146452,0.002941322194852,0.1237546844754161,S3,s7_S3_results
+VAR/evt_vs_base/onset/2.0,comp,-0.0379746835443038,-0.1139240506329114,0.0379746835443037,S3,s7_S3_results
+VAR/evt_vs_base/onset/2.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset/2.0,within30,0.0065217391304347,-0.0186922135039232,0.034633912725019,S3,s7_S3_results
+VAR/evt_vs_base/onset/2.0,within30_of_alarmed,-0.004920838682071,-0.0795714880221922,0.0528200371057514,S3,s7_S3_results
+VAR/evt_vs_base/onset/2.0,n_coalarmed,153.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset/6.0,se_pooled,0.0065217391304348,-0.0148454945396776,0.0275885932466293,S3,s7_S3_results
+VAR/evt_vs_base/onset/6.0,se_pw,0.0164169570267131,-0.0161192739407824,0.0582100346830303,S3,s7_S3_results
+VAR/evt_vs_base/onset/6.0,comp,-0.0379746835443037,-0.1012658227848101,0.0253164556962025,S3,s7_S3_results
+VAR/evt_vs_base/onset/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset/6.0,within30,-0.0021739130434783,-0.0305846701860489,0.0205128205128204,S3,s7_S3_results
+VAR/evt_vs_base/onset/6.0,within30_of_alarmed,-0.0151622579765475,-0.0886300384891934,0.026780933819322,S3,s7_S3_results
+VAR/evt_vs_base/onset/6.0,n_coalarmed,177.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3/1.0,se_pooled,-0.1173913043478261,-0.2081311369382435,-0.0386587461235437,S3,s7_S3_results
+VAR/evt_vs_base/hn3/1.0,se_pw,-0.107937250409686,-0.2028359876347682,-0.0086681947872689,S3,s7_S3_results
+VAR/evt_vs_base/hn3/1.0,comp,0.1012658227848101,-0.0126582278481013,0.2151898734177215,S3,s7_S3_results
+VAR/evt_vs_base/hn3/1.0,tta_paired_median,6.0,2.5,9.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3/1.0,within30,-0.0826086956521739,-0.1496611696502017,-0.0198649320733973,S3,s7_S3_results
+VAR/evt_vs_base/hn3/1.0,within30_of_alarmed,-0.0986333927510398,-0.1729571843529107,0.0487163028983305,S3,s7_S3_results
+VAR/evt_vs_base/hn3/1.0,n_coalarmed,89.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3/2.0,se_pooled,-0.108695652173913,-0.1871674820798726,-0.0340280858993699,S3,s7_S3_results
+VAR/evt_vs_base/hn3/2.0,se_pw,-0.0790429255564571,-0.1771529434922727,0.0246002132989853,S3,s7_S3_results
+VAR/evt_vs_base/hn3/2.0,comp,0.0886075949367087,0.0,0.189873417721519,S3,s7_S3_results
+VAR/evt_vs_base/hn3/2.0,tta_paired_median,5.0,2.0,7.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3/2.0,within30,-0.0891304347826087,-0.1578947368421052,-0.018713059386434,S3,s7_S3_results
+VAR/evt_vs_base/hn3/2.0,within30_of_alarmed,-0.1189559264013693,-0.2044158653620842,0.0229931581828133,S3,s7_S3_results
+VAR/evt_vs_base/hn3/2.0,n_coalarmed,101.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3/6.0,se_pooled,-0.0847826086956521,-0.1554879221865786,-0.0251790286654037,S3,s7_S3_results
+VAR/evt_vs_base/hn3/6.0,se_pw,-0.0557552543235804,-0.1337809919566779,0.0273902804875837,S3,s7_S3_results
+VAR/evt_vs_base/hn3/6.0,comp,0.0253164556962025,-0.0632911392405063,0.1139240506329114,S3,s7_S3_results
+VAR/evt_vs_base/hn3/6.0,tta_paired_median,6.0,2.0,7.512499999999932,S3,s7_S3_results
+VAR/evt_vs_base/hn3/6.0,within30,-0.1043478260869565,-0.1765887954528583,-0.0306091338974614,S3,s7_S3_results
+VAR/evt_vs_base/hn3/6.0,within30_of_alarmed,-0.1520390379923318,-0.223227516777555,-0.0260621769036873,S3,s7_S3_results
+VAR/evt_vs_base/hn3/6.0,n_coalarmed,138.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset10/1.0,se_pooled,0.0239130434782608,-0.0068499034976227,0.0554304593276879,S3,s7_S3_results
+VAR/evt_vs_base/onset10/1.0,se_pw,-0.0093191255787312,-0.0626417544361449,0.0445053769452984,S3,s7_S3_results
+VAR/evt_vs_base/onset10/1.0,comp,-0.0379746835443038,-0.139240506329114,0.0632911392405063,S3,s7_S3_results
+VAR/evt_vs_base/onset10/1.0,tta_paired_median,0.0,-1.0,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset10/1.0,within30,0.0326086956521739,0.002202522147456,0.0634627044557247,S3,s7_S3_results
+VAR/evt_vs_base/onset10/1.0,within30_of_alarmed,0.0563924756894627,-0.0060695098065065,0.1149383627324802,S3,s7_S3_results
+VAR/evt_vs_base/onset10/1.0,n_coalarmed,143.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset10/2.0,se_pooled,0.0195652173913043,-0.008772572927921,0.0479173801369862,S3,s7_S3_results
+VAR/evt_vs_base/onset10/2.0,se_pw,0.0113886369783461,-0.0365165934800247,0.0611361321719725,S3,s7_S3_results
+VAR/evt_vs_base/onset10/2.0,comp,-0.0126582278481013,-0.1012658227848101,0.0759493670886075,S3,s7_S3_results
+VAR/evt_vs_base/onset10/2.0,tta_paired_median,0.0,0.0,1.0,S3,s7_S3_results
+VAR/evt_vs_base/onset10/2.0,within30,0.0217391304347825,-0.0136277313636738,0.0564108352144469,S3,s7_S3_results
+VAR/evt_vs_base/onset10/2.0,within30_of_alarmed,0.0292541942760468,-0.0455927115566406,0.0911533265924003,S3,s7_S3_results
+VAR/evt_vs_base/onset10/2.0,n_coalarmed,156.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset10/6.0,se_pooled,0.0130434782608695,-0.0213430950249869,0.045540734026902,S3,s7_S3_results
+VAR/evt_vs_base/onset10/6.0,se_pw,-0.003827024963009,-0.0445858680458486,0.040483800791829,S3,s7_S3_results
+VAR/evt_vs_base/onset10/6.0,comp,-0.0379746835443037,-0.1139240506329113,0.0379746835443037,S3,s7_S3_results
+VAR/evt_vs_base/onset10/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset10/6.0,within30,0.0108695652173912,-0.0282901185478352,0.0432947487295312,S3,s7_S3_results
+VAR/evt_vs_base/onset10/6.0,within30_of_alarmed,0.0058539205155746,-0.0743448597630606,0.0521304835368339,S3,s7_S3_results
+VAR/evt_vs_base/onset10/6.0,n_coalarmed,178.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset40/1.0,se_pooled,-0.017391304347826,-0.0479052169633336,0.0066112706033757,S3,s7_S3_results
+VAR/evt_vs_base/onset40/1.0,se_pw,-0.0333971329928562,-0.0938773689860275,0.0233213372439247,S3,s7_S3_results
+VAR/evt_vs_base/onset40/1.0,comp,-0.0632911392405063,-0.1645569620253164,0.050632911392405,S3,s7_S3_results
+VAR/evt_vs_base/onset40/1.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset40/1.0,within30,-0.0043478260869565,-0.0273224043715847,0.0199067634121583,S3,s7_S3_results
+VAR/evt_vs_base/onset40/1.0,within30_of_alarmed,0.0150552174892945,-0.0347489437585061,0.0954828660436137,S3,s7_S3_results
+VAR/evt_vs_base/onset40/1.0,n_coalarmed,134.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset40/2.0,se_pooled,-0.0195652173913043,-0.0469338653179397,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset40/2.0,se_pw,-0.0244930234038153,-0.0728270981615239,0.024645902102818,S3,s7_S3_results
+VAR/evt_vs_base/onset40/2.0,comp,-0.0253164556962025,-0.1012658227848102,0.0506329113924051,S3,s7_S3_results
+VAR/evt_vs_base/onset40/2.0,tta_paired_median,0.0,0.0,1.0,S3,s7_S3_results
+VAR/evt_vs_base/onset40/2.0,within30,-0.008695652173913,-0.0279967901167965,0.0131320011013375,S3,s7_S3_results
+VAR/evt_vs_base/onset40/2.0,within30_of_alarmed,0.0060582218725412,-0.0378531274939113,0.0700283810718268,S3,s7_S3_results
+VAR/evt_vs_base/onset40/2.0,n_coalarmed,146.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset40/6.0,se_pooled,0.0043478260869564,-0.0277130828932731,0.0349751534638994,S3,s7_S3_results
+VAR/evt_vs_base/onset40/6.0,se_pw,0.0094983533005584,-0.0160561642653105,0.0440951513360048,S3,s7_S3_results
+VAR/evt_vs_base/onset40/6.0,comp,-0.050632911392405,-0.1139240506329114,0.0126582278481013,S3,s7_S3_results
+VAR/evt_vs_base/onset40/6.0,tta_paired_median,0.0,0.0,1.0,S3,s7_S3_results
+VAR/evt_vs_base/onset40/6.0,within30,-0.0108695652173913,-0.0350896471949103,0.0157906644439152,S3,s7_S3_results
+VAR/evt_vs_base/onset40/6.0,within30_of_alarmed,-0.0327302631578947,-0.0800513980146871,0.0189855539197643,S3,s7_S3_results
+VAR/evt_vs_base/onset40/6.0,n_coalarmed,179.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/1.0,se_pooled,-0.0152173913043478,-0.0484005113313553,0.016503526858383,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/1.0,se_pw,-0.01720665680238,-0.0782726093689507,0.0412551899018319,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/1.0,comp,-0.1265822784810126,-0.2405063291139241,-0.0126582278481013,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/1.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/1.0,within30,-0.0130434782608695,-0.0528401634626453,0.0324494425098239,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/1.0,within30_of_alarmed,-0.0160265019249709,-0.0885176752839795,0.1330398701425162,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/1.0,n_coalarmed,132.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/2.0,se_pooled,-0.0239130434782608,-0.0559288027408832,0.0073589910647802,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/2.0,se_pw,-0.0216293573894643,-0.0835067067667242,0.0410942073579689,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/2.0,comp,-0.0886075949367088,-0.189873417721519,0.0126582278481012,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/2.0,tta_paired_median,0.0,0.0,1.0,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/2.0,within30,-0.0195652173913043,-0.0581648936170213,0.0256430868167202,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/2.0,within30_of_alarmed,-0.0193687230989957,-0.0875147179463175,0.1133190718563353,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/2.0,n_coalarmed,142.0,,,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/6.0,se_pooled,-0.0260869565217391,-0.0696655343611183,0.0192983588033842,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/6.0,se_pw,-0.0361557920862965,-0.0927936920222635,0.0196260165826654,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/6.0,comp,-0.0632911392405063,-0.1518987341772151,0.0126582278481013,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/6.0,tta_paired_median,0.0,0.0,1.0,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/6.0,within30,-0.0282608695652174,-0.0697725269509797,0.0110498845120295,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/6.0,within30_of_alarmed,-0.0297457125960969,-0.0993365536094894,0.0334585532742524,S3,s7_S3_results
+VAR/evt_vs_base/onset20x10/6.0,n_coalarmed,164.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/1.0,se_pooled,-0.0217391304347826,-0.055988603375981,0.0105263157894736,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/1.0,se_pw,0.0012408317820948,-0.0608703081213522,0.0641009374727216,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/1.0,comp,0.0253164556962024,-0.0886075949367088,0.1518987341772152,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/1.0,tta_paired_median,2.0,1.0,4.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/1.0,within30,-0.0195652173913043,-0.050094277536353,0.0052366381632568,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/1.0,within30_of_alarmed,-0.0263723204899675,-0.0948824543324113,0.0456088032341058,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/1.0,n_coalarmed,129.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/2.0,se_pooled,-0.0282608695652173,-0.0703372409106354,0.0055776480444002,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/2.0,se_pw,0.0130118689640907,-0.0570082541677107,0.0862542517567342,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/2.0,comp,0.0379746835443037,-0.0632911392405063,0.1392405063291139,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/2.0,tta_paired_median,2.0,1.0,4.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/2.0,within30,-0.0217391304347826,-0.0629540936200975,0.0087504139422233,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/2.0,within30_of_alarmed,-0.0189791633015667,-0.115777559055118,0.0713112529517107,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/2.0,n_coalarmed,138.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/6.0,se_pooled,-0.0239130434782608,-0.0643444329352506,0.0122347040961364,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/6.0,se_pw,-0.0200148759804623,-0.08912794137421,0.049133068737629,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/6.0,comp,0.0,-0.0886075949367088,0.0886075949367087,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/6.0,tta_paired_median,2.0,0.0,3.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/6.0,within30,-0.05,-0.0941203289826568,-0.0138764880952381,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/6.0,within30_of_alarmed,-0.0890326374595706,-0.1658982786941959,-0.026752672196099,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f002/6.0,n_coalarmed,163.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/1.0,se_pooled,-0.0413043478260869,-0.0764586885334632,-0.0069112560503643,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/1.0,se_pw,-0.0149641226353554,-0.0654149718128591,0.0429290878451837,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/1.0,comp,0.0253164556962024,-0.0886075949367088,0.1265822784810126,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/1.0,tta_paired_median,2.0,0.5,3.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/1.0,within30,-0.0391304347826086,-0.0790539906348097,0.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/1.0,within30_of_alarmed,-0.0601892498292849,-0.112989206552186,0.0450338108309029,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/1.0,n_coalarmed,125.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/2.0,se_pooled,-0.0369565217391304,-0.0753809515201908,-0.0027990272195835,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/2.0,se_pw,0.0160386139086439,-0.0417051743943191,0.0798747048292863,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/2.0,comp,0.0379746835443037,-0.0632911392405063,0.1265822784810126,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/2.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/2.0,within30,-0.0456521739130434,-0.0917063987166919,0.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/2.0,within30_of_alarmed,-0.0793927327028372,-0.1470413680412483,0.0473985165499854,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/2.0,n_coalarmed,136.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/6.0,se_pooled,-0.0195652173913043,-0.0625030577299412,0.0136456236218962,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/6.0,se_pw,0.009652443001925,-0.0473704396447329,0.0764758332045868,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/6.0,comp,0.0632911392405063,-0.0126582278481012,0.1392405063291139,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/6.0,tta_paired_median,2.0,0.0,4.0,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/6.0,within30,-0.0630434782608695,-0.1094574387043986,-0.0207361164448358,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/6.0,within30_of_alarmed,-0.1282931084617621,-0.1949941748534442,-0.0585826087601977,S3,s7_S3_results
+VAR/evt_vs_base/hn1_f01/6.0,n_coalarmed,168.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/1.0,se_pooled,-0.0782608695652174,-0.1311231848020688,-0.0260011616532159,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/1.0,se_pw,-0.026115459882583,-0.101580248015873,0.0549111957282912,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/1.0,comp,0.1012658227848101,-0.0129746835443038,0.2151898734177215,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/1.0,tta_paired_median,4.0,1.0,5.012499999999932,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/1.0,within30,-0.0478260869565217,-0.0928862499562768,-0.0029746720116618,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/1.0,within30_of_alarmed,-0.0271493212669683,-0.0875447016751364,0.1277895843512194,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/1.0,n_coalarmed,109.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/2.0,se_pooled,-0.0760869565217391,-0.1352149209486166,-0.0197146759560924,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/2.0,se_pw,-0.0064942007541405,-0.0920994047619047,0.0843742965341409,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/2.0,comp,0.050632911392405,-0.0506329113924051,0.1518987341772152,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/2.0,tta_paired_median,4.0,2.0,6.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/2.0,within30,-0.0543478260869565,-0.1090594823308742,0.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/2.0,within30_of_alarmed,-0.04490451881263,-0.1124716398386848,0.1159309959125054,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/2.0,n_coalarmed,116.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/6.0,se_pooled,-0.0782608695652173,-0.1548949907313785,-0.0145203279604213,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/6.0,se_pw,-0.0201816142427568,-0.1016240556220374,0.0680311351486801,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/6.0,comp,0.0253164556962025,-0.0632911392405063,0.1139240506329114,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/6.0,tta_paired_median,5.0,2.0,7.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/6.0,within30,-0.1043478260869565,-0.1750139845094664,-0.0377762909319899,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/6.0,within30_of_alarmed,-0.1615857826384142,-0.2497275856345343,-0.0474768176932466,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f002/6.0,n_coalarmed,137.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/1.0,se_pooled,-0.0760869565217391,-0.1396417855625575,-0.0155169067252088,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/1.0,se_pw,-0.0145713012903122,-0.0864684926602218,0.0646694044987129,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/1.0,comp,0.0253164556962024,-0.0759493670886076,0.1392405063291139,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/1.0,tta_paired_median,4.5,1.0,6.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/1.0,within30,-0.0478260869565217,-0.0922348767737117,-0.00212245273002,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/1.0,within30_of_alarmed,-0.0313503932646505,-0.1172288250813409,0.0772837220675178,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/1.0,n_coalarmed,104.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/2.0,se_pooled,-0.0717391304347825,-0.1301423165076488,-0.016991468718635,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/2.0,se_pw,-0.0122523189028367,-0.0875470891059126,0.0682275394405729,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/2.0,comp,0.0126582278481012,-0.1012658227848101,0.1139240506329114,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/2.0,tta_paired_median,3.0,1.0,5.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/2.0,within30,-0.0565217391304347,-0.1103324621952679,-0.0042721139616215,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/2.0,within30_of_alarmed,-0.0602308694842674,-0.1428571428571429,0.0514037104245409,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/2.0,n_coalarmed,119.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/6.0,se_pooled,-0.0652173913043478,-0.1266132200930907,-0.0114582318123046,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/6.0,se_pw,-0.0008437146993779,-0.0680454371992699,0.0751548551381794,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/6.0,comp,0.0126582278481013,-0.0886075949367087,0.1012658227848101,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/6.0,tta_paired_median,4.0,1.0,6.0,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/6.0,within30,-0.0804347826086956,-0.1366021042563366,-0.0231867556371511,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/6.0,within30_of_alarmed,-0.1108552631578947,-0.1786968227346046,-0.019830802731517,S3,s7_S3_results
+VAR/evt_vs_base/hn3_f01/6.0,n_coalarmed,148.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn10/1.0,se_pooled,-0.1565217391304348,-0.2528306758096497,-0.065438063548181,S3,s7_S3_results
+VAR/evt_vs_base/hn10/1.0,se_pw,-0.155660668544063,-0.2475213941036028,-0.0689646476699601,S3,s7_S3_results
+VAR/evt_vs_base/hn10/1.0,comp,0.0759493670886075,-0.0506329113924051,0.2025316455696203,S3,s7_S3_results
+VAR/evt_vs_base/hn10/1.0,tta_paired_median,7.5,2.0,12.0,S3,s7_S3_results
+VAR/evt_vs_base/hn10/1.0,within30,-0.1043478260869565,-0.175,-0.0366597498174834,S3,s7_S3_results
+VAR/evt_vs_base/hn10/1.0,within30_of_alarmed,-0.1278140885984023,-0.2217813668211002,0.0139008380665997,S3,s7_S3_results
+VAR/evt_vs_base/hn10/1.0,n_coalarmed,74.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn10/2.0,se_pooled,-0.15,-0.2499999999999999,-0.0571377732587697,S3,s7_S3_results
+VAR/evt_vs_base/hn10/2.0,se_pw,-0.1374908118944203,-0.2395402126995683,-0.042136044356767,S3,s7_S3_results
+VAR/evt_vs_base/hn10/2.0,comp,0.0759493670886075,-0.0379746835443037,0.1772151898734177,S3,s7_S3_results
+VAR/evt_vs_base/hn10/2.0,tta_paired_median,7.0,3.0,14.0,S3,s7_S3_results
+VAR/evt_vs_base/hn10/2.0,within30,-0.1043478260869565,-0.1866849757673667,-0.0248334108696842,S3,s7_S3_results
+VAR/evt_vs_base/hn10/2.0,within30_of_alarmed,-0.1066752246469833,-0.2025070849393553,0.0608090117767537,S3,s7_S3_results
+VAR/evt_vs_base/hn10/2.0,n_coalarmed,81.0,,,S3,s7_S3_results
+VAR/evt_vs_base/hn10/6.0,se_pooled,-0.1434782608695652,-0.2413812740554551,-0.0541940018744142,S3,s7_S3_results
+VAR/evt_vs_base/hn10/6.0,se_pw,-0.1370574196935707,-0.2215896945783547,-0.0517357092109531,S3,s7_S3_results
+VAR/evt_vs_base/hn10/6.0,comp,0.0506329113924051,-0.0379746835443037,0.1392405063291139,S3,s7_S3_results
+VAR/evt_vs_base/hn10/6.0,tta_paired_median,9.0,4.0,12.0,S3,s7_S3_results
+VAR/evt_vs_base/hn10/6.0,within30,-0.1413043478260869,-0.2349926695988271,-0.0537174964724854,S3,s7_S3_results
+VAR/evt_vs_base/hn10/6.0,within30_of_alarmed,-0.182427843803056,-0.2712130967823701,-0.0399731113956467,S3,s7_S3_results
+VAR/evt_vs_base/hn10/6.0,n_coalarmed,112.0,,,S3,s7_S3_results
+SEED/b0_vs_base/onset/2.0,se_pooled,-0.0213675213675213,-0.0507725463681485,0.0052303143479614,S3,s7_S3_results
+SEED/b0_vs_base/onset/2.0,se_pw,-0.0376141530633717,-0.0803755035473784,-0.0003401166614056,S3,s7_S3_results
+SEED/b0_vs_base/onset/2.0,comp,0.0416666666666667,-0.0208333333333333,0.1145833333333332,S3,s7_S3_results
+SEED/b0_vs_base/onset/2.0,tta_paired_median,0.0,-1.0,0.0,S3,s7_S3_results
+SEED/b0_vs_base/onset/2.0,within30,-0.0099715099715099,-0.0380569210009517,0.0160792815615966,S3,s7_S3_results
+SEED/b0_vs_base/onset/2.0,within30_of_alarmed,0.0092333740205535,-0.0509198269866245,0.0532383494822797,S3,s7_S3_results
+SEED/b0_vs_base/onset/2.0,n_coalarmed,204.0,,,S3,s7_S3_results
+SEED/b0_vs_base/onset/6.0,se_pooled,-0.0128205128205128,-0.053070408325811,0.022818793577937,S3,s7_S3_results
+SEED/b0_vs_base/onset/6.0,se_pw,-0.0399820094546656,-0.0898250886844637,0.0046950971301557,S3,s7_S3_results
+SEED/b0_vs_base/onset/6.0,comp,0.0104166666666667,-0.0416666666666667,0.0625,S3,s7_S3_results
+SEED/b0_vs_base/onset/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+SEED/b0_vs_base/onset/6.0,within30,-0.017094017094017,-0.0475358553761594,0.0088037407009646,S3,s7_S3_results
+SEED/b0_vs_base/onset/6.0,within30_of_alarmed,-0.0189368770764118,-0.0721756088685183,0.025383372809285,S3,s7_S3_results
+SEED/b0_vs_base/onset/6.0,n_coalarmed,273.0,,,S3,s7_S3_results
+SEED/b0_vs_base/onset/24.0,se_pooled,-0.0156695156695155,-0.0565476804271359,0.0158160092181006,S3,s7_S3_results
+SEED/b0_vs_base/onset/24.0,se_pw,-0.0123357740349927,-0.0358542049494199,0.0123084448465309,S3,s7_S3_results
+SEED/b0_vs_base/onset/24.0,comp,0.0,-0.0729166666666666,0.0729166666666667,S3,s7_S3_results
+SEED/b0_vs_base/onset/24.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+SEED/b0_vs_base/onset/24.0,within30,-0.0099715099715099,-0.0591369251168958,0.0303715007882931,S3,s7_S3_results
+SEED/b0_vs_base/onset/24.0,within30_of_alarmed,0.003639431188238,-0.0433509526646717,0.0442269898048978,S3,s7_S3_results
+SEED/b0_vs_base/onset/24.0,n_coalarmed,426.0,,,S3,s7_S3_results
+SEED/b0_vs_base/hn1/2.0,se_pooled,-0.0641025641025641,-0.0926950462051204,-0.0277777777777777,S3,s7_S3_results
+SEED/b0_vs_base/hn1/2.0,se_pw,-0.0535885830026454,-0.1129739893353174,0.0033534122850528,S3,s7_S3_results
+SEED/b0_vs_base/hn1/2.0,comp,0.09375,-0.0104166666666666,0.1979166666666666,S3,s7_S3_results
+SEED/b0_vs_base/hn1/2.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+SEED/b0_vs_base/hn1/2.0,within30,-0.0569800569800569,-0.0831651274449139,-0.025684683646762,S3,s7_S3_results
+SEED/b0_vs_base/hn1/2.0,within30_of_alarmed,-0.0689434754816912,-0.127891716427628,0.0038457720392281,S3,s7_S3_results
+SEED/b0_vs_base/hn1/2.0,n_coalarmed,174.0,,,S3,s7_S3_results
+SEED/b0_vs_base/hn1/6.0,se_pooled,-0.0498575498575498,-0.0871115216425414,-0.012268689165719,S3,s7_S3_results
+SEED/b0_vs_base/hn1/6.0,se_pw,-0.0223638983990546,-0.0524763941028589,0.0085047338186986,S3,s7_S3_results
+SEED/b0_vs_base/hn1/6.0,comp,0.0416666666666667,-0.0520833333333332,0.1354166666666666,S3,s7_S3_results
+SEED/b0_vs_base/hn1/6.0,tta_paired_median,1.0,0.0,1.0,S3,s7_S3_results
+SEED/b0_vs_base/hn1/6.0,within30,-0.0455840455840455,-0.0762080502578374,-0.0104338632835501,S3,s7_S3_results
+SEED/b0_vs_base/hn1/6.0,within30_of_alarmed,-0.0272727272727272,-0.068519001584713,0.0253113550905008,S3,s7_S3_results
+SEED/b0_vs_base/hn1/6.0,n_coalarmed,250.0,,,S3,s7_S3_results
+SEED/b0_vs_base/hn1/24.0,se_pooled,-0.0199430199430199,-0.0532393278460805,0.0143122544678338,S3,s7_S3_results
+SEED/b0_vs_base/hn1/24.0,se_pw,-0.0149080650252525,-0.0420751826298703,0.0142021089804292,S3,s7_S3_results
+SEED/b0_vs_base/hn1/24.0,comp,0.0729166666666667,-0.0104166666666666,0.15625,S3,s7_S3_results
+SEED/b0_vs_base/hn1/24.0,tta_paired_median,1.0,0.0,1.0,S3,s7_S3_results
+SEED/b0_vs_base/hn1/24.0,within30,-0.047008547008547,-0.0827729246680222,-0.0105693660005612,S3,s7_S3_results
+SEED/b0_vs_base/hn1/24.0,within30_of_alarmed,-0.0492315606089281,-0.0819524303675256,-0.0205090358277014,S3,s7_S3_results
+SEED/b0_vs_base/hn1/24.0,n_coalarmed,403.0,,,S3,s7_S3_results
+SEED/b0_vs_base/hn3/2.0,se_pooled,-0.0811965811965811,-0.115328652179142,-0.0422114221076445,S3,s7_S3_results
+SEED/b0_vs_base/hn3/2.0,se_pw,-0.065777838336432,-0.119841623075998,-0.011710404594682,S3,s7_S3_results
+SEED/b0_vs_base/hn3/2.0,comp,0.1145833333333333,0.0,0.2395833333333332,S3,s7_S3_results
+SEED/b0_vs_base/hn3/2.0,tta_paired_median,3.0,1.0,5.0,S3,s7_S3_results
+SEED/b0_vs_base/hn3/2.0,within30,-0.0698005698005698,-0.1010110952040085,-0.0357032627865961,S3,s7_S3_results
+SEED/b0_vs_base/hn3/2.0,within30_of_alarmed,-0.0838129145532579,-0.1403572102922651,-0.0023814579248182,S3,s7_S3_results
+SEED/b0_vs_base/hn3/2.0,n_coalarmed,156.0,,,S3,s7_S3_results
+SEED/b0_vs_base/hn3/6.0,se_pooled,-0.0925925925925926,-0.1383428141319407,-0.0319482868430743,S3,s7_S3_results
+SEED/b0_vs_base/hn3/6.0,se_pw,-0.0400685613576238,-0.0925764086174242,0.0093253174415284,S3,s7_S3_results
+SEED/b0_vs_base/hn3/6.0,comp,0.0208333333333333,-0.0833333333333333,0.125,S3,s7_S3_results
+SEED/b0_vs_base/hn3/6.0,tta_paired_median,3.0,1.0,4.0,S3,s7_S3_results
+SEED/b0_vs_base/hn3/6.0,within30,-0.0868945868945869,-0.1278291883555041,-0.0320871975506807,S3,s7_S3_results
+SEED/b0_vs_base/hn3/6.0,within30_of_alarmed,-0.0632653061224489,-0.1149764468280724,0.0104697898309224,S3,s7_S3_results
+SEED/b0_vs_base/hn3/6.0,n_coalarmed,218.0,,,S3,s7_S3_results
+SEED/b0_vs_base/hn3/24.0,se_pooled,-0.0883190883190883,-0.1460562865497075,-0.0288075060532687,S3,s7_S3_results
+SEED/b0_vs_base/hn3/24.0,se_pw,-0.0495399023719335,-0.0912052500450937,-0.013334357573127,S3,s7_S3_results
+SEED/b0_vs_base/hn3/24.0,comp,0.09375,0.0,0.1979166666666666,S3,s7_S3_results
+SEED/b0_vs_base/hn3/24.0,tta_paired_median,3.0,1.0,4.0,S3,s7_S3_results
+SEED/b0_vs_base/hn3/24.0,within30,-0.1196581196581196,-0.1680273833171253,-0.0695279379890525,S3,s7_S3_results
+SEED/b0_vs_base/hn3/24.0,within30_of_alarmed,-0.0885076030640593,-0.1324386448159239,-0.0455482630601963,S3,s7_S3_results
+SEED/b0_vs_base/hn3/24.0,n_coalarmed,368.0,,,S3,s7_S3_results
+SEED/evt_vs_base/onset/1.0,se_pooled,0.0152173913043477,-0.016399283516997,0.0447315956738348,S3,s7_S3_results
+SEED/evt_vs_base/onset/1.0,se_pw,0.0017188519243313,-0.055281690140845,0.056970094507101,S3,s7_S3_results
+SEED/evt_vs_base/onset/1.0,comp,-0.0126582278481012,-0.1012658227848101,0.0759493670886075,S3,s7_S3_results
+SEED/evt_vs_base/onset/1.0,tta_paired_median,-1.0,-2.0,0.0,S3,s7_S3_results
+SEED/evt_vs_base/onset/1.0,within30,0.0413043478260869,0.002570529299321,0.0839706388436991,S3,s7_S3_results
+SEED/evt_vs_base/onset/1.0,within30_of_alarmed,0.1027676950998184,0.0303013810089282,0.1571380237857869,S3,s7_S3_results
+SEED/evt_vs_base/onset/1.0,n_coalarmed,135.0,,,S3,s7_S3_results
+SEED/evt_vs_base/onset/2.0,se_pooled,0.0304347826086957,0.0,0.0636138098542678,S3,s7_S3_results
+SEED/evt_vs_base/onset/2.0,se_pw,0.0379060665362034,-0.0180270562770563,0.0968509480305254,S3,s7_S3_results
+SEED/evt_vs_base/onset/2.0,comp,-0.0379746835443037,-0.1265822784810126,0.050632911392405,S3,s7_S3_results
+SEED/evt_vs_base/onset/2.0,tta_paired_median,-1.0,-3.0,0.0,S3,s7_S3_results
+SEED/evt_vs_base/onset/2.0,within30,0.0456521739130434,0.0059997005988024,0.0875727139568947,S3,s7_S3_results
+SEED/evt_vs_base/onset/2.0,within30_of_alarmed,0.0821179454660748,0.0050048538308133,0.1321731615886099,S3,s7_S3_results
+SEED/evt_vs_base/onset/2.0,n_coalarmed,147.0,,,S3,s7_S3_results
+SEED/evt_vs_base/onset/6.0,se_pooled,0.0217391304347825,-0.0056818181818181,0.0493112288186952,S3,s7_S3_results
+SEED/evt_vs_base/onset/6.0,se_pw,0.0415362035225049,-0.0094675455530718,0.0970776026774683,S3,s7_S3_results
+SEED/evt_vs_base/onset/6.0,comp,0.0,-0.050632911392405,0.0506329113924051,S3,s7_S3_results
+SEED/evt_vs_base/onset/6.0,tta_paired_median,-1.0,-2.0,0.0,S3,s7_S3_results
+SEED/evt_vs_base/onset/6.0,within30,0.0326086956521739,-0.006819351986686,0.0699751333354207,S3,s7_S3_results
+SEED/evt_vs_base/onset/6.0,within30_of_alarmed,0.0467082467082466,-0.0437665502364689,0.0945716822298598,S3,s7_S3_results
+SEED/evt_vs_base/onset/6.0,n_coalarmed,173.0,,,S3,s7_S3_results
+SEED/evt_vs_base/hn1/1.0,se_pooled,-0.0565217391304347,-0.0976951963304601,-0.0199934210526315,S3,s7_S3_results
+SEED/evt_vs_base/hn1/1.0,se_pw,-0.0460763209393345,-0.1100786011904761,0.0202738875180804,S3,s7_S3_results
+SEED/evt_vs_base/hn1/1.0,comp,0.0886075949367088,-0.0253164556962025,0.2025316455696202,S3,s7_S3_results
+SEED/evt_vs_base/hn1/1.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+SEED/evt_vs_base/hn1/1.0,within30,-0.0260869565217391,-0.0570611483418022,0.0,S3,s7_S3_results
+SEED/evt_vs_base/hn1/1.0,within30_of_alarmed,0.004636337293538,-0.0740318071654688,0.1129483369126142,S3,s7_S3_results
+SEED/evt_vs_base/hn1/1.0,n_coalarmed,110.0,,,S3,s7_S3_results
+SEED/evt_vs_base/hn1/2.0,se_pooled,-0.0434782608695651,-0.079518756845564,-0.0133566675673849,S3,s7_S3_results
+SEED/evt_vs_base/hn1/2.0,se_pw,-0.0260284314193435,-0.0936760143244289,0.0473213961942945,S3,s7_S3_results
+SEED/evt_vs_base/hn1/2.0,comp,0.0886075949367088,-0.0126582278481012,0.1898734177215189,S3,s7_S3_results
+SEED/evt_vs_base/hn1/2.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+SEED/evt_vs_base/hn1/2.0,within30,-0.0369565217391304,-0.0701367389060887,-0.0103849721706864,S3,s7_S3_results
+SEED/evt_vs_base/hn1/2.0,within30_of_alarmed,-0.0490430622009568,-0.1217212956017278,0.0318192226928785,S3,s7_S3_results
+SEED/evt_vs_base/hn1/2.0,n_coalarmed,120.0,,,S3,s7_S3_results
+SEED/evt_vs_base/hn1/6.0,se_pooled,-0.0413043478260869,-0.0780814333886959,-0.0140034900271013,S3,s7_S3_results
+SEED/evt_vs_base/hn1/6.0,se_pw,-0.0196049512354223,-0.0933513513513512,0.0585419100496761,S3,s7_S3_results
+SEED/evt_vs_base/hn1/6.0,comp,0.0759493670886075,-0.0126582278481013,0.1772151898734176,S3,s7_S3_results
+SEED/evt_vs_base/hn1/6.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+SEED/evt_vs_base/hn1/6.0,within30,-0.0543478260869565,-0.0900704589397927,-0.0243885959129861,S3,s7_S3_results
+SEED/evt_vs_base/hn1/6.0,within30_of_alarmed,-0.083165092803647,-0.1419526436225354,-0.0108175475130189,S3,s7_S3_results
+SEED/evt_vs_base/hn1/6.0,n_coalarmed,154.0,,,S3,s7_S3_results
+SEED/evt_vs_base/hn3/1.0,se_pooled,-0.1043478260869565,-0.1784800337457817,-0.0485185107849074,S3,s7_S3_results
+SEED/evt_vs_base/hn3/1.0,se_pw,-0.0873106295642212,-0.1727139984372127,-0.0026147108843538,S3,s7_S3_results
+SEED/evt_vs_base/hn3/1.0,comp,0.0759493670886075,-0.0506329113924051,0.2025316455696202,S3,s7_S3_results
+SEED/evt_vs_base/hn3/1.0,tta_paired_median,2.5,0.0,5.0,S3,s7_S3_results
+SEED/evt_vs_base/hn3/1.0,within30,-0.05,-0.1052724240177909,-0.0087233706445206,S3,s7_S3_results
+SEED/evt_vs_base/hn3/1.0,within30_of_alarmed,0.0017774617845716,-0.0724632991354023,0.1470643770443054,S3,s7_S3_results
+SEED/evt_vs_base/hn3/1.0,n_coalarmed,82.0,,,S3,s7_S3_results
+SEED/evt_vs_base/hn3/2.0,se_pooled,-0.0782608695652173,-0.1341107871720116,-0.0225868222514189,S3,s7_S3_results
+SEED/evt_vs_base/hn3/2.0,se_pw,-0.0267082716815426,-0.1187204910244464,0.0686954954441125,S3,s7_S3_results
+SEED/evt_vs_base/hn3/2.0,comp,0.0886075949367088,-0.0253164556962025,0.2025316455696202,S3,s7_S3_results
+SEED/evt_vs_base/hn3/2.0,tta_paired_median,2.0,0.0,6.0,S3,s7_S3_results
+SEED/evt_vs_base/hn3/2.0,within30,-0.0478260869565217,-0.0974588178186692,-0.0019448718044467,S3,s7_S3_results
+SEED/evt_vs_base/hn3/2.0,within30_of_alarmed,-0.0263157894736841,-0.1217781986531987,0.1025184292441589,S3,s7_S3_results
+SEED/evt_vs_base/hn3/2.0,n_coalarmed,97.0,,,S3,s7_S3_results
+SEED/evt_vs_base/hn3/6.0,se_pooled,-0.0782608695652173,-0.1345032950396295,-0.0357721596227279,S3,s7_S3_results
+SEED/evt_vs_base/hn3/6.0,se_pw,-0.0357709215109816,-0.1127539633706998,0.0445728366452628,S3,s7_S3_results
+SEED/evt_vs_base/hn3/6.0,comp,0.0506329113924051,-0.0379746835443037,0.139240506329114,S3,s7_S3_results
+SEED/evt_vs_base/hn3/6.0,tta_paired_median,2.0,0.0,5.5,S3,s7_S3_results
+SEED/evt_vs_base/hn3/6.0,within30,-0.0652173913043478,-0.1165322759784974,-0.0197139514612102,S3,s7_S3_results
+SEED/evt_vs_base/hn3/6.0,within30_of_alarmed,-0.0589878469073099,-0.1347585194217869,0.0487178469446029,S3,s7_S3_results
+SEED/evt_vs_base/hn3/6.0,n_coalarmed,135.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/2.0,se_pooled,0.0142450142450142,0.0,0.0301207655480679,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/2.0,se_pw,0.0082431175595238,-0.0149511098710317,0.0318952985491071,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/2.0,comp,-0.0520833333333333,-0.1252604166666666,0.03125,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/2.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/2.0,within30,0.0085470085470085,-0.0053578641959476,0.0213680926916221,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/2.0,within30_of_alarmed,0.0012928248222365,-0.0509831969823151,0.0325839023304604,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/2.0,n_coalarmed,211.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/6.0,se_pooled,-0.0113960113960113,-0.0377785129174542,0.0072480805052019,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/6.0,se_pw,-0.0286207874879749,-0.0787729151635402,0.0172048423220298,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/6.0,comp,-0.03125,-0.1145833333333333,0.0520833333333333,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/6.0,within30,0.0014245014245014,-0.0229558405280582,0.0267130485332697,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/6.0,within30_of_alarmed,0.0215981735159817,-0.018682330435648,0.0783529887505859,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/6.0,n_coalarmed,273.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/24.0,se_pooled,-0.0256410256410256,-0.0494934662350112,-0.0015071714975751,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/24.0,se_pw,-0.0248906757305192,-0.0663230418489208,0.0100813924212361,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/24.0,comp,0.0,-0.0833333333333333,0.0833333333333333,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/24.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/24.0,within30,-0.0384615384615384,-0.0644526013903176,-0.0120071326866009,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/24.0,within30_of_alarmed,-0.0282335156284735,-0.0594999709388215,0.0021129851255198,S3,s7_S3_results
+SPLIT/b0_vs_base/onset/24.0,n_coalarmed,424.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/2.0,se_pooled,-0.0128205128205128,-0.0400818059476617,0.0142026106963421,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/2.0,se_pw,0.0075890414562289,-0.0321490476754149,0.0498081846177548,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/2.0,comp,-0.0416666666666667,-0.1145833333333332,0.03125,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/2.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/2.0,within30,-0.0156695156695156,-0.0438123823467893,0.0100010760401721,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/2.0,within30_of_alarmed,-0.0276829164176555,-0.0852977908162546,0.0332976184361738,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/2.0,n_coalarmed,187.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/6.0,se_pooled,-0.0185185185185184,-0.0534701762859212,0.0195255907488142,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/6.0,se_pw,-0.0159025710978836,-0.0670027807840307,0.0324169334716209,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/6.0,comp,0.0104166666666667,-0.0625,0.09375,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/6.0,tta_paired_median,1.0,0.0,3.0,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/6.0,within30,-0.0113960113960113,-0.0477677715202343,0.0300266207923197,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/6.0,within30_of_alarmed,0.0021718931475028,-0.054971627075579,0.0883214663565216,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/6.0,n_coalarmed,248.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/24.0,se_pooled,-0.0441595441595441,-0.0967775915186662,0.0090349111429293,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/24.0,se_pw,-0.0098020852122413,-0.0494232808930074,0.0277748133304775,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/24.0,comp,0.0729166666666666,0.0104166666666666,0.1458333333333333,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/24.0,tta_paired_median,1.0,0.0,1.0,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/24.0,within30,-0.0541310541310541,-0.0965707402006321,0.0,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/24.0,within30_of_alarmed,-0.0302414839248263,-0.0764078366575828,0.0178408062220977,S3,s7_S3_results
+SPLIT/b0_vs_base/hn1/24.0,n_coalarmed,397.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/2.0,se_pooled,-0.0726495726495726,-0.1100009068923821,-0.0360351351351351,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/2.0,se_pw,-0.0689004803067302,-0.1247379265699578,-0.0132004344035594,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/2.0,comp,0.0416666666666666,-0.0625,0.1458333333333333,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/2.0,tta_paired_median,4.0,2.0,7.0,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/2.0,within30,-0.0769230769230769,-0.1177780448717949,-0.0428567951036305,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/2.0,within30_of_alarmed,-0.1466063348416289,-0.2121440026760827,-0.0545438264764015,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/2.0,n_coalarmed,154.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/6.0,se_pooled,-0.0669515669515669,-0.1169467349658504,-0.0059444164989939,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/6.0,se_pw,-0.0683498077443389,-0.1265378587341477,-0.0144904834748585,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/6.0,comp,0.0208333333333333,-0.0729166666666666,0.1145833333333333,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/6.0,tta_paired_median,4.0,2.0,6.0,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/6.0,within30,-0.0726495726495726,-0.1253160443481585,-0.0173989059687024,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/6.0,within30_of_alarmed,-0.0783530961791831,-0.1565449679385886,0.0345196543444601,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/6.0,n_coalarmed,221.0,,,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/24.0,se_pooled,-0.0982905982905982,-0.1723922192897043,-0.0184476454856292,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/24.0,se_pw,-0.0636005798310485,-0.1145496294793169,-0.0142068698987644,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/24.0,comp,0.0625,-0.03125,0.15625,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/24.0,tta_paired_median,2.0,1.0,3.5,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/24.0,within30,-0.131054131054131,-0.1888918677390527,-0.0510130139012127,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/24.0,within30_of_alarmed,-0.0928942517177811,-0.1621162179307196,-0.0163943763397281,S3,s7_S3_results
+SPLIT/b0_vs_base/hn3/24.0,n_coalarmed,357.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/1.0,se_pooled,0.008695652173913,-0.0350521728383436,0.0488798841365708,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/1.0,se_pw,0.0001536919478783,-0.0716920288856425,0.0716900319219271,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/1.0,comp,-0.0379746835443038,-0.1265822784810126,0.050632911392405,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/1.0,tta_paired_median,0.0,-1.0,0.0,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/1.0,within30,0.0239130434782608,-0.0144529674687457,0.0651120070093181,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/1.0,within30_of_alarmed,0.0541158536585365,-0.0229592778714233,0.1148998863509805,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/1.0,n_coalarmed,145.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/2.0,se_pooled,0.0065217391304347,-0.0353393935939815,0.046917211328976,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/2.0,se_pw,0.0217127265206115,-0.0459139814814815,0.093944433466448,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/2.0,comp,-0.0126582278481013,-0.0886075949367088,0.0632911392405063,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/2.0,tta_paired_median,0.0,-1.0,0.0,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/2.0,within30,0.008695652173913,-0.0431764472143215,0.0573824135267358,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/2.0,within30_of_alarmed,0.0132083081266384,-0.0973199420960674,0.0778186663516043,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/2.0,n_coalarmed,156.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/6.0,se_pooled,0.0065217391304348,-0.0241010399212745,0.0373299641035328,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/6.0,se_pw,0.009562948467058,-0.0460754306165265,0.0634168076089387,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/6.0,comp,-0.0253164556962025,-0.0759493670886075,0.0253164556962024,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/6.0,within30,-0.008695652173913,-0.0403598767948543,0.0264784663865545,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/6.0,within30_of_alarmed,-0.0292364532019704,-0.0751697727449654,0.0221543234896571,S3,s7_S3_results
+SPLIT/evt_vs_base/onset/6.0,n_coalarmed,187.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/1.0,se_pooled,-0.0391304347826086,-0.0901409927067646,0.0140223319477906,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/1.0,se_pw,-0.0305316373124592,-0.1058500328303635,0.038622619047619,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/1.0,comp,0.0886075949367087,-0.0253164556962024,0.189873417721519,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/1.0,tta_paired_median,1.0,-1.5,4.0,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/1.0,within30,-0.0304347826086956,-0.0736010728402032,0.0129672190952678,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/1.0,within30_of_alarmed,-0.03125,-0.0935530568814041,0.0978788937493281,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/1.0,n_coalarmed,127.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/2.0,se_pooled,-0.0282608695652173,-0.0726047235983715,0.0160646286288801,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/2.0,se_pw,0.0064677103718199,-0.0694384377038487,0.0834074301342156,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/2.0,comp,0.0632911392405063,-0.0379746835443037,0.1645569620253164,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/2.0,tta_paired_median,2.0,-0.5,4.0,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/2.0,within30,-0.0369565217391304,-0.0786038467199843,0.0043869352585002,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/2.0,within30_of_alarmed,-0.0609223480642534,-0.1257084238143118,0.0438753132832079,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/2.0,n_coalarmed,141.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/6.0,se_pooled,-0.0217391304347825,-0.0625146028037383,0.0148565421058234,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/6.0,se_pw,0.0007827788649706,-0.0538078508201109,0.0566115245884983,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/6.0,comp,0.050632911392405,-0.0126582278481013,0.1265822784810125,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/6.0,tta_paired_median,2.0,0.0,4.0,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/6.0,within30,-0.0499999999999999,-0.1116568396226414,0.0093269627631194,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/6.0,within30_of_alarmed,-0.0871052631578948,-0.1548772596633436,0.0314634702734531,S3,s7_S3_results
+SPLIT/evt_vs_base/hn1/6.0,n_coalarmed,175.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/1.0,se_pooled,-0.0717391304347825,-0.1314696455185962,-0.0120363398036591,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/1.0,se_pw,-0.0278324821408684,-0.1065550490827804,0.0571741791044775,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/1.0,comp,0.0886075949367087,-0.0253164556962025,0.2025316455696203,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/1.0,tta_paired_median,5.0,0.0,7.0,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/1.0,within30,-0.0695652173913043,-0.1360970790378006,0.0,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/1.0,within30_of_alarmed,-0.1139271653543307,-0.2009032281938142,0.0648312752820948,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/1.0,n_coalarmed,113.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/2.0,se_pooled,-0.0717391304347826,-0.1258754208754208,-0.0215482629402643,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/2.0,se_pw,-0.0404990215264188,-0.120813102730911,0.0429620269423558,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/2.0,comp,0.0759493670886075,-0.0253164556962025,0.189873417721519,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/2.0,tta_paired_median,4.0,1.0,8.0,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/2.0,within30,-0.0804347826086956,-0.1423185111989459,-0.018390218156228,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/2.0,within30_of_alarmed,-0.1324688532926519,-0.2094126697605663,0.0273324338179678,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/2.0,n_coalarmed,126.0,,,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/6.0,se_pooled,-0.0652173913043478,-0.1178488424063644,-0.0160301986952628,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/6.0,se_pw,-0.0670971950424004,-0.1348401587301587,-0.0020734126984127,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/6.0,comp,0.050632911392405,-0.0253164556962025,0.1265822784810126,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/6.0,tta_paired_median,4.0,0.0,7.0,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/6.0,within30,-0.0956521739130434,-0.175585896076352,-0.0264061341734618,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/6.0,within30_of_alarmed,-0.145,-0.2280570206006792,-0.0041264617800319,S3,s7_S3_results
+SPLIT/evt_vs_base/hn3/6.0,n_coalarmed,161.0,,,S3,s7_S3_results
+EEG/b0_vs_base/onset/2.0,se_pooled,-0.0313390313390313,-0.0582826348390497,-0.0069423531045979,S3,s7_S3_results
+EEG/b0_vs_base/onset/2.0,se_pw,-0.0223486308251932,-0.049310659754019,0.0015378482556217,S3,s7_S3_results
+EEG/b0_vs_base/onset/2.0,comp,0.0520833333333333,-0.0208333333333333,0.1354166666666666,S3,s7_S3_results
+EEG/b0_vs_base/onset/2.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+EEG/b0_vs_base/onset/2.0,within30,-0.0056980056980056,-0.0199048671323432,0.0100694275333378,S3,s7_S3_results
+EEG/b0_vs_base/onset/2.0,within30_of_alarmed,0.0450943612908165,-0.0085967373454054,0.1075693937937207,S3,s7_S3_results
+EEG/b0_vs_base/onset/2.0,n_coalarmed,136.0,,,S3,s7_S3_results
+EEG/b0_vs_base/onset/6.0,se_pooled,-0.0242165242165242,-0.0601103167755454,0.0155676093535592,S3,s7_S3_results
+EEG/b0_vs_base/onset/6.0,se_pw,0.0039685986756299,-0.0379527603292251,0.0445840557012432,S3,s7_S3_results
+EEG/b0_vs_base/onset/6.0,comp,-0.0625,-0.1354166666666666,0.0104166666666666,S3,s7_S3_results
+EEG/b0_vs_base/onset/6.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+EEG/b0_vs_base/onset/6.0,within30,0.0014245014245014,-0.0239730695687246,0.0282981754396637,S3,s7_S3_results
+EEG/b0_vs_base/onset/6.0,within30_of_alarmed,0.0492360515021459,-0.0009145739828236,0.0929924889530735,S3,s7_S3_results
+EEG/b0_vs_base/onset/6.0,n_coalarmed,208.0,,,S3,s7_S3_results
+EEG/b0_vs_base/onset/24.0,se_pooled,-0.0099715099715099,-0.0438723154397367,0.0303607415188297,S3,s7_S3_results
+EEG/b0_vs_base/onset/24.0,se_pw,-0.0044188349266474,-0.0435045601100289,0.0347596087361711,S3,s7_S3_results
+EEG/b0_vs_base/onset/24.0,comp,0.0520833333333332,-0.0104166666666667,0.125,S3,s7_S3_results
+EEG/b0_vs_base/onset/24.0,tta_paired_median,0.0,0.0,0.0,S3,s7_S3_results
+EEG/b0_vs_base/onset/24.0,within30,0.0014245014245014,-0.0238108766233765,0.0339632848269225,S3,s7_S3_results
+EEG/b0_vs_base/onset/24.0,within30_of_alarmed,0.0171055359734604,-0.0191030500046019,0.0611123705704546,S3,s7_S3_results
+EEG/b0_vs_base/onset/24.0,n_coalarmed,331.0,,,S3,s7_S3_results
+EEG/b0_vs_base/hn1/2.0,se_pooled,-0.0783475783475783,-0.1307305967705367,-0.0333850026497085,S3,s7_S3_results
+EEG/b0_vs_base/hn1/2.0,se_pw,-0.0501768384971509,-0.1043827691767145,0.0028248976139601,S3,s7_S3_results
+EEG/b0_vs_base/hn1/2.0,comp,0.1354166666666666,0.0416666666666666,0.2395833333333333,S3,s7_S3_results
+EEG/b0_vs_base/hn1/2.0,tta_paired_median,1.0,0.0,3.0,S3,s7_S3_results
+EEG/b0_vs_base/hn1/2.0,within30,-0.0327635327635327,-0.0613446543134043,-0.0035585082861294,S3,s7_S3_results
+EEG/b0_vs_base/hn1/2.0,within30_of_alarmed,0.0340942490447732,-0.0562022867038948,0.1329497518610422,S3,s7_S3_results
+EEG/b0_vs_base/hn1/2.0,n_coalarmed,108.0,,,S3,s7_S3_results
+EEG/b0_vs_base/hn1/6.0,se_pooled,-0.094017094017094,-0.1536350083636268,-0.0344183684672815,S3,s7_S3_results
+EEG/b0_vs_base/hn1/6.0,se_pw,-0.0346539166851666,-0.088571073746855,0.0204603888588262,S3,s7_S3_results
+EEG/b0_vs_base/hn1/6.0,comp,0.0729166666666666,-0.0104166666666666,0.15625,S3,s7_S3_results
+EEG/b0_vs_base/hn1/6.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+EEG/b0_vs_base/hn1/6.0,within30,-0.0569800569800569,-0.0965174762099454,-0.0168014923811848,S3,s7_S3_results
+EEG/b0_vs_base/hn1/6.0,within30_of_alarmed,0.0035652173913043,-0.0582878831255707,0.0583212307964311,S3,s7_S3_results
+EEG/b0_vs_base/hn1/6.0,n_coalarmed,162.0,,,S3,s7_S3_results
+EEG/b0_vs_base/hn1/24.0,se_pooled,-0.0441595441595441,-0.081819707138499,0.0015948823586394,S3,s7_S3_results
+EEG/b0_vs_base/hn1/24.0,se_pw,-0.0269215434449809,-0.0705111584379161,0.0122795432648948,S3,s7_S3_results
+EEG/b0_vs_base/hn1/24.0,comp,0.0833333333333332,-0.0104166666666667,0.1979166666666666,S3,s7_S3_results
+EEG/b0_vs_base/hn1/24.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+EEG/b0_vs_base/hn1/24.0,within30,-0.0598290598290598,-0.1122691341607565,-0.0060171721368232,S3,s7_S3_results
+EEG/b0_vs_base/hn1/24.0,within30_of_alarmed,-0.0554542571745679,-0.1072226281817075,0.0087431526428921,S3,s7_S3_results
+EEG/b0_vs_base/hn1/24.0,n_coalarmed,298.0,,,S3,s7_S3_results
+EEG/b0_vs_base/hn3/2.0,se_pooled,-0.1039886039886039,-0.1706524625784645,-0.0478719015518573,S3,s7_S3_results
+EEG/b0_vs_base/hn3/2.0,se_pw,-0.0868597793988418,-0.1467793884717712,-0.0342376020247114,S3,s7_S3_results
+EEG/b0_vs_base/hn3/2.0,comp,0.15625,0.0520833333333333,0.2708333333333333,S3,s7_S3_results
+EEG/b0_vs_base/hn3/2.0,tta_paired_median,3.0,1.0,4.0,S3,s7_S3_results
+EEG/b0_vs_base/hn3/2.0,within30,-0.0512820512820512,-0.0844163059163059,-0.0227842338794875,S3,s7_S3_results
+EEG/b0_vs_base/hn3/2.0,within30_of_alarmed,-0.0013294797687861,-0.0947987394122824,0.094273484446801,S3,s7_S3_results
+EEG/b0_vs_base/hn3/2.0,n_coalarmed,86.0,,,S3,s7_S3_results
+EEG/b0_vs_base/hn3/6.0,se_pooled,-0.1025641025641025,-0.1719674471730439,-0.04,S3,s7_S3_results
+EEG/b0_vs_base/hn3/6.0,se_pw,-0.0728340402363839,-0.1238698252160165,-0.0233556773088023,S3,s7_S3_results
+EEG/b0_vs_base/hn3/6.0,comp,0.1041666666666666,0.0104166666666667,0.2083333333333332,S3,s7_S3_results
+EEG/b0_vs_base/hn3/6.0,tta_paired_median,3.0,2.0,5.0,S3,s7_S3_results
+EEG/b0_vs_base/hn3/6.0,within30,-0.0726495726495726,-0.1203091060985797,-0.0301155995553285,S3,s7_S3_results
+EEG/b0_vs_base/hn3/6.0,within30_of_alarmed,-0.0373483146067415,-0.106641333335447,0.0196454600080911,S3,s7_S3_results
+EEG/b0_vs_base/hn3/6.0,n_coalarmed,153.0,,,S3,s7_S3_results
+EEG/b0_vs_base/hn3/24.0,se_pooled,-0.0641025641025641,-0.1265169590736419,0.0168862656923363,S3,s7_S3_results
+EEG/b0_vs_base/hn3/24.0,se_pw,-0.0747057405846469,-0.1337991184163059,-0.0183042857027233,S3,s7_S3_results
+EEG/b0_vs_base/hn3/24.0,comp,0.1458333333333332,0.0416666666666666,0.25,S3,s7_S3_results
+EEG/b0_vs_base/hn3/24.0,tta_paired_median,3.0,2.0,5.0,S3,s7_S3_results
+EEG/b0_vs_base/hn3/24.0,within30,-0.0911680911680912,-0.1558883698728221,-0.0182766936401986,S3,s7_S3_results
+EEG/b0_vs_base/hn3/24.0,within30_of_alarmed,-0.0932564946339689,-0.1477135429139486,-0.0157311282009158,S3,s7_S3_results
+EEG/b0_vs_base/hn3/24.0,n_coalarmed,265.0,,,S3,s7_S3_results
+EEG/evt_vs_base/onset/1.0,se_pooled,0.0347826086956521,-0.0075654509491938,0.0958948974098223,S3,s7_S3_results
+EEG/evt_vs_base/onset/1.0,se_pw,0.0466568819308544,-0.0086169146825396,0.103575057651847,S3,s7_S3_results
+EEG/evt_vs_base/onset/1.0,comp,-0.1139240506329114,-0.2151898734177214,-0.0253164556962025,S3,s7_S3_results
+EEG/evt_vs_base/onset/1.0,tta_paired_median,-1.0,-3.0,0.0,S3,s7_S3_results
+EEG/evt_vs_base/onset/1.0,within30,0.0195652173913043,-0.0086221863026819,0.0617876768291705,S3,s7_S3_results
+EEG/evt_vs_base/onset/1.0,within30_of_alarmed,0.015625,-0.0779221328029644,0.1170459284293197,S3,s7_S3_results
+EEG/evt_vs_base/onset/1.0,n_coalarmed,54.0,,,S3,s7_S3_results
+EEG/evt_vs_base/onset/2.0,se_pooled,0.0260869565217391,-0.0110624065403377,0.078721428909648,S3,s7_S3_results
+EEG/evt_vs_base/onset/2.0,se_pw,0.0320352250489237,-0.0295743123336291,0.0980795400663821,S3,s7_S3_results
+EEG/evt_vs_base/onset/2.0,comp,-0.050632911392405,-0.1265822784810126,0.0253164556962025,S3,s7_S3_results
+EEG/evt_vs_base/onset/2.0,tta_paired_median,0.0,-1.0,0.0,S3,s7_S3_results
+EEG/evt_vs_base/onset/2.0,within30,0.0065217391304347,-0.0211975267696389,0.0453174345061321,S3,s7_S3_results
+EEG/evt_vs_base/onset/2.0,within30_of_alarmed,-0.0394736842105263,-0.1263500924027239,0.0595384465261513,S3,s7_S3_results
+EEG/evt_vs_base/onset/2.0,n_coalarmed,61.0,,,S3,s7_S3_results
+EEG/evt_vs_base/onset/6.0,se_pooled,-0.0065217391304348,-0.0522715939504115,0.0515823523916292,S3,s7_S3_results
+EEG/evt_vs_base/onset/6.0,se_pw,-0.0138714938030006,-0.0895884230503795,0.056599932515659,S3,s7_S3_results
+EEG/evt_vs_base/onset/6.0,comp,-0.0253164556962025,-0.0886075949367087,0.0379746835443037,S3,s7_S3_results
+EEG/evt_vs_base/onset/6.0,tta_paired_median,0.0,-1.0,1.0,S3,s7_S3_results
+EEG/evt_vs_base/onset/6.0,within30,-0.0108695652173912,-0.0423504747383741,0.02601802757158,S3,s7_S3_results
+EEG/evt_vs_base/onset/6.0,within30_of_alarmed,-0.0297715549005158,-0.1238143263261714,0.0479026425248149,S3,s7_S3_results
+EEG/evt_vs_base/onset/6.0,n_coalarmed,93.0,,,S3,s7_S3_results
+EEG/evt_vs_base/hn1/1.0,se_pooled,-0.008695652173913,-0.0528423916266382,0.0399024024024022,S3,s7_S3_results
+EEG/evt_vs_base/hn1/1.0,se_pw,0.0314579256360078,-0.0087259029422872,0.0850219298245614,S3,s7_S3_results
+EEG/evt_vs_base/hn1/1.0,comp,0.0126582278481012,-0.1012658227848101,0.1139240506329114,S3,s7_S3_results
+EEG/evt_vs_base/hn1/1.0,tta_paired_median,0.0,-1.0,2.0,S3,s7_S3_results
+EEG/evt_vs_base/hn1/1.0,within30,0.0065217391304347,-0.0244458907605921,0.0507498765713417,S3,s7_S3_results
+EEG/evt_vs_base/hn1/1.0,within30_of_alarmed,0.0822916666666666,-0.0407426303854875,0.2083876093176908,S3,s7_S3_results
+EEG/evt_vs_base/hn1/1.0,n_coalarmed,46.0,,,S3,s7_S3_results
+EEG/evt_vs_base/hn1/2.0,se_pooled,-0.0195652173913043,-0.0604767211087974,0.0291063492063491,S3,s7_S3_results
+EEG/evt_vs_base/hn1/2.0,se_pw,0.0249739073711676,-0.0323186499952092,0.0907757936507936,S3,s7_S3_results
+EEG/evt_vs_base/hn1/2.0,comp,-0.0379746835443037,-0.1392405063291139,0.0506329113924051,S3,s7_S3_results
+EEG/evt_vs_base/hn1/2.0,tta_paired_median,0.0,-1.0,1.0,S3,s7_S3_results
+EEG/evt_vs_base/hn1/2.0,within30,-0.008695652173913,-0.0428802767336458,0.0351577470378138,S3,s7_S3_results
+EEG/evt_vs_base/hn1/2.0,within30_of_alarmed,0.0127651217596229,-0.1078514791031509,0.1429367371403661,S3,s7_S3_results
+EEG/evt_vs_base/hn1/2.0,n_coalarmed,51.0,,,S3,s7_S3_results
+EEG/evt_vs_base/hn1/6.0,se_pooled,-0.0521739130434782,-0.1138377592888078,0.0078279163877718,S3,s7_S3_results
+EEG/evt_vs_base/hn1/6.0,se_pw,0.0200358773646444,-0.0419027096517311,0.0872288295985961,S3,s7_S3_results
+EEG/evt_vs_base/hn1/6.0,comp,0.0126582278481013,-0.0506329113924051,0.0759493670886075,S3,s7_S3_results
+EEG/evt_vs_base/hn1/6.0,tta_paired_median,0.0,-1.0,1.0,S3,s7_S3_results
+EEG/evt_vs_base/hn1/6.0,within30,-0.017391304347826,-0.0614637107078967,0.0303957359813082,S3,s7_S3_results
+EEG/evt_vs_base/hn1/6.0,within30_of_alarmed,0.0490443562928236,-0.0466621854233941,0.1510546385534753,S3,s7_S3_results
+EEG/evt_vs_base/hn1/6.0,n_coalarmed,80.0,,,S3,s7_S3_results
+EEG/evt_vs_base/hn3/1.0,se_pooled,-0.017391304347826,-0.0392215719907174,0.0059221359680075,S3,s7_S3_results
+EEG/evt_vs_base/hn3/1.0,se_pw,0.0010273972602738,-0.0294612041619083,0.0412038622526636,S3,s7_S3_results
+EEG/evt_vs_base/hn3/1.0,comp,0.0,-0.1012658227848102,0.1012658227848101,S3,s7_S3_results
+EEG/evt_vs_base/hn3/1.0,tta_paired_median,1.0,0.0,4.0,S3,s7_S3_results
+EEG/evt_vs_base/hn3/1.0,within30,-0.0108695652173913,-0.0310684642084611,0.0132791782128064,S3,s7_S3_results
+EEG/evt_vs_base/hn3/1.0,within30_of_alarmed,-0.0200892857142857,-0.1538475177304964,0.1322297003907946,S3,s7_S3_results
+EEG/evt_vs_base/hn3/1.0,n_coalarmed,46.0,,,S3,s7_S3_results
+EEG/evt_vs_base/hn3/2.0,se_pooled,-0.0130434782608695,-0.0359163392305084,0.0052366381632568,S3,s7_S3_results
+EEG/evt_vs_base/hn3/2.0,se_pw,0.013825831702544,-0.0285270883986637,0.0627901174168297,S3,s7_S3_results
+EEG/evt_vs_base/hn3/2.0,comp,-0.0126582278481012,-0.1139240506329114,0.0886075949367087,S3,s7_S3_results
+EEG/evt_vs_base/hn3/2.0,tta_paired_median,2.0,0.0,4.0,S3,s7_S3_results
+EEG/evt_vs_base/hn3/2.0,within30,-0.0130434782608695,-0.0373519648523309,0.0122337308117124,S3,s7_S3_results
+EEG/evt_vs_base/hn3/2.0,within30_of_alarmed,-0.0394736842105263,-0.1469730758287095,0.0902601742451364,S3,s7_S3_results
+EEG/evt_vs_base/hn3/2.0,n_coalarmed,55.0,,,S3,s7_S3_results
+EEG/evt_vs_base/hn3/6.0,se_pooled,-0.05,-0.0991455696202531,0.0,S3,s7_S3_results
+EEG/evt_vs_base/hn3/6.0,se_pw,-0.0316112198303978,-0.1122440744315744,0.0492584106369821,S3,s7_S3_results
+EEG/evt_vs_base/hn3/6.0,comp,0.0126582278481013,-0.0632911392405063,0.0886075949367088,S3,s7_S3_results
+EEG/evt_vs_base/hn3/6.0,tta_paired_median,1.0,0.0,2.0,S3,s7_S3_results
+EEG/evt_vs_base/hn3/6.0,within30,-0.0304347826086956,-0.066669449081803,0.0026123585726718,S3,s7_S3_results
+EEG/evt_vs_base/hn3/6.0,within30_of_alarmed,-0.0201605709188225,-0.1090986588594923,0.0540453157200123,S3,s7_S3_results
+EEG/evt_vs_base/hn3/6.0,n_coalarmed,77.0,,,S3,s7_S3_results

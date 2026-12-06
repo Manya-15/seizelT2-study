@@ -1,0 +1,125 @@
+{
+ "session": "S3",
+ "config": {
+  "seed": 20261118,
+  "patients": "training split sub-001..096 (sub-097..125 refused by the code)",
+  "folds": "src/folds.py fixed 5 patient folds; S3 SPLIT also uses partition variant 1 (seed SEED + 101)",
+  "detector": {
+   "n_estimators": 300,
+   "learning_rate": 0.05,
+   "num_leaves": 31,
+   "min_child_samples": 50,
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.7
+  },
+  "training_sample": "all seizure seconds + 4 % of seconds outside the near-seizure zone; impedance seconds dropped; seizure seconds weighted min(1, 60 s / duration)",
+  "features": "frozen feats.py, 66 causal context features (3 x 22)",
+  "candidate_rule": "8 of 10 s, merge < 90 s, split at 300 s",
+  "tolerance_s": [
+   30,
+   60
+  ],
+  "budgets": {
+   "v": [
+    0.29,
+    1.0,
+    2.0,
+    6.0,
+    24.0
+   ],
+   "b0": [
+    2.0,
+    6.0,
+    24.0
+   ],
+   "evt": [
+    1.0,
+    2.0,
+    6.0
+   ]
+  },
+  "idea1_v1": {
+   "xi_grid": [
+    -0.4,
+    0.6
+   ],
+   "base_rate": 100.0,
+   "T_c_h": 24.0,
+   "delta": 0.1
+  },
+  "idea1_v2": {
+   "xi_grid": [
+    -1.0,
+    0.6
+   ],
+   "base_rate": 200.0,
+   "T_c_h": 24.0,
+   "delta": 0.1
+  },
+  "onset": {
+   "secs": 20,
+   "mult": 3.0
+  },
+  "hard_negatives": {
+   "frac": 0.005,
+   "stride": 2,
+   "gammas": [
+    1.0,
+    3.0
+   ]
+  },
+  "n_boot": 2000,
+  "B_cal": 250,
+  "time_to_alarm": "onset to the counted alarm (first second at/after the rule time with score above the applied threshold); paired on co-detected seizures"
+ },
+ "overrides": {},
+ "rules": {
+  "V (Idea 1 v2)": [
+   "Adopt v2 if its raw compliance at k = 24 is >= v1 + 0.10 and its compliance at k = 1, 2 and 6 is not lower than v1's by more than 0.05 (detector all, T_c 24 h, delta 0.1). Otherwise later parts still use v2 (it removes a known defect) and the report says v2 did not help."
+  ],
+  "T1 (Idea 7, corrected TTA)": [
+   "Time-to-alarm = time of the alarm that the detection count uses (a true candidate event whose peak exceeds the applied threshold) minus onset: the first second at or after the event's rule time with score above the applied threshold; earliest such alarm per seizure, negative if before onset. Pairs eeg-ecg, all-eeg, all-ecg at B0 k = 6 and 24, on seizures both detectors alarm on.",
+   "PASS (modality latency is a result): some pair differs by >= 5 s in paired median with a 95 % interval excluding 0 at both k. Otherwise latency is descriptive only."
+  ],
+  "T3 (TTA in matched post-processing)": [
+   "Post-processors PP0 8/10, PP1 5/10, PP2 15/30, PP3 cumulative mean, at matched budgets (B0, k = 6 and 24).",
+   "PASS (TTA adds information that sensitivity hides): at k = 6 or 24, the post-processor with the highest sensitivity is not PP0 and alarms >= 5 s later than PP0 in paired median, interval excluding 0."
+  ],
+  "A-onset (Idea 7 as training signal)": [
+   "PASS: at B0 k = 6, paired median TTA (onset - all) <= -3 s with interval upper bound < 0, AND pooled sensitivity difference lower bound > -0.03 at k = 6 and at k = 24."
+  ],
+  "A-hn (Idea 6, GBDT hard-negative form), for each of hn1, hn3": [
+   "PASS: (Se_pw under Idea 1 v2 at k = 2 differs by >= +0.03 with lower bound > 0, OR pooled B0 sensitivity at k = 2 differs by >= +0.03 with lower bound > 0) AND pooled B0 sensitivity at k = 24 has lower bound > -0.03 AND Idea 1 v2 compliance at k = 2 is not lower by more than 0.05."
+  ],
+  "A-full": [
+   "Justified only if A-onset and some A-hn pass. Interference (the components work against each other): full alarms >= 2 s later than onset (paired median TTA, B0 k = 6, interval excluding 0), or full's Se_pw under Idea 1 v2 at k = 2 is lower than hn3's by > 0.02 with interval excluding 0."
+  ],
+  "Recommendation mapping": [
+   "Time-to-alarm: T1 or T3 pass -> integrate as a co-endpoint of Idea 1 (and a results section); A-onset pass -> also retain onset weighting as a supporting detector component; none pass -> retain only as a descriptive metric.",
+   "Top-push: some A-hn pass -> retain only as a supporting component (GBDT hard-negative form); none -> discard.",
+   "Refined before any run (6 Dec 2026, three-session design): a component is retained only if it ALSO passes the robustness rule R of session S3; see RULES7S['Final mapping (consolidator)'] in stage7_sessions.py."
+  ],
+  "M (Idea 1 v2 vs pooled cutoff at a matched alarm rate)": [
+   "For each k in {1, 2, 6}: B0's budget is moved until its pooled false-alarm rate over the same patients and the same period (after T_c) is at most Idea 1 v2's. This uses the evaluation labels, so it is an evaluation device that favours the baseline, not a method.",
+   "PASS (the core claim survives the fair comparison): at every k, v2 - B0(matched) compliance >= +0.10 with lower bound > 0, AND patient-weighted sensitivity difference lower bound > -0.05. Compliance passing alone -> 'trade-off, not dominance'."
+  ],
+  "M-B2 (is the tail model needed?)": [
+   "Same matching against B2, the per-patient empirical quantile of the first T_c hours, matched by rank: every patient's threshold is their (j+1)-th highest day-1 candidate, j = 0 being the day-1 maximum; the largest j whose pooled rate is at most v2's is used. A k at which even j = 0 alarms more than v2 is 'not matched' and excluded (the same applies to B0; rule M needs B0 matched at all three k).",
+   "PASS (the EVT machinery is justified): at every matched k among 1 and 2, v2 - B2(matched) compliance has lower bound > 0. No matched k -> 'not evaluable'. Otherwise the simpler B2 does as well and the paper must say so."
+  ],
+  "SENS": [
+   "Descriptive only. Never used to choose a setting for any other part or for a confirmatory run."
+  ],
+  "R (robustness of a detector component, S3)": [
+   "Settings: onset -> onset10, onset40, onset20x10 (VAR), SEED, SPLIT, EEG; hn1 -> hn1_f002, hn1_f01 (VAR), SEED, SPLIT, EEG; hn3 -> hn3_f002, hn3_f01, hn10 (VAR), SEED, SPLIT, EEG. Each compared with its own family baseline.",
+   "Measure: onset = paired median time-to-alarm difference at B0 k = 6 (favourable < 0); hn = patient-weighted sensitivity difference under Idea 1 v2 at k = 2 (favourable > 0).",
+   "ROBUST: favourable point estimate in all settings but at most one, AND no setting with the interval entirely on the unfavourable side, AND (hn only) no setting where Idea 1 v2 compliance at k = 2 drops by > 0.05. A missing setting makes the result 'incomplete'."
+  ],
+  "Final mapping (consolidator)": [
+   "A component is retained as a supporting component only if it passes its S2 rule AND is ROBUST in S3. Passing S2 but not robust -> 'not retained (fragile)'. Failing S2 -> not retained; S3 variants never rescue it (that would be tuning until something passes).",
+   "Time-to-alarm: S1 T1 or T3 PASS -> co-endpoint of Idea 1 with its own results section; otherwise a descriptive co-endpoint. Onset weighting retained only as above.",
+   "Top-push: hn1 or hn3 retained as above -> 'supporting component only (GBDT hard negatives)'; otherwise discard."
+  ]
+ }
+}
